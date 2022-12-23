@@ -1,5 +1,5 @@
 
-[TP-KH](https://wiki.rik.ee/requirements/KT/TP-KH) - Klassifikaatorite kehtestamine, muutmine ja kehtetuks tunnistamine keskses tõlkekeskkonnas. Klassifikaatorite haldusega tegeleb süsteemihaldur ja peakasutaja.
+# [TP-KH](https://wiki.rik.ee/requirements/KT/TP-KH) - Klassifikaatorite kehtestamine, muutmine ja kehtetuks tunnistamine keskses tõlkekeskkonnas. Klassifikaatorite haldusega tegeleb süsteemihaldur ja peakasutaja.
 
 [TB-TP-008](https://wiki.rik.ee/requirements/KT/TB-TP-008) Tag'ide nimekirja peab olema võimalik hallata.
 
