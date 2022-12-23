@@ -1,5 +1,5 @@
 # [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS) - Tõlketeenuse osutamise töövoo seadistamine. 
-Töövoog esindab äriprotsessi ja määratleb, kuidas dokument süsteemist läbi liigub. Töövoog näitab ka, kes on tööülesande algataja, kes peab selle lõpetama või kinnitama.
+**Töövoog esindab äriprotsessi ja määratleb, kuidas dokument süsteemist läbi liigub. Töövoog näitab ka, kes on tööülesande algataja, kes peab selle lõpetama või kinnitama.**
 
 Tõlketeenuse tellimine, nõuded , ID: [TB-TT-003](https://wiki.rik.ee/requirements/KT/TB-TT-003) - Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu (kirjeldatud TO-BE tugiprotsessi [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS) nõuetes alates [TB-TP-024](https://wiki.rik.ee/requirements/KT/TB-TP-024) kuni [TB-TP-033](https://wiki.rik.ee/requirements/KT/TB-TP-033) ):
 1. osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorraldaja);
