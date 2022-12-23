@@ -1,0 +1,1 @@
+I etapi detailanalüüsi käigus peaksid Hankija ja Täitja valima mõne vaate (nt analüüsis viidatud [vaade 3](https://www.figma.com/proto/J7c9Y6btREWWmULSNqxVuX/RIK-%2F-Webapp-v2?node-id=1639%3A2575&scaling=scale-down&page-id=267%3A0) ) ja selle realiseerima, et valideerida süsteemi võimekust mobiilivaateid lisada.
