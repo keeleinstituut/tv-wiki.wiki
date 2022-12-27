@@ -239,8 +239,6 @@ Ametniku tõlkemälu maksimaalne maht ei ole piiratud.
 
 (Selgitus: Süsteemis on asutustel oma nimekiri tõlkemäludest, lisaks üldine tõlkemälu. Kasutaja vaatab automaatselt määratud tõlkemälud üle ning otsustab, kas pakutud valdkonnad sobivad või mitte.)
 
-[TB-KTT-014](https://wiki.rik.ee/requirements/KT/TB-KTT-014) Tõlkemälude uuendamise ettepanekuid peab olema võimalik edastada tõlkemälude omanikele. II etapp?
-
 [TB-TTPTT-002](https://wiki.rik.ee/requirements/KT/TB-TTPTT-002) Peab olema võimalik märkida tõlketellimust lõpetatuks. Lõpetamise korral:
 
 määrab süsteem tellimuse staatuseks "Lõpetatud",
