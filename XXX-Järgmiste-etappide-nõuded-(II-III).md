@@ -7,16 +7,6 @@ Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt la
 Tundub pigem “nice to have”, võiks olla II etapis.
 
 
-[TB-TP-004](https://wiki.rik.ee/requirements/KT/TB-TP-004) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
-
-Süsteemihaldur peab saama seadistada seda, millal kasutajakonto automaatselt sulgub.
-
-
-[TB-TP-005](https://wiki.rik.ee/requirements/KT/TB-TP-005) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
-
-Süsteemihaldur peaks saama märkida tuleva kuupäeva, millal konto lukku läheb.
-
-
 # Klassifikaatorite haldus ja kõige vajalikumaid klassifikaatorid
 
 
