@@ -5,9 +5,9 @@ Tõlketeenuse tellimine, nõuded , ID: [TB-TT-003](https://wiki.rik.ee/requireme
 1. osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorraldaja);
 2. sammude lisamine/eemaldamine (näiteks kõik tellimused saadetakse tõlkebüroole ja majasisese tegevuse sammud ei ole vajalikud). 
 
-**Esimeses etapis me ei lase kasutajal kasutajaliidese kaudu töövoogusid muuta. Eelseadistatud töövood luuakse admin vaates.**
+**Esimeses etapis me ei lase kasutajal kasutajaliidese kaudu töövoogusid muuta. Luuakse eelseadistatud töövood.**
           
-[TB-TP-025](https://wiki.rik.ee/requirements/KT/TB-TP-025) Peab olema võimalik seadistada tõlketeenuse töövoogu nii asutuse, valitsemisala kui ka kõikide kasutajate jaoks. I etapp admin kasutaja poolt
+[TB-TP-025](https://wiki.rik.ee/requirements/KT/TB-TP-025) Peab olema võimalik seadistada tõlketeenuse töövoogu nii asutuse, valitsemisala kui ka kõikide kasutajate jaoks. I etapp süsteemihalduri poolt.
 
 [TB-TP-026](https://wiki.rik.ee/requirements/KT/TB-TP-026) Tõlketeenuse töövoogu on võimalik seadistada selliselt, et üks kasutaja täidab mitut rolli.
 
