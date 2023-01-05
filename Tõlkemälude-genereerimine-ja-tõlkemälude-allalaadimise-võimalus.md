@@ -40,7 +40,7 @@ piiratud tõlkemälu ehk jagatud teatud kasutajatega (peab olema võimalik valid
 Tõlkemälude haldamise põhifunktsionaalsus on II + etapis, I etapp teeme minimaalse vajaliku süsteemi toimimiseks:
 
 
-[TB-TP-034](https://wiki.rik.ee/requirements/KT/TB-TP-034) Tõlkemälusid peab saama lisada/muuta/muuta kehtetuks või aktsepteerida tõlkemälu uuendamise ettepanekuid. Vaja ilmselt osadeks teha see nõue: Adminnis saab lisada I etapis (kasutajaliidese kaudu ei saa lisada)
+[TB-TP-034](https://wiki.rik.ee/requirements/KT/TB-TP-034) Tõlkemälusid peab saama lisada/muuta/muuta kehtetuks või aktsepteerida tõlkemälu uuendamise ettepanekuid. Vaja ilmselt osadeks teha see nõue: Süsteemihaldur saab lisada I etapis (kasutajaliidese kaudu ei saa lisada)
 
 [TB-TP-035](https://wiki.rik.ee/requirements/KT/TB-TP-035) Tõlkemälus peavad olema nähtavad vähemalt järgmised andmed:
 
@@ -52,9 +52,9 @@ koostaja andmed,
 
 viimane muutmisaeg.           
 
-[TB-TP-036](https://wiki.rik.ee/requirements/KT/TB-TP-036) Tõlkemälu saab uuendada ainult vastava tõlkemälu haldur (omanik). Lisatud: Admin saab uuendada olemasolevat mälu. Tõlketöö käigus uueneb peale iga kasutuskorda (kasutajaliidese kaudu)
+[TB-TP-036](https://wiki.rik.ee/requirements/KT/TB-TP-036) Tõlkemälu saab uuendada ainult vastava tõlkemälu haldur (omanik). Lisatud: Asutuse peakasutaja saab uuendada olemasolevat mälu. Tõlketöö käigus uueneb peale iga kasutuskorda (kasutajaliidese kaudu)
 
-[TB-TP-037](https://wiki.rik.ee/requirements/KT/TB-TP-037) Tõlkemälusid peab saama luua nii kasutaja, asutuse, valitsemisala kui ka kõikide kasutajate jaoks. Lisatud: See on I etapp ainult adminnis. Kas kasutaja luua saab, aga muuta, jagada ei saa?
+[TB-TP-037](https://wiki.rik.ee/requirements/KT/TB-TP-037) Tõlkemälusid peab saama luua nii kasutaja, asutuse, valitsemisala kui ka kõikide kasutajate jaoks. Lisatud: See on I etapp ainult peakasutaja õigus. Kas kasutaja luua saab, aga muuta, jagada ei saa?
 
 [TB-TP-038](https://wiki.rik.ee/requirements/KT/TB-TP-038) Tõlkemälusid peab saama jagada erinevate parameetrite alusel:
 
