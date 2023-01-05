@@ -86,7 +86,9 @@ noorte- ja keelepoliitika.
 
 õiguspoliitika,
 
-kriminaalpoliitika.
+kriminaalpoliitika,  
+
+seadusetõlked
 
 ### Rahandusministeerium:
 
