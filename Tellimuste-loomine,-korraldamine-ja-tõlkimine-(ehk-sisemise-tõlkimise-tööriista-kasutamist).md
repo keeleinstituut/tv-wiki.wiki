@@ -10,7 +10,7 @@ osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorr
 
 sammude lisamine/eemaldamine (näiteks kõik tellimused saadetakse tõlkebüroole ja majasisese tegevuse sammud ei ole vajalikud).
 
-Vt punkt 4 “Töövoogude seadistamine“→ vaja täpsustada mida täpselt silmas peeti, ilmselt II etapp. **Esimeses etapis me ei lase kasutajal kasutajaliidese kaudu töövoogusid muuta. Eelseadistatud töövood luuakse admin vaates ja kasutaja saab nende vahel valida.**
+Vt punkt 4 “Töövoogude seadistamine“→ vaja täpsustada mida täpselt silmas peeti, ilmselt II etapp. **Esimeses etapis me ei lase kasutajal kasutajaliidese kaudu töövoogusid muuta. Luuakse eelseadistatud töövood ja kasutaja saab nende vahel valida.**
 
 [TB-TT-004](https://wiki.rik.ee/requirements/KT/TB-TT-004) Tõlketellimusest ja tellimuse tööst peab saama loobuda. Loobumise korral:
 
