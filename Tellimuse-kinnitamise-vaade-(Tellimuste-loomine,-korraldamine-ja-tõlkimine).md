@@ -1,0 +1,1 @@
+... tellija võtab lõplikult tellimuse vastu
