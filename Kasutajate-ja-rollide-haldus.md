@@ -1,7 +1,9 @@
 ## [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH) - Kasutajakontode ja rollide haldus
 **Uute kasutajate lisamine ja muutmine ning juurdepääsude aktiveerimine ja deaktiveerimine**
 
-[TB-TP-088](https://wiki.rik.ee/requirements/KT/TB-TP-088) Sisselogimine peab toimuma TARA kaudu (detailsem kirjeldus siin: [5.6 Tõlkeplatvormi kirjeldus ja arhitektuurimudel - Keskne tõlkekeskkond - RIK Avalik Conflu](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285)). Ettepanek I etapiks: ligipääsevad süsteemi ainult need kasutajad kellele on süsteemiadministraatori poolt saadetud kutse
+[TB-TP-088](https://wiki.rik.ee/requirements/KT/TB-TP-088) Sisselogimine peab toimuma TARA kaudu (detailsem kirjeldus siin: [5.6 Tõlkeplatvormi kirjeldus ja arhitektuurimudel - Keskne tõlkekeskkond - RIK Avalik Conflu](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285)). 
+
+Ettepanek I etapiks: ligipääsevad süsteemi ainult need kasutajad kellele on süsteemiadministraatori poolt saadetud kutse
 
 [TB-TP-090](https://wiki.rik.ee/requirements/KT/TB-TP-090) Ametnikuna esmakordselt sisseloginud kasutaja saab endale "Tellija" rolli.
 
