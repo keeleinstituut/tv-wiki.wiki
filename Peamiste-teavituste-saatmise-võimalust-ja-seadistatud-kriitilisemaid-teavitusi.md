@@ -62,3 +62,4 @@ Ettepanek: Teavitus võiks tulla juhul kui liigub uude etappi.
 1.4. Teavitused toimetajale
 
 "Teile on tulnud uus tellimus nr XXXX. Tellimusega saate tutvuda siin: ... (link)"
+
