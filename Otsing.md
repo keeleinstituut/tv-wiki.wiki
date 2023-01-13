@@ -15,7 +15,7 @@ Või kolmandaks alternatiivina ‘'tellimuse tüüp'' tellimuse ‘’valdkond�
 Valideerime intervjuudel, mis on kõige tähtsam lõppkasutajatele.
 
 
-# [TP-AOT](https://wiki.rik.ee/requirements/KT/TP-AOT) - Aruannete ning otsingute tegemine
+[TP-AOT](https://wiki.rik.ee/requirements/KT/TP-AOT) - Aruannete ning otsingute tegemine
 Hõlmab erinevate (nt tõlkebüroode, tõlketellimuste) otsingute tegemist, tulemuste eksporti ning valmis aruannete käivitamist.
 
 
