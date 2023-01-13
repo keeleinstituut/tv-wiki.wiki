@@ -1,4 +1,4 @@
-# [TP-TH](https://wiki.rik.ee/requirements/KT/TP-TH) - Teavituse seadistamine, sh teavituste mallide ning teavitamise tingimuste seadistamine.
+[TP-TH](https://wiki.rik.ee/requirements/KT/TP-TH) - Teavituse seadistamine, sh teavituste mallide ning teavitamise tingimuste seadistamine.
 
 [TB-TP-009](https://wiki.rik.ee/requirements/KT/TB-TP-009) Süsteem peab saatma kasutajatele automaatseid teavitusi.
 
