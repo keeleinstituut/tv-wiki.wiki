@@ -1,4 +1,4 @@
-# [TP-KS](https://wiki.rik.ee/requirements/KT/TP-KS) - Kalendri haldamine
+[TP-KS](https://wiki.rik.ee/requirements/KT/TP-KS) - Kalendri haldamine
 	
 **Suuliste tõlketellimuste puhul kasutatakse kalendrit, kus on näha kõik aktsepteeritud tellimused. Kalendris on näha, mis kuupäeval, mis kell ja kes tellimust täidab.**
 
