@@ -1,4 +1,4 @@
-# [TP-LH](https://wiki.rik.ee/requirements/KT/TP-LH) - Logide haldamine
+[TP-LH](https://wiki.rik.ee/requirements/KT/TP-LH) - Logide haldamine
 **Logide haldamine sisaldab sisselogimise jälgimist, tõlketellimustega seotud tegevuste jälgimist ning päringute tegemise statistikat. Logisid saab vaadata ka konkreetsete objektide kohta (nt isik, tõlketellimus, tõlkemälu jne).**
 
 
