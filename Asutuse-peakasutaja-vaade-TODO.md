@@ -1,5 +1,4 @@
-[TP-RS](https://wiki.rik.ee/requirements/KT/TP-RS) - Ressursside haldamine
-**Koosseisuliste tõlkijate ja tõlkebüroode nimekirja loomine, täiendamine ja kehtetuks muutmine.**
+**[TP-RS](https://wiki.rik.ee/requirements/KT/TP-RS) - Ressursside haldamine. Koosseisuliste tõlkijate ja tõlkebüroode nimekirja loomine, täiendamine ja kehtetuks muutmine.**
 
 [TB-TP-047](https://wiki.rik.ee/requirements/KT/TB-TP-047) Tõlkebüroode ja koosseisuliste tõlkijate nimekirja saab lisada/muuta peakasutaja ja süsteemihaldur.
 
