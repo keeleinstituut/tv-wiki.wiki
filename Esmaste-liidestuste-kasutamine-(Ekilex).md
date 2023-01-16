@@ -5,3 +5,7 @@
 I etapis liidestame Ekilexi, muud terminibaaside lisamised jäävad järgmistesse etappidesse.
 
 I etapi teised liidestused: autentimine (TARA), CAT tool, asutuste majatõlkide andmed (RTIP?), masintõlkemootor.
+
+Nõue mis on toodud nii tõlkija vaates kui ka CAT tooli [moodulis (wiki)](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-Cat-tool-liidestus#:~:text=Peab%20olema%20v%C3%B5imalik%20kasutada%20s%C3%BCsteemiga%20liidestatud%20terminibaase.%20I%20etapis%20liidestus%20Ekilexiga):
+
+[TB-KTT-009](https://wiki.rik.ee/requirements/KT/TB-KTT-009) Peab olema võimalik kasutada süsteemiga liidestatud terminibaase. I etapis liidestus Ekilexiga
