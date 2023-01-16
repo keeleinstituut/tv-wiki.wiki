@@ -1,20 +1,4 @@
-...
-
-
-
-# [Keelesuunad: ](https://wiki.rik.ee/display/KT/5.3.6.1.+Keelesuunad)
-
-Eesti-inglise-eesti
-
-Eesti-vene-eesti
-
-Eesti-soome-eesti
-
-Eesti-saksa-eesti
-
-Eesti-prantsuse-eesti
-
-# [TP-RS](https://wiki.rik.ee/requirements/KT/TP-RS) - Ressursside haldamine
+[TP-RS](https://wiki.rik.ee/requirements/KT/TP-RS) - Ressursside haldamine
 **Koosseisuliste tõlkijate ja tõlkebüroode nimekirja loomine, täiendamine ja kehtetuks muutmine.**
 
 [TB-TP-047](https://wiki.rik.ee/requirements/KT/TB-TP-047) Tõlkebüroode ja koosseisuliste tõlkijate nimekirja saab lisada/muuta peakasutaja ja süsteemihaldur.
@@ -59,26 +43,6 @@ tähemärkide arv
 
 sõnade arv
 
-# [TP-TPS](https://wiki.rik.ee/requirements/KT/TP-TPS) - Tõlkimiseks kasutatavate funktsionaalsuste seadistamine (masintõlge, tõlkemälud, terminibaasid)
 
 
-[TB-TP-049](https://wiki.rik.ee/requirements/KT/TB-TP-049) Masintõlkemootorit peab saama sisse/välja lülitada.
 
-[TB-TP-050](https://wiki.rik.ee/requirements/KT/TB-TP-050) Kasutajale tuleb kuvada süsteemiga liidestatud terminibaase ning kasutaja peab saama muuta terminibaaside valikut.
-
-**I etapis on ainult Ekilex**
-
-
-# [TP-AIHV](https://wiki.rik.ee/requirements/KT/TP-AIHV) - Töö jaoks vajalike abitekstide, juhendmaterjalide, korduma kippuvate küsimuste haldus.
-
-[TB-TP-057](https://wiki.rik.ee/requirements/KT/TB-TP-057) Igale vormile või andmeväljale peab olema võimalik lisada abiteksti.
-
-[TB-TP-105](https://wiki.rik.ee/requirements/KT/TB-TP-105) Abitekstide lisamine peab olema võimalik kõikidele süsteemis olevatele vormidele, nende plokkidele ja andmeväljadele ja nuppudele.
-
-Mõned näited:
-
-Abitekst kogu vormile: Vorm "Töölaud" - "Töölaua personaliseerimiseks kasutage valikut "Seadista". Töölaualt on võimalik eemaldada ja lisada erinevaid osasid vastavalt kasutaja soovile".
-
-Abitekst vormi plokile: Plokk "Taustainfo failid" - "Taustainfo failide alla saate lisada tellimusega seotud faile, näiteks tõlkemälud, stiilijuhised, muud teemat puudutavad failid, mis saavad olla tõlkijale abiks."
-
-Abitekst nupule: Nupp "Jaota" - "Jaotamise abil saate jaotada valitud tõlketööd erinevate tõlkijate vahel. Tõlketöö jaotamiseks vajutage "Jaota" ning täiendava täitja lisamiseks vajutage "Lisa veel".
