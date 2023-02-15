@@ -76,6 +76,10 @@ Väline CAT tool, järgmiste masintõlkemootorite (mudelite) integreerimine; Tõ
 # Tegevuste logimine ja logide vaatamise võimalus
 Kõik nõuded on I etapis
 
+Logimine: [TB-TP-095](https://wiki.rik.ee/requirements/KT/TB-TP-095) Tõlkemälu sisu muutmisel või sõnastike terminite asendamisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi. [Auditlogide wiki's](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus)#:~:text=T%C3%B5lkem%C3%A4lu%20sisu%20muutmisel%20v%C3%B5i%20s%C3%B5nastike%20terminite%20asendamisel%20tuleb%20vastav%20tegevus%20logida%20ka%20objekti%20muudatusena%20ja%20muutjana%20kuvada%20kasutajat%2C%20kes%20muudatuse%20tegi.)
+
+_Kuna I etapis me ei saa TV's mälu sisu muuta (ainult segmente lisada) - siis seepärast on see nõue vaja viia II etappi!_
+
 
 # Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
 Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll - III etapp
