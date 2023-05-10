@@ -779,7 +779,7 @@ Detailsemalt on avaandmete avaldamise viis kirjeldatud [arhitektuuri analüüsis
 
 **Bürokratti liidestamine TV’sse:** Abitekstidega seotud teema - kui bürokratt ei suuda kasutaja küsimusele vastata, siis suunab kasutajatoele küsimuse. Vaatame üle mis formaadis me sõnastame abitekstid, mis tulevad kasutajaliidese juurde, need abiktekstid võiks ühtlasi olla ka chat-boti treeningtekstid. Keerukust juurde ei tohiks tulla, aga et me arvestaks selle lisakanaliga.
 
-**Hinnapakkumiste küsimine töövoo osana **- Tellija küsib hinda, Tõlkijad annavad hinna ja läheb tagasi tellijale. Kui on suuremahuliste tõlketööde tegemine, siis tahavad lisaks hinnale ka teist kriteeriumi juurde mille alusel pakkumust vastu võtta.
+**Hinnapakkumiste küsimine töövoo osana**- Tellija küsib hinda, Tõlkijad annavad hinna ja läheb tagasi tellijale. Kui on suuremahuliste tõlketööde tegemine, siis tahavad lisaks hinnale ka teist kriteeriumi juurde mille alusel pakkumust vastu võtta.
 
 **RTIP liidestus, et teha kooskõlastamist töövoo osana** - Rahandusministeerium kooskõlastab RTIPis, hinnapakkumised lähevad sinna ja seal vaadatakse üle (ülevaatajateks on üldiselt tellija rollis oleva ametniku juht ja finantsjuht).
 
@@ -787,6 +787,6 @@ Detailsemalt on avaandmete avaldamise viis kirjeldatud [arhitektuuri analüüsis
 
 **Tõlgete digiallkirjastamine** - Kohtutes tuleb kõik tõlked peale valmimist digiallkirjastada. Praegu tekitab see juurde omajagu lisatööd, ideaalis võiks tõlkija teha ka digiallkirjastamise CATis.
 
-**Hinnastamine lõppteksti järgi **- Olemasolevates tõlketööriistades on võimalik kasutada hinnastamist nii alg kui lõppteksti järgi. Kui hinnatakse lõppteksti järgi, siis tekib summa alles töö valmimise järel.
+**Hinnastamine lõppteksti järgi**- Olemasolevates tõlketööriistades on võimalik kasutada hinnastamist nii alg kui lõppteksti järgi. Kui hinnatakse lõppteksti järgi, siis tekib summa alles töö valmimise järel.
 
 **Kehvakvaliteediliste pdf dokumentide Word'i konverteerimine kui töövoo osa** -  pdf dokumente mida vaja Word'i konverteerida (kuna kvaliteet on halb, siis ilmselt manuaalse tööta ei ole võimalik seda lahendada). Tulevikus saaks määrata ühe kindla inimese, kes teeb tehnilist tööd.
