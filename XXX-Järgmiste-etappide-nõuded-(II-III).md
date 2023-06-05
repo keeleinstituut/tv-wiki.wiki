@@ -772,6 +772,9 @@ Avaandmete avaldamiseks luuakse tõlkekeskkonnas avaandmete moodul, mille eesmä
 
 Detailsemalt on avaandmete avaldamise viis kirjeldatud [arhitektuuri analüüsis ](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285)peatükis 3.3.9. Avaandmete eksportimise moodul.
 
+_Märkus. 4. mai 2023 - 1. Tõlkemälude avaldamine ja avalikkusega jagamise plaanid Avaandmete portaalis. Avaandmete portaal lähtub avaliku teabe seadusest. Seal on andmeid kahte tüüpi: piiratud andmed ja avalikustatud andmed. Sellest lähtuvalt on vaja lahendust ka edaspidi TV tõlkemälude avaldamiseks. Otsustasime, et I etapi TV lahenduses mälude jagamine avaandmetesse ei toimu automaatselt, vaid asutused peaksid ise oma mälusid Avaandmete portaali avalikuks kasutamiseks andma. Tõlkevärava II etapi jaoks analüüsime täpsemalt tehnilist lahendust seda automaatseks teha (sh et tulevikus mitte duubeldada mälusid Avaandmete portaalis ja Tõlkeväravas, mõlemaid hoitakse Riigipilves). 2. I etapi jaoks teeb Mari Peetris nö pilootprojektina katsetused seaduste mäludega. Infoks: Avaandmete portaal jagab Eesti avaandmeid ka teiste ELi riikidega (EU opaen data portal, seal võib olla teiste ELi riikide mälusid, millest võib ka meile kasu olla)._
+
+
 
 # Lõppkasutajate koolitamine (sh teavituskampaaniad) II + III etapp
 
