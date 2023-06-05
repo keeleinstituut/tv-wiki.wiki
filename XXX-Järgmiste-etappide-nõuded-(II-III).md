@@ -765,7 +765,7 @@ Asutuste andmed, kes tõlkeplatvormi kasutavad | Kord aastas
 Avalik tõlkemälu | Kord kvartalis
 Statistika | Kord kvartalis
 
-
+_Märkus: tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)_
 
 ## Avaandmete kättesaadavaks tegemise viis ja koht
 Avaandmete avaldamiseks luuakse tõlkekeskkonnas avaandmete moodul, mille eesmärk on perioodiliselt värskendada avaandmeteks kategoriseeritud andmeid ning teha need kättesaadavaks laiemale publikule avaandmete portaali kaudu.
