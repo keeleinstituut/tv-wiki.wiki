@@ -221,13 +221,39 @@ Kõik nõuded on I etapis
 
 ## Lõpetatud tellimuse vastuvõtmine
 
-[TB-TTV-004](https://wiki.rik.ee/requirements/KT/TB-TTV-004) Tõlkekorraldaja peab saama lisada koondraportisse kommentaare. kasutajamugavus, võiks olla II etapp
+[TB-TTV-003](https://wiki.rik.ee/requirements/KT/TB-TTV-003) Tõlketellimuse aktsepteerimise korral luuakse koondraport, mis sisaldab järgmisi andmeid:
+
+tõlke- ja toimetamistööde maksumus
+
+tööde teostamisele kulunud aeg
+
+tõlgitud tähemärkide arv
+
+tõlkija andmed
+
+toimetaja andmed
+
+keelesuunad
+
+kasutatud tõlkemälude valdkonnad
+
+kommentaarid
+
+[TB-TTV-004](https://wiki.rik.ee/requirements/KT/TB-TTV-004) Tõlkekorraldaja peab saama lisada koondraportisse kommentaare. 
+
+[TB-TTV-009](https://wiki.rik.ee/requirements/KT/TB-TTV-009) Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
+
+[TB-TTV-010](https://wiki.rik.ee/requirements/KT/TB-TTV-010) Süsteem peab majasisese tõlketellimuse parandustööde tellimused edastama koosseisulisele tõlkijale. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
+
+[TB-TTV-011](https://wiki.rik.ee/requirements/KT/TB-TTV-011) Süsteem peab majasisese tõlketellimuse parandustööde tellimuse edastamisel saatma tõlkijale teavituse, et uus parandustööde tellimus on tulnud. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
 
 [TB-TTV-018](https://wiki.rik.ee/requirements/KT/TB-TTV-018) Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole. Edastamine peab olema võimalik kahel viisil:
 
 liidestuse olemasolu korral otse liidestatud süsteemi
 
-liidestuse puudumise korral faili alla laadides. (tehakse I etapp)
+liidestuse puudumise korral faili alla laadides. (I etapp teeb parandused PM, teostajale need ei jõua, ja teostaja saab parandatavate failidega tegeleda süsteemiväliselt kui PM edastab need talle, nt emaili teel)
+
+[TB-TTV-019](https://wiki.rik.ee/requirements/KT/TB-TTV-019) Parandatud majavälise tõlketellimuse tagastamisel saadetakse tellijale ja tõlkekorraldajale teavitus, et tellimus on parandatud.
 
  
 ### [TP-TPS](https://wiki.rik.ee/requirements/KT/TP-TPS) - Tõlkimiseks kasutatavate funktsionaalsuste seadistamine (masintõlge, tõlkemälud, terminibaasid). 
