@@ -34,6 +34,11 @@ konkreetsete kasutajate juures;
 
 asutuse töövoo juures. 
 
+
+[TB-TP-013](https://wiki.rik.ee/requirements/KT/TB-TP-013) Teavitusi peab saama saata e-postiaadressidele, rakenduse sees. Kasutajale saadetud teavitusi peab saama kasutaja tasandil süsteemis vaadata.
+
+Ettepanek: I etapis võmaldame vaid meili teel teavitused.
+
  
 
 ## Süsteemis peavad olema vähemalt järgmised teavitused:
