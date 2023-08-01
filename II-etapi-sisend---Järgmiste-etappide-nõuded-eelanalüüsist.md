@@ -1,4 +1,100 @@
-# Kasutajate ja rollide haldus
+# 1. II etapi sisend
+
+II etappi on planeeritud järgnevad teemad
+
+1. Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
+1. Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
+1. Tellimuste loomine, korraldamine, tõlkimine - edasiarendused
+1. Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
+1. Statistika vaatamine ja eksportimine. (Sh piiratud üld-otsing)
+1. Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
+1. Tõlketööriista lisafunktsionaalsused / edasiarendus vastavalt I etapi kasutajate tagasisidele
+1. Tõlkemälu haldamise funktsionaalsuse loomine
+1. Teavituste haldus kasutajaliidese kaudu
+1. Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (kindlasti II ära analüüsida)
+1. Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
+1. Teise masintõlkemootori integreerimine
+1. "Ametnik ise tõlgib" funktsionaalsus
+1. Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
+
+## 1.1 Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
+
+Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõningad arendused mis võiksid antud teema alla kategoriseeruda:
+
+1. Avalehe seadistamine
+
+1. Tellimuste vaate (tulpade) seadistamine
+    * Kasutajad saavad valida millist tellimuste infot nad tellimuste /alamtellimuste vaates näha soovivad
+
+1. Süsteemihalduri kasutajaliides. Võimalikud funktsionaalused millele läbi kasutajaliidese ligipääs luuakse:  
+    * klassifikaatorite haldus 
+    * süsteemiüleste töövoogude haldus
+    * asutuste kontode loomine
+    * muud süsteemiülesed seaded
+
+1. Abitekstide kasutajaliideses haldamine
+
+1. Teostajate hinnakirja valuutade lisamine
+
+1. Auditlogide konfigureerimine
+    * Ausutus saab ise konfigureerida kas salvestab teatud auditlogi või mitte
+
+
+## 1.2 Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
+
+1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal tellimusi oma tõlkidele edasi suunata
+
+    1. Tõlkebürool on oma institutsioon. Tõlkebüroo institutsioon peab nägema teise institutsiooni (asutuse) projekte ja peab saama neid muuta ja asutuse institutsioonile need tagasi saata.
+    1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega 
+    1. Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole
+
+1. Võimaldada sama isikukoodiga kasutajale mitme konto loomine ühes asutuses
+    * Kasutaja saab asutuse alla sisse logida teise kasutajana (tõlkebüroona) 
+
+1. Analüüsida võimalusi ligipääsu tagamiseks Eesti isikukoodi mitte omavatele inimestele (nt välismaalased) ja alternatiivsete sisselogimiseviiside (nt Google, Outlook vms) kasutamist
+
+1. Tõlkevärava sessiooni pikkuse konfigureerimine 
+    * Võimaldada sessiooni pikkust asutuse põhiselt seadistada
+
+
+
+
+
+# 2. Järgmiste etappide nõuded
+
+##  Võimalik üldnimekiri III etapi töödest:
+
+1. Avalikkusele mõeldud ülejäänud vaated; projektide, tõlkemälude haldamine jne (isik ise tõlgib lihtsustatud kujul edasiarendused, nn projekti loomine ise tõlkimiseks).  (poolitatud II etappis loodava funktsiooniga 'Ametinik ise tõlgib')
+1. Kahe esimese etapi jooksul lisandunud liidesed
+1. Kahe esimese etapi käigus lisandunud funktsionaalsus
+1. Ülejäänud liideste integreerimine
+1. Kvaliteedikontroll (QA funktsioonid)
+1. Toimetamise funktsionaalsus
+1. Tõlkemootori treeningmoodul
+1. Kõnetuvastusmoodul
+1. Lõppkasutajate koolitamine (sh teavituskampaaniad)
+1. Anonümiseerimise teenus ja funktsionaalsused (I etapist lükatud III etappi)
+1. Tehnilised arendustööd 2025 aastaks (II etapi kasutamise tagasiside baasilt parendused)
+1. Täiendava(te) masintõlkemootori(te) lisamine ja sellega seotud uued funktsionaalsused (poolitatud II etapp)
+1. Täiendavate terminibaaside liidestamine  (lükatud II etapist)
+1. Kasutajate isiklike sõnastike loomise ja haldamise võimalus   (lükatud II etapist)
+1. Süsteemihalduri UI  (lükatud II etapist)
+1. Bürokrati liidestamine ja võimalused
+1. Kasutajaandmed RTIPist. Õigustõlkide nimistu  (lükatud II etapist)
+1. Tekstiliigi tuvastamise võimalused  (lükatud II etapist)
+1. Statistika vaatamine ja eksportimine (edasiarendused)
+1. Mõne muu NLTP funktsionaalsuste liidestamine (taaskasutamine):   
+    1. Ilma tellimisprotsessita "ise-kohe-tõlgin-järeltoimetan"  
+    1. Tradosega ühendamise plugin MTeega (NLTP https://nltp.ut.ee/about#/) 
+    1. Ilma tellimisprotsessita "ise-kohe-tõlgin-järeltoimetan"  
+    1. Veebilehe tõlkimise võimalus (koos käsitsi parandustega, salvestamised)  
+    1. Tradosega ühendamise plugin MTeega (NLTP https://nltp.ut.ee/about#/)
+
+
+
+## Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:
+
+## Kasutajate ja rollide haldus
 
 [TB-TP-089](https://wiki.rik.ee/requirements/KT/TB-TP-089) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
 
@@ -7,7 +103,7 @@ Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt la
 Tundub pigem “nice to have”, võiks olla II etapis.
 
 
-# Klassifikaatorite haldus ja kõige vajalikumaid klassifikaatorid
+## Klassifikaatorite haldus ja kõige vajalikumaid klassifikaatorid
 
 
 [TB-TP-102](https://wiki.rik.ee/requirements/KT/TB-TP-002) - [TP-KH](https://wiki.rik.ee/requirements/KT/TP-KH)
@@ -17,12 +113,11 @@ Tõlketellimustele peab olema võimalik määrata loetletud staatuseid. Lisaks p
 Transkribeeritud
 
 
-# Teavituste edasiarendus. Teavituste  haldus kasutajaliidese kaudu (II etapp) 
+## Teavituste edasiarendus. Teavituste  haldus kasutajaliidese kaudu (II etapp) 
 [TB-TP-009](https://wiki.rik.ee/requirements/KT/TB-TP-009) - [TP-TH](https://wiki.rik.ee/requirements/KT/TP-TH)
 
 Süsteem peab saatma kasutajatele automaatseid teavitusi.
 
-**Meie ettepanek: I etapis võmaldame vaid meili teel teavitused. Süsteemisisesed teavitused võiksid tulla järgmistes etappides.**
 
 
 
@@ -41,7 +136,7 @@ Ettepanek: I etapis võmaldame vaid meili teel teavitused.
 
  
 
-## Süsteemis peavad olema vähemalt järgmised teavitused:
+### Süsteemis peavad olema vähemalt järgmised teavitused:
 
 2. Teavitused tõlkemälude muudatusettepanekute kohta
 
@@ -59,7 +154,9 @@ Teavitame, et Teie tõlkeprojekti "Nimetus" ei ole viimase kolme kuu jooksul kas
 
 Teavitame, et Teie tõlkemälu "Valdkond" ei ole viimase kolme kuu jooksul kasutatud. Tõlkemälu kustutatakse süsteemi poolt automaatselt 10 päeva pärast. Kui soovite tõlkemälu kasutamist jätkata, palun logige sisse .... (link).
 
-# Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu) (II etapp)
+
+
+## Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu) 
 
 Tõlketeenuse tellimine, nõuded , ID: [TB-TT-003](https://wiki.rik.ee/requirements/KT/TB-TT-003) - Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu (kirjeldatud TO-BE tugiprotsessi [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS) nõuetes alates [TB-TP-024](https://wiki.rik.ee/requirements/KT/TB-TP-024) kuni [TB-TP-033](https://wiki.rik.ee/requirements/KT/TB-TP-033) ):
 
@@ -75,21 +172,20 @@ Eelseadistatud tõlketeenuse töövoogu peab saama muuta - lisada/muuta/eemaldad
 
 Kasutajal peab olema võimalik salvestada töövoog isikliku eeldefineeritud tõlketeenuse töövoona ja kasutada seda tulevikus kõikide oma tellimuste jaoks.
 
-# Edasised liidestused (II ja III etapp)
+## Edasised liidestused (II ja III etapp)
 Väline CAT tool, järgmiste masintõlkemootorite (mudelite) integreerimine; Tõlkebüroodega liidestumine; Kvaliteedikontrolli tööriist; Terminibaaside lisamine - Esterm, IATE; Sõnastikud- EuroVoc; TM andmebaas - Euramis, Tõlkemälu asemel võib olla ka eTranslation liidestus, mis ongi ELi tekstide masintõlge - eTranslation või Eur-Lex;  Outlook; Dokumendihaldussüsteemid; Riigi Teataja; SAP; Avaandmete portaal; 
 
-# Tegevuste logimine ja logide vaatamise võimalus
-Kõik nõuded on I etapis
+## Tegevuste logimine ja logide vaatamise võimalus
 
 Logimine: [TB-TP-095](https://wiki.rik.ee/requirements/KT/TB-TP-095) Tõlkemälu sisu muutmisel või sõnastike terminite asendamisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi. [Auditlogide wiki's](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus)#:~:text=T%C3%B5lkem%C3%A4lu%20sisu%20muutmisel%20v%C3%B5i%20s%C3%B5nastike%20terminite%20asendamisel%20tuleb%20vastav%20tegevus%20logida%20ka%20objekti%20muudatusena%20ja%20muutjana%20kuvada%20kasutajat%2C%20kes%20muudatuse%20tegi.)
 
 _Kuna I etapis me ei saa TV's mälu sisu muuta (ainult segmente lisada) - siis seepärast on see nõue vaja viia II etappi!_
 
 
-# Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
+## Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
 Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll - III etapp
 
-## Tõlketeenuse tellimine
+### Tõlketeenuse tellimine
 
 
 [TB-TT-002](https://wiki.rik.ee/requirements/KT/TB-TT-002) Süsteemi teavituste saatmist peab saama välja/sisse lülitada (täpsustatud TO-BE tugiprotsesside nõuetes [TB-TP-012](https://wiki.rik.ee/requirements/KT/TB-TP-012) ).
@@ -112,7 +208,7 @@ süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
 Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkebüroodest või teavitus ressursi puudumise kohta.
 
 
-## Tõlketellimuse tõlkimine
+### Tõlketellimuse tõlkimine
 
 
 [TB-KTT-003](https://wiki.rik.ee/requirements/KT/TB-KTT-003) Tekstianalüüsi käigus peab süsteem välja selgitama, milliste valdkondade alla tekst kuulub.  
@@ -181,7 +277,7 @@ Kvaliteedikontrolli tulemina luuakse raport – tõlkija/toimetaja käib raporti
 
 Kvaliteedikontrolli integreeritud spell-checker peab töötama pidevalt teksti sisestamise ajal (Selgitus: a la Wordi lahendus. Selline lähenemine ei tekita süsteemile täiendavat koormust).→ III etapp
 
-## Toimetamine (III etapp)
+### Toimetamine (III etapp)
 
 
 [TB-KTT-010](https://wiki.rik.ee/requirements/KT/TB-KTT-010) Peab olema võimalik käivitada automaatset kvaliteedikontrolli.
@@ -220,11 +316,13 @@ toimetaja kommentaarid.
 
 [TB-KTT-020](https://wiki.rik.ee/requirements/KT/TB-KTT-020) Peab olema võimalik muuta/kinnitada automaatselt arvutatud tööde maksumust.
 
-## Tellimuste tagastamine
+### Tellimuste tagastamine
 
 Kõik nõuded on I etapis
 
-## Lõpetatud tellimuse vastuvõtmine
+
+
+### Lõpetatud tellimuse vastuvõtmine
 
 [TB-TTV-003](https://wiki.rik.ee/requirements/KT/TB-TTV-003) Tõlketellimuse aktsepteerimise korral luuakse koondraport, mis sisaldab järgmisi andmeid:
 
@@ -267,10 +365,14 @@ liidestuse puudumise korral faili alla laadides. (I etapp teeb parandused PM, te
 
 [TB-TP-050](https://wiki.rik.ee/requirements/KT/TB-TP-050) Kasutajale tuleb kuvada süsteemiga liidestatud terminibaase ning kasutaja peab saama muuta terminibaaside valikut.
 
-# Anonümiseerimise teenus
-Kõik nõuded on I etapis
+## Anonümiseerimise teenus 
 
-# Järgnevate masintõlkemootorite integreerimine
+analüüs II etapp, arendus III etapp
+
+
+
+
+## Järgnevate masintõlkemootorite integreerimine
 
 Lisame masintõlkemootoreid (I etapis ainult MTee), vaja täpsustada sihtkasutajatega.
 
@@ -278,7 +380,7 @@ II etapi tulem: Masintõlkemootori valdkonna valikuvõimalused ja masintõlke ni
 
 III etapi tulem: Tõlkemootori treeningmoodul
 
-## Masintõlke valdkonnad
+### Masintõlke valdkonnad
 Masintõlkemootorite valdkondade esialgne nimekiri:
 
 Õigusvaldkond
@@ -297,7 +399,7 @@ Tervishoid
 
 Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkemootorite loomisel. Keskse tõlkekeskkonna arhitektuurimudeli koostamisel on arvestatud asjaoluga, et keskkonnaga võib ühendada mitu mootorit korraga ja vajadusel neid jooksvalt juurde lisada.
 
-# Tõlkemälude haldamise funktsionaalsus
+## Tõlkemälude haldamise funktsionaalsus
 
 [TP-TMH](https://wiki.rik.ee/requirements/KT/TP-TMH) - Tõlkemälude loomine, muutmine, kehtetuks tunnistamine, muudatusettepanekute aktsepteerimine. Lisaks toimub haldamise raames tõlkemälude valdkondadesse jaotamine. Tõlkemälude haldamisega tegeleb tõlkemälude haldur (omanik).
 
@@ -313,7 +415,9 @@ Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkem
 
 [TB-TP-041](https://wiki.rik.ee/requirements/KT/TB-TP-041) Tõlkemälu saab jagada ainult vastava tõlkemälu haldur (omanik).
 
-## Tõlkemälu muutmise protsessi nõuded
+
+
+### Tõlkemälu muutmise protsessi nõuded
 
 
 [TB-TP-063](https://wiki.rik.ee/requirements/KT/TB-TP-063) Tõlkemälu muutmise õigus on tõlkemälu omanikul.
@@ -375,7 +479,9 @@ osaliselt avatud – tõlkemälu on jagatud teatud kasutajatega (või asutustega
 
 [TB-TP-121](https://wiki.rik.ee/requirements/KT/TB-TP-121) Tõlkemälude nimekirja peab saama eksportida.
 
-## Tõlkemälu liitmise protsessi nõuded
+
+
+### Tõlkemälu liitmise protsessi nõuded
 
 [TB-TP-078](https://wiki.rik.ee/requirements/KT/TB-TP-078) Tõlkemälusid peab olema võimalik liita. Näiteks liita üheks kõik eesti-inglise suunal olevad tõlkemälud, mis kuuluvad erinevatesse valdkondadesse.
 
@@ -390,7 +496,7 @@ tuleb teha valik, kas tõlkemälude liitmisel säilitatakse kõik erinevad tõlk
 [TB-TP-080](https://wiki.rik.ee/requirements/KT/TB-TP-080) Tõlkemälusid ei ole võimalik lahutada.
 
 
-## Tõlkemälu kustutamise protsessi nõuded
+### Tõlkemälu kustutamise protsessi nõuded
 
 [TB-TP-081](https://wiki.rik.ee/requirements/KT/TB-TP-081) Tõlkemälu kustutamise õigus on tõlkemälu omanikul.
 
@@ -405,8 +511,9 @@ kogu tõlkemälu kustutamine.
 [TB-TP-084](https://wiki.rik.ee/requirements/KT/TB-TP-084) Tõlkemälu kustutamisel hoitakse tõlkemälu süsteemis 30 päeva. Tähtaja möödudes kustutatakse tõlkemälu süsteemist lõplikult.
 
 
-## Tõlkemälude valdkonnad II + etapis
-### Kaitseministeerium:
+### Tõlkemälude valdkonnad II + etapis
+
+* Kaitseministeerium:
 
 riigikaitse.
 
@@ -422,7 +529,7 @@ keskkonnajärelevalve;
 
 ilmavaatlused, loodus- ja mereuuringud, geoloogilised, kartograafilised ja geodeetilised tööd.
 
-### Kultuuriministeerium:
+* Kultuuriministeerium:
 
 kultuur,
 
@@ -432,7 +539,7 @@ muinsuskaitse,
 
 kunst.
 
-### Majandus- ja kommunikatsiooniministeerium:
+* Majandus- ja kommunikatsiooniministeerium:
 
 riigi majanduspoliitika;
 
@@ -452,7 +559,7 @@ liikluskorraldus ja liiklusohutus;
 
 informaatika ja telekommunikatsioon (tehnoloogia).
 
-### Maaeluministeerium:
+* Maaeluministeerium:
 
 maaelu,
 
@@ -462,7 +569,7 @@ kalanduspoliitika,
 
 loomakaitse ning taimekaitse.
 
-### Sotsiaalministeerium:
+*  Sotsiaalministeerium:
 
 riigi sotsiaalprobleemid;
 
@@ -488,7 +595,7 @@ välislepingud ja välismajandusega seotud küsimused.
 Nimekiri ei ole lõplik ning võib täieneda vastavalt vajadustele. Kõik nimetatud valdkonnad võivad omakorda jaguneda ka alavaldkondadeks.
 
 
-# Otsing
+## Otsing
 
 [TP-AOT](https://wiki.rik.ee/requirements/KT/TP-AOT)
 
@@ -553,10 +660,10 @@ Muud parameetrid peavad selguma detailanalüüsi raames.
 
 [TB-TP-120](https://wiki.rik.ee/requirements/KT/TB-TP-120) Peakasutaja peab saama süsteemis defineerida väljad, mille alusel kasutaja saab süsteemis otsingut teha.
 
-# Tekstiliigi tuvastamise võimalused (II etapp)
+## Tekstiliigi tuvastamise võimalused (II etapp)
 Teksti valdkonna tuvastamise tööriista implementeerimine
 
-# Sisu toimetamine (II + etapp)
+## Sisu toimetamine (II + etapp)
 [TP-ST](https://wiki.rik.ee/requirements/KT/TP-ST) - Üldise tõlkemälude osas tulnud muudatusettepanekute ülevaatamine, vajadusel nende korrigeerimine, andmekaitsenõuete jälgimine ning muud tegevused, mis on seotud terminite lisamisega kesksesse andmebaasi ning tõlkemälude edastamisega masintõlkemootorile.
 
 [TB-TP-107](https://wiki.rik.ee/requirements/KT/TB-TP-107) Üldise tõlkemälu osas tulnud ettepanekud suunatakse sisutoimetajale. Sisutoimetaja peab saama üldise tõlkemälu osas tulnud muudatusettepanekuid muuta (täiendada sisu), aktsepteerida ning nendest loobuda.
@@ -590,10 +697,10 @@ kustutada
 
 muuta
 
-# Statistika vaatamine ja eksportimine (II etapp)
+## Statistika vaatamine ja eksportimine (II etapp)
 Statistika mooduli lisamine
 
-# Tagasiside andmine (II+ etapp)
+## Tagasiside andmine (II+ etapp)
 [TP-TA](https://wiki.rik.ee/requirements/KT/TP-TA) - Süsteemi töö, võimaluste ning tõlkekvaliteedi kohta tagasiside andmine.
 
 [TB-TP-085](https://wiki.rik.ee/requirements/KT/TB-TP-085) Tagasisidet peab saama anda iga süsteemi kasutaja sõltumata sellest, kas ta on või ei ole süsteemi sisse logitud.
@@ -610,7 +717,10 @@ Märkus: tagasiside funktsioon peab töötama nagu Google translate'i tagasiside
 
 [TB-TP-087](https://wiki.rik.ee/requirements/KT/TB-TP-087) Tagasiside peab liikuma infosüsteemi omanikule või omanikumääratud kasutajatele.
 
-# Avalikkusele mõeldud protsessid
+
+
+
+## Avalikkusele mõeldud protsessid
 
 [TB-AK-001](https://wiki.rik.ee/requirements/KT/TB-AK-001) Süsteem peab teostama tekstianalüüsi lisatud faili kohta. Tekstianalüüsi tulemusena kuvatakse kasutajale aruanne, mis sisaldab:
 
@@ -759,7 +869,7 @@ toimetaja tehtud parandustest loobuda,
 viia sisse oma parandusi.
 
 
-# Avaandmete defineerimine ja eksportimise võimalused (III etapp)
+## Avaandmete defineerimine ja eksportimise võimalused (III etapp)
 
 [TP-AA](https://wiki.rik.ee/requirements/KT/TP-AA) - Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile.
 
@@ -807,20 +917,6 @@ _Märkus. 4. mai 2023 - 1. Tõlkemälude avaldamine ja avalikkusega jagamise pla
 
 
 
-# Lõppkasutajate koolitamine (sh teavituskampaaniad) II + III etapp
+## Lõppkasutajate koolitamine (sh teavituskampaaniad) II + III etapp
 
-# II/ III etappi lisandunud võimalikud nõuded (I etapi nõuete intervjuudest)
 
-**Bürokratti liidestamine TV’sse:** Abitekstidega seotud teema - kui bürokratt ei suuda kasutaja küsimusele vastata, siis suunab kasutajatoele küsimuse. Vaatame üle mis formaadis me sõnastame abitekstid, mis tulevad kasutajaliidese juurde, need abiktekstid võiks ühtlasi olla ka chat-boti treeningtekstid. Keerukust juurde ei tohiks tulla, aga et me arvestaks selle lisakanaliga.
-
-**Hinnapakkumiste küsimine töövoo osana**- Tellija küsib hinda, Tõlkijad annavad hinna ja läheb tagasi tellijale. Kui on suuremahuliste tõlketööde tegemine, siis tahavad lisaks hinnale ka teist kriteeriumi juurde mille alusel pakkumust vastu võtta.
-
-**RTIP liidestus, et teha kooskõlastamist töövoo osana** - Rahandusministeerium kooskõlastab RTIPis, hinnapakkumised lähevad sinna ja seal vaadatakse üle (ülevaatajateks on üldiselt tellija rollis oleva ametniku juht ja finantsjuht).
-
-**Digiallkirjastatud dokumentide eeltöötlus** - digiallkirjastatud dokumendid on vaja enne tõlkimist lahti pakkida.
-
-**Tõlgete digiallkirjastamine** - Kohtutes tuleb kõik tõlked peale valmimist digiallkirjastada. Praegu tekitab see juurde omajagu lisatööd, ideaalis võiks tõlkija teha ka digiallkirjastamise CATis.
-
-**Hinnastamine lõppteksti järgi**- Olemasolevates tõlketööriistades on võimalik kasutada hinnastamist nii alg kui lõppteksti järgi. Kui hinnatakse lõppteksti järgi, siis tekib summa alles töö valmimise järel.
-
-**Kehvakvaliteediliste pdf dokumentide Word'i konverteerimine kui töövoo osa** -  pdf dokumente mida vaja Word'i konverteerida (kuna kvaliteet on halb, siis ilmselt manuaalse tööta ei ole võimalik seda lahendada). Tulevikus saaks määrata ühe kindla inimese, kes teeb tehnilist tööd.
