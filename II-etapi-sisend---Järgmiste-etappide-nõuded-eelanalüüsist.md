@@ -22,6 +22,7 @@ II etappi on planeeritud järgnevad teemad
 Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõningad arendused mis võiksid antud teema alla kategoriseeruda:
 
 1. Avalehe seadistamine
+    * Kasutajad saavad valida millist infot nad avalehel näha soovivad
 
 1. Tellimuste vaate (tulpade) seadistamine
     * Kasutajad saavad valida millist tellimuste infot nad tellimuste /alamtellimuste vaates näha soovivad
@@ -33,28 +34,101 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
     * muud süsteemiülesed seaded
 
 1. Abitekstide kasutajaliideses haldamine
+    * Abitekste on võimalik lisada, muuta ja kustutada kasutajaliidese kaudu
 
 1. Teostajate hinnakirja valuutade lisamine
+    * Teostajatae andmebaasi hinnakirjades on võimalik valida rahaühikuks ka teisi valuutasid peale Euro
 
 1. Auditlogide konfigureerimine
-    * Ausutus saab ise konfigureerida kas salvestab teatud auditlogi või mitte
+    * Ausutus saab ise konfigureerida kas teatud auditlogid salvestatakse või mitte
 
 
 ## 1.2 Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
 
 1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal tellimusi oma tõlkidele edasi suunata
 
-    1. Tõlkebürool on oma institutsioon. Tõlkebüroo institutsioon peab nägema teise institutsiooni (asutuse) projekte ja peab saama neid muuta ja asutuse institutsioonile need tagasi saata.
-    1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega 
-    1. Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole
+   1. Tõlkebürool on oma institutsioon. Tõlkebüroo institutsioon peab nägema teise institutsiooni (asutuse) projekte ja peab saama neid muuta ja asutuse institutsioonile need tagasi saata.
+   1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega 
+   1. Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole
+   1. Parandatud majavälise tõlketellimuse tagastamisel saadetakse tellijale ja tõlkekorraldajale teavitus, et tellimus on parandatud.
 
 1. Võimaldada sama isikukoodiga kasutajale mitme konto loomine ühes asutuses
-    * Kasutaja saab asutuse alla sisse logida teise kasutajana (tõlkebüroona) 
+    * Analüüsida antud nõuet B2B lahenduse kontekstis
 
-1. Analüüsida võimalusi ligipääsu tagamiseks Eesti isikukoodi mitte omavatele inimestele (nt välismaalased) ja alternatiivsete sisselogimiseviiside (nt Google, Outlook vms) kasutamist
+1. Sisselogimisviiside edasiarendus
+    * Analüüsida võimalusi ligipääsu tagamiseks Eesti isikukoodi mitte omavatele inimestele (nt välismaalased) ja alternatiivsete sisselogimiseviiside (nt Google, Outlook vms) kasutamist
 
 1. Tõlkevärava sessiooni pikkuse konfigureerimine 
     * Võimaldada sessiooni pikkust asutuse põhiselt seadistada
+
+
+
+## 1.3 Tellimuste loomine, korraldamine, tõlkimine - edasiarendused
+
+1. Liidestus välise tõlketööriistaga ja tellimuste edastamine 
+   * Peab olema võimalik tõlketellimust eksportida: kui välise süsteemiga on olemas liidestus, siis toimub tõlketellimuse ja tõlkemälude automaatne edastamine
+   * Arutada kui oluline see on ja millises etapis vajalik!
+
+1. Tellimuse failide lisamisel peab käivituma tekstianalüüs
+   * Analüüsi tulemusena kuvatakse failide maht
+
+1. Tõlketellimuse aktsepteerimise korral luuakse koondraport, mis sisaldab järgmisi andmeid:
+   1. tõlke- ja toimetamistööde maksumus
+   1. tööde teostamisele kulunud aeg
+   1. tõlgitud tähemärkide arv
+   1. tõlkija andmed
+   1. toimetaja andmed
+   1. keelesuunad
+   1. kasutatud tõlkemälude valdkonnad
+   1. kommentaarid
+
+1. Tõlkekorraldaja peab saama lisada koondraportisse kommentaare.
+
+1. Peab olema võimalik tühistatud tellimust taastada
+
+1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid 
+   * kasutajale kohaldatud töövoogudes on salvestatud milliseid kasutajad külge määratakse, 
+       * valitud kasutajatele päringu saatmise ajastamine
+
+1. Eelseadistatud töövoogudes automaatne tõlkemälude määramine 
+   * Võimalus panna templiit töövoogudele teatud tõlkemälud külge või määrata mälud eelfiltreerimisega
+
+1. Tellimuse tagastamisel peab kasutaja saama tõlkemälu süsteemi üles laadida 
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.4)
+
+1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid. 
+   1. Otsing toimub süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
+   1. Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkebüroodest või teavitus ressursi puudumise kohta.
+
+1. Tekstianalüüsi tulemustes peab kuvama eelnevalt määratud seadistusi (kasutaja seadistustes):
+   1. tõlkemälude ja masintõlke kasutamise prioriteedid 
+   1. terminibaasid
+
+1. Peab olema võimalik vahetada tõlkemälude ja masintõlke kasutamise prioriteete.
+
+1. Peab olema võimalik edastada tõlkemälude uuendamise ettepanekud tõlkemälude omanikele.
+
+1. Tõlkemälude uuendamise ettepanekuid peab saama muuta.
+
+1. Tõlkemälude uuendamise ettepanekute edastamisel peab saama valida, kas ettepanekud saadetakse ainult tõlkemälu omanikule või uuendatakse ka kasutaja tõlkemälu.
+
+1. Tõlkemälude uuendamise ettepanekute edastamisel saadab süsteem teavituse tõlkemälu omanikule, et tõlkemälu uuendamise ettepanekud on tulnud.
+
+1. Parandustööde tellimise edasi arendused (seotud B2B lahendusega):
+   1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega. 
+   1. Süsteem peab majasisese tõlketellimuse parandustööde tellimused edastama koosseisulisele tõlkijale.
+   1. Süsteem peab majasisese tõlketellimuse parandustööde tellimuse edastamisel saatma tõlkijale teavituse, et uus parandustööde tellimus on tulnud.
+   1. Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole. Edastamine peab olema võimalik kahel viisil:
+       1. liidestuse olemasolu korral otse liidestatud süsteemi
+       1. liidestuse puudumise korral faili alla laadides.
+   1. Parandatud majavälise tõlketellimuse tagastamisel saadetakse tellijale ja tõlkekorraldajale teavitus, et tellimus on parandatud.
+
+
+
+## 1.4 Tõlkemälu haldamise funktsionaalsuse loomine
+
+
+ ...
 
 
 
@@ -187,25 +261,11 @@ Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll - III etapp
 
 ### Tõlketeenuse tellimine
 
-
-[TB-TT-002](https://wiki.rik.ee/requirements/KT/TB-TT-002) Süsteemi teavituste saatmist peab saama välja/sisse lülitada (täpsustatud TO-BE tugiprotsesside nõuetes [TB-TP-012](https://wiki.rik.ee/requirements/KT/TB-TP-012) ).
-
 [TB-TT-015](https://wiki.rik.ee/requirements/KT/TB-TT-015) Tellimuse failide lisamisel peab käivituma tekstianalüüs, mille tulemusena kuvatakse järgmised andmed:
 
-toimetamise vajaduse märkimise võimalus (kui tegemist on kirjaliku tõlketellimusega)   → II+ etapp
+toimetamise vajaduse märkimise võimalus (kui tegemist on kirjaliku tõlketellimusega)
 
-(I etapis tehtud: valdkond, 
-tõlkemaht (tähemärkide ja/või sõnade arv), 
-sihtkeele valikuvõimalus, 
-tõlkemäludega kattuvuse protsent)
-
-[TB-TT-008](https://wiki.rik.ee/requirements/KT/TB-TT-008) Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid. Otsing toimub:
-
-arvestades tellimuse hindamise aspekte ja tulemusi;
-
-süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
-
-Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkebüroodest või teavitus ressursi puudumise kohta.
+valdkond
 
 
 ### Tõlketellimuse tõlkimine
@@ -215,49 +275,27 @@ Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkeb�
 
 [TB-KTT-005](https://wiki.rik.ee/requirements/KT/TB-KTT-005) Peab olema võimalik automaatselt määrata tõlkemälusid tõlgitavale tekstile, lähtudes teksti sisust.
 
-[TB-KTT-006](https://wiki.rik.ee/requirements/KT/TB-KTT-006) Tekstianalüüsi tulemustes peab kuvama eelnevalt määratud seadistusi:
-
-tõlkemälude ja masintõlke kasutamise prioriteedid (määratud kasutaja seadistustes)
-
-terminibaasid (määratud kasutaja seadistustes)
-
-II + etapp kasutaja seadistused (I etapp saab valida loetelust)
-
 [TB-KTT-009](https://wiki.rik.ee/requirements/KT/TB-KTT-009) Peab olema võimalik kasutada süsteemiga liidestatud terminibaase.
 
-Süsteem peab näitama termini tõlgendust erinevates terminibaasides ning kasutaja peab saama valida, millist tõlgendust ta kasutab. 
+Süsteem peab näitama termini tõlgendust erinevates terminibaasides ning kasutaja peab saama valida, millist tõlgendust ta kasutab.  
 
-[TB-KTT-010](https://wiki.rik.ee/requirements/KT/TB-KTT-010) Peab olema võimalik käivitada automaatset kvaliteedikontrolli.  → III etapp
+[TB-KTT-010](https://wiki.rik.ee/requirements/KT/TB-KTT-010) Peab olema võimalik käivitada automaatset kvaliteedikontrolli.
 
 [TB-KTT-011](https://wiki.rik.ee/requirements/KT/TB-KTT-011) Automaatse kvaliteedikontrolli tulemustes peab kuvama:
 
 leitud vigade arvu
 
-leitud vigu koos pakutavate parandustega  → III etapp
+leitud vigu koos pakutavate parandustega
 
-[TB-KTT-012](https://wiki.rik.ee/requirements/KT/TB-KTT-012) Peab olema võimalik loobuda automaatse kvaliteedikontrolli käigus pakutud vigade parandustest või need aktsepeerida.  → III etapp
-
-[TB-KTT-014](https://wiki.rik.ee/requirements/KT/TB-KTT-014) Peab olema võimalik edastada tõlkemälude uuendamise ettepanekud tõlkemälude omanikele.
-
-mälu käsitsi muutmine UI kaudu ei ole I etapi osa: II+ etapp
-
-[TB-KTT-015](https://wiki.rik.ee/requirements/KT/TB-KTT-015) Tõlkemälude uuendamise ettepanekuid peab saama muuta.
-
-[TB-KTT-016](https://wiki.rik.ee/requirements/KT/TB-KTT-016) Tõlkemälude uuendamise ettepanekute edastamisel peab saama valida, kas ettepanekud saadetakse ainult tõlkemälu omanikule või uuendatakse ka kasutaja tõlkemälu.
-
-[TB-KTT-017](https://wiki.rik.ee/requirements/KT/TB-KTT-017) Tõlkemälude uuendamise ettepanekute edastamisel saadab süsteem teavituse tõlkemälu omanikule, et tõlkemälu uuendamise ettepanekud on tulnud.
-
-[TB-KTT-025](https://wiki.rik.ee/requirements/KT/TB-KTT-025) Peab olema võimalik tõlketellimust eksportida:
-
-kui välise süsteemiga on olemas liidestus, siis toimub tõlketellimuse ja tõlkemälude automaatne edastamine, 
+[TB-KTT-012](https://wiki.rik.ee/requirements/KT/TB-KTT-012) Peab olema võimalik loobuda automaatse kvaliteedikontrolli käigus pakutud vigade parandustest või need aktsepeerida.
 
 [TB-KTT-035](https://wiki.rik.ee/requirements/KT/TB-KTT-035) Kasutaja peab saama lisada termineid oma sõnastikku.  
 
-[TB-KTT-037](https://wiki.rik.ee/requirements/KT/TB-KTT-037) Peab olema võimalik kasutada transkribeerimist.  → III etapp (Kõnetuvastusmoodul)
+[TB-KTT-037](https://wiki.rik.ee/requirements/KT/TB-KTT-037) Peab olema võimalik kasutada transkribeerimist.
 
-[TB-KTT-039](https://wiki.rik.ee/requirements/KT/TB-KTT-039) Transkribeeritud teksti peab olema võimalik muuta.  → III etapp (Kõnetuvastusmoodul)
+[TB-KTT-039](https://wiki.rik.ee/requirements/KT/TB-KTT-039) Transkribeeritud teksti peab olema võimalik muuta.
 
-[TB-KTT-040](https://wiki.rik.ee/requirements/KT/TB-KTT-040) Transkribeeritud tellimuse staatuseks on "Transkribeeritud".  → III etapp (Kõnetuvastusmoodul)
+[TB-KTT-040](https://wiki.rik.ee/requirements/KT/TB-KTT-040) Transkribeeritud tellimuse staatuseks on "Transkribeeritud".
 
 [TB-KTT-042](https://wiki.rik.ee/requirements/KT/TB-KTT-042) Kvaliteedikontrolli tööriista abil peab saama kontrollida vähemalt järgmist:
 
@@ -276,6 +314,7 @@ et märgendeid ei oleks puudu.
 Kvaliteedikontrolli tulemina luuakse raport – tõlkija/toimetaja käib raporti üle, parandab vajaliku ja märgib ära valepositiivsed.
 
 Kvaliteedikontrolli integreeritud spell-checker peab töötama pidevalt teksti sisestamise ajal (Selgitus: a la Wordi lahendus. Selline lähenemine ei tekita süsteemile täiendavat koormust).→ III etapp
+
 
 ### Toimetamine (III etapp)
 
@@ -316,54 +355,13 @@ toimetaja kommentaarid.
 
 [TB-KTT-020](https://wiki.rik.ee/requirements/KT/TB-KTT-020) Peab olema võimalik muuta/kinnitada automaatselt arvutatud tööde maksumust.
 
-### Tellimuste tagastamine
-
-Kõik nõuded on I etapis
-
-
-
-### Lõpetatud tellimuse vastuvõtmine
-
-[TB-TTV-003](https://wiki.rik.ee/requirements/KT/TB-TTV-003) Tõlketellimuse aktsepteerimise korral luuakse koondraport, mis sisaldab järgmisi andmeid:
-
-tõlke- ja toimetamistööde maksumus
-
-tööde teostamisele kulunud aeg
-
-tõlgitud tähemärkide arv
-
-tõlkija andmed
-
-toimetaja andmed
-
-keelesuunad
-
-kasutatud tõlkemälude valdkonnad
-
-kommentaarid
-
-[TB-TTV-004](https://wiki.rik.ee/requirements/KT/TB-TTV-004) Tõlkekorraldaja peab saama lisada koondraportisse kommentaare. 
-
-[TB-TTV-009](https://wiki.rik.ee/requirements/KT/TB-TTV-009) Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
-
-[TB-TTV-010](https://wiki.rik.ee/requirements/KT/TB-TTV-010) Süsteem peab majasisese tõlketellimuse parandustööde tellimused edastama koosseisulisele tõlkijale. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
-
-[TB-TTV-011](https://wiki.rik.ee/requirements/KT/TB-TTV-011) Süsteem peab majasisese tõlketellimuse parandustööde tellimuse edastamisel saatma tõlkijale teavituse, et uus parandustööde tellimus on tulnud. _Toodud üle I etapist - II etapp B2B lahendus ja eristab majasiseseid ja väliseid tõlke_
-
-[TB-TTV-018](https://wiki.rik.ee/requirements/KT/TB-TTV-018) Parandustööde tellimust (tõlgitud/toimetatud tõlketellimus koos parandussoovide kirjeldusega) peab olema võimalik edastada tõlkebüroole. Edastamine peab olema võimalik kahel viisil:
-
-liidestuse olemasolu korral otse liidestatud süsteemi
-
-liidestuse puudumise korral faili alla laadides. (I etapp teeb parandused PM, teostajale need ei jõua, ja teostaja saab parandatavate failidega tegeleda süsteemiväliselt kui PM edastab need talle, nt emaili teel)
-
-[TB-TTV-019](https://wiki.rik.ee/requirements/KT/TB-TTV-019) Parandatud majavälise tõlketellimuse tagastamisel saadetakse tellijale ja tõlkekorraldajale teavitus, et tellimus on parandatud.
 
  
 ### [TP-TPS](https://wiki.rik.ee/requirements/KT/TP-TPS) - Tõlkimiseks kasutatavate funktsionaalsuste seadistamine (masintõlge, tõlkemälud, terminibaasid). 
 
-[TB-TP-051](https://wiki.rik.ee/requirements/KT/TB-TP-051) Peab olema võimalik vahetada tõlkemälude ja masintõlke kasutamise prioriteete.
-
 [TB-TP-050](https://wiki.rik.ee/requirements/KT/TB-TP-050) Kasutajale tuleb kuvada süsteemiga liidestatud terminibaase ning kasutaja peab saama muuta terminibaaside valikut.
+
+
 
 ## Anonümiseerimise teenus 
 
