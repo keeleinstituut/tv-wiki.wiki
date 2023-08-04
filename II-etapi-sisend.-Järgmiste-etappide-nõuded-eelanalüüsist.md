@@ -448,11 +448,7 @@ Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb va
        1. palju lehekülgi on aastas/kvartalis tõlgitud erinevate keelesuundade lõikes
        1. palju lehekülgi on aastas/kvartalis tõlgitud erinevate asutuste lõikes
 
-1. Koostada anonüümimiseerimise võimaluste detailanalüüs
-
-Andmete uuendamise sagedus sõltub asutuste töökorraldusest. Esialgu tuleb arvestada, et andmete uuendamine toimub järgnevalt:
-
-<br class="Apple-interchange-newline">
+1. Andmete uuendamise sagedus sõltub asutuste töökorraldusest. Esialgu tuleb arvestada, et andmete uuendamine toimub järgnevalt:
 
 Andmed | Uuendamise sagedus
 -- | --
@@ -460,6 +456,9 @@ Andmed | Uuendamise sagedus
 Asutuste andmed, kes tõlkeplatvormi kasutavad | Kord aastas
 Avalik tõlkemälu | Kord kvartalis
 Statistika | Kord kvartalis
+
+
+5. Koostada anonüümimiseerimise võimaluste detailanalüüs
 
 ### 1.10.1 Märkused
 
