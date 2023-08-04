@@ -458,7 +458,7 @@ Avalik tõlkemälu | Kord kvartalis
 Statistika | Kord kvartalis
 
 
-5. Koostada anonüümimiseerimise võimaluste detailanalüüs
+5. Koostada anonümiseerimise võimaluste detailanalüüs
 
 ### 1.10.1 Märkused
 
