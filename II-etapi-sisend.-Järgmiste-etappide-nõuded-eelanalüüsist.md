@@ -89,12 +89,14 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid 
    * kasutajale kohaldatud töövoogudes on salvestatud milliseid kasutajad külge määratakse, 
        * valitud kasutajatele päringu saatmise ajastamine
+       * on seotud teemaga "Töövoogude seadistamise täiendavad võimalused" (p 1.4)
 
-1. Eelseadistatud töövoogudes automaatne tõlkemälude määramine 
+1. Eelseadistatud töövoogudes toimub automaatne tõlkemälude määramine 
    * Võimalus panna templiit töövoogudele teatud tõlkemälud külge või määrata mälud eelfiltreerimisega
+   * On seotud teemaga "Töövoogude seadistamise täiendavad võimalused" (p 1.4)
 
 1. Tellimuse tagastamisel peab kasutaja saama tõlkemälu süsteemi üles laadida 
-   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.4)
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
 1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid. 
    1. Otsing toimub süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
@@ -107,14 +109,18 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 1. Peab olema võimalik vahetada tõlkemälude ja masintõlke kasutamise prioriteete.
 
 1. Peab olema võimalik edastada tõlkemälude uuendamise ettepanekud tõlkemälude omanikele.
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
 1. Tõlkemälude uuendamise ettepanekuid peab saama muuta.
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
 1. Tõlkemälude uuendamise ettepanekute edastamisel peab saama valida, kas ettepanekud saadetakse ainult tõlkemälu omanikule või uuendatakse ka kasutaja tõlkemälu.
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
 1. Tõlkemälude uuendamise ettepanekute edastamisel saadab süsteem teavituse tõlkemälu omanikule, et tõlkemälu uuendamise ettepanekud on tulnud.
+   * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
-1. Parandustööde tellimise edasi arendused (seotud B2B lahendusega):
+1. Parandustööde tellimise edasiarendused (seotud B2B lahendusega teemas "Kasutajate ja rollide haldus" (p 1.2)):
    1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega. 
    1. Süsteem peab majasisese tõlketellimuse parandustööde tellimused edastama koosseisulisele tõlkijale.
    1. Süsteem peab majasisese tõlketellimuse parandustööde tellimuse edastamisel saatma tõlkijale teavituse, et uus parandustööde tellimus on tulnud.
@@ -125,10 +131,301 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 
 
-## 1.4 Tõlkemälu haldamise funktsionaalsuse loomine
+## 1.4 Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
+
+1. Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu:
+   1. osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorraldaja);
+   1. sammude lisamine/eemaldamine (näiteks kõik tellimused saadetakse tõlkebüroole ja majasisese tegevuse sammud ei ole vajalikud)
+
+1. Eelseadistatud tõlketeenuse töövoogu peab saama muuta 
+   1. Peab saama lisada/muuta/eemaldada tegevusi, lisada/muuta/eemaldada rolle.
+   1. Kõik asutused (sh B2B lahendusega loodavad tõlkebüroode institutsioonid) saavad ise seadistada enda töövooge
+
+1. Kasutajal (Tõlkekorraldajal) peab olema võimalik salvestada töövoog isikliku eeldefineeritud tõlketeenuse töövoona ja kasutada seda tulevikus kõikide oma tellimuste jaoks
+
+1. Luua kolm faasi ülesannete vastuvõtmisele, et kasutaja saaks aksepteerida ülesannet ka enne kui töövoog on kasutajani jõudnud:
+   1. Teostajale saadetud (requested)  - teavitus(ed) saadetud
+   1. Vastu võetud (accepted) - ülesanne on broneeritud teostajale kes antud töö vastu võttis ning on eemaldatud teiste kasutajate ootel ülesannete nimekirjast
+   1. Teostamisel (started) - ülesanne on töös
+
+1. Töövoos ülesande eelmisesse sammu tagasi saatmise võimaluste edasi arendus
+   * Kui tellijale teatud alamtellimuse töö ei sobi, siis parandustööde tellimisel peab saama alamtellimuste töövooge avada 
 
 
- ...
+## 1.5 Statistika vaatamine ja eksportimine. (Sh piiratud üld-otsing)
+
+1. Peab olema võimalik teha kiirotsingut üle kogu infosüsteemi märksõna, isikute ja tõlketellimuse numbri põhjal.
+   * Analüüsida asutuste ülese otsingu vajadust ning vajadusel viia see III etappi
+
+1.  Otsingu tegemisel peab saama määrata:
+   1. otsitakse ainult kasutajaga seotud asjadest;
+   1. otsitakse valitud asutusega seotud asjadest;
+   1. otsitakse üle kogu infosüsteemi.
+
+1. Peab olema võimalik näha statistikat tõlketellimuste lõikes ja mis oli nende tulemus (tõlgitud, toimetatud, parandatud jne). 
+
+1. Peab olema võimalik otsingute tulemusi eksportida.  
+
+1. Tõlkeabitööriistas peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust). Peab saama otsida konteksti.
+
+Peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest.
+
+1. Peab olema võimalik tehtud otsinguid salvestada. 
+
+1. Peab olema võimalik otsingute tulemusi jagada teiste kasutajatega.
+
+1. Peab olema võimalik teha hägusat ehk fuzzy search-otsingut.
+Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või tekstis võivad sõna lõpud olla erinevad, kuid päringu tulemustes oleks soov selliseid ridu koos näha.
+
+1. Kiirotsingut ja detailotsingut peab saama teha kõikide objektide kohta, mis selguvad detailanalüüsi raames, kuid arvestada tuleb vähemalt järgmiste objektidega:
+   1. tõlkemälud
+   1. tellimused
+   1. sõnastikud
+   1. terminibaasid
+   1. tõlkijad/toimetajad
+   1. hinnakirjad
+
+1. Detailotsingu parameetrites peab saama määrata vähemalt järgmist:
+   1. valdkond
+   1. ajavahemik
+   1. keelesuunad (lähtekeel ja sihtkeel eraldi)
+   1. seotud kasutaja andmed (tõlkija, toimetaja, tellija jne nimi)
+   1. seotud tellimuse nr
+   1. seotud asutus
+
+   * Muud parameetrid peavad selguma detailanalüüsi raames.
+
+1. Juhul kui kasutaja trükib otsingulahtrisse, peab süsteem talle alates kolmandast tähemärgist automaatselt pakkuma kuni viis populaarsemat otsisõna, märksõna või fraasi.
+
+1. Infosüsteemis peavad olema valmis aruanded. Näiteks peab saama aruandesse siduda kokku tõlketellimuste ja tõlkijate andmeid või tellija ja tõlketellimuste andmeid. 
+
+1. Kõikide infosüsteemis kasutatud andmete põhjal peab saama aruandlusvahendi abil koostada aruandeid ja raporteid. 
+
+1. Süsteem peab võimaldama teha aruandeid tõlketellimuste, tõlkemälude, tõlkijate, toimetajate, tellijate kohta ning näha nendega seotud ajakulu, tähemärkide arvu, rahakulu jne. 
+
+1. Peab saama koostada koondaruandeid nii asutuse, valitsemisala kui kogu riigi lõikes (aruanded). Aruandeid saab vaadata, trükkida ja salvestada.
+
+1. Peab saama otsida tõlketellimuste juurde lisatud tekstifaili sisust.
+
+1. Peakasutaja peab saama andmebaasi väljade nimekirjast valida endale sobivad väljad, mille alusel süsteem otsingutulemused nimekirjana väljastab. 
+
+1. Peakasutaja peab saama süsteemis defineerida väljad, mille alusel kasutaja saab süsteemis otsingut teha.
+
+
+## 1.6 Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
+
+1. Peab olema võimalik näha teostajate tellimustega hõivatuse astet
+
+1. Suulistele tõlketellimustele teostajate otsimisel kasutatakse kalendrit, kus on näha kõik teostaja aktsepteeritud tellimused ja nende kuupäevad ning kellaajad
+
+1. Tellimuste kalender teostajale - süsteem peab kuvama teostaja kalendri detailvaadet tööde lõikes
+   * Kalendris on näha tellimuste kuupäevad ja kellaajad
+
+1. Tellimuste kalender asutusele - süsteem peab kuvama asutuse kalendris kõiki selle asutuse tellimusi
+   * Kalendris on näha, mis kuupäeval, mis kell ja kes tellimust täidab
+
+1. Tõlkekorraldaja puhkuse korral peab süsteem saatma tellimuse tõlkekorraldaja asendajale
+
+
+
+
+## 1.7 Tõlketööriista lisafunktsionaalsused / edasiarendus vastavalt I etapi kasutajate tagasisidele
+
+1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
+
+1. Tähemärgipõhine analüüsi koostamise võimalused - analüüsida kas antud funktsionaalsus on vajalik
+
+1. Lisada mitmekeelsuse tugi Matecat'i
+
+1. Tõlke segmentide autori salvestamine/kuvamine Matecat'is - analüüsida kas on vajalik funktsionaalsus
+
+1. MateCat masintõlkeanalüüsi mahuarvestusse kaasamine
+
+1. Tellimuse tõlkemälude vahetamisel peab olema võimalik koostada uus analüüs ja/või luua Matecat'i järelanalüüsi funktsionaalsus. 
+
+1. Tõlgitud tellimuse järelanalüüsi tegemine ja selle põhjal töötasude arvestamine 
+
+1. Luua eeltõlkefunktsionaalsus:
+   1. XLIFFi eeltõlkefunktsionaalsuse võimaluste kaardistamine
+   1. Eeltõlke välja eksportimise (pre-translate from TM / MT) võimaldamine
+
+
+## 1.8 Tõlkemälu haldamise funktsionaalsuse loomine
+
+### 1.8.1 Tõlkemälu haldamine 
+
+1. Peab olema võimalik teha tõlkemälu uuendamise ettepanekuid.
+
+1. Tõlkemälu uuendamise ettepanekuid peab saama teha iga kasutaja oma rollist sõltumata.
+
+1. Tõlkemälu peab saama uuendada sõltumata tõlketellimuse olemasolust (nt tõlkemälu haldur leiab, et tõlkemälu vajab uuendamist ja laeb uuendamise failid süsteemi ise ehk uuendamise ettepanekud ei ole seotud süsteemis oleva tellimusega).
+
+1. Tõlkemälude haldur peab saama loobuda tõlkemälu uuendamise ettepanekutest.
+
+1. Tõlkemälusid peab saama jagada teiste kasutajatega (detailid on p 1.8.3)
+
+1. Tõlkemälu saab jagada ainult vastava tõlkemälu haldur (omanik).
+
+
+
+### 1.8.2 Tõlkemälu muutmine
+
+1. Tõlkemälu muutmise õigus on tõlkemälu omanikul.
+
+1. Tõlkemälu sisu (tõlgitud teksti) peab saama muuta.
+
+1. Tõlkemälu (sisu) kohta peab olema võimalik edastada parandusettepanekuid.
+
+1. Parandusettepanekuid peab saama edastada iga süsteemi kasutaja, kellele on tõlkemälu kasutamiseks kättesaadav.
+
+1. Parandusettepanekute ülevaatamisel peab olema võimalik:
+   * parandusettepanekust loobuda;
+   * asendada vana tõlkeversioon uuega (vana versioon muutub nähtamatuks);
+   * aktsepteerida uus tõlkeversioon lisaks olemasolevale (jäävad kehtima mõlemad versioonid). Sellisel juhul peab olema võimalik määrata tõlkeversiooni prioriteet (esimene, teine, kolmas, neljas, jne).
+
+1. Parandusettepanekuid peab saama teha kõikide süsteemis olevate tõlkemälude kohta.
+
+1. Tõlkemälu muutmise raames peab olema võimalik muuta tõlkemälu üldiseid parameetreid (keelesuunad, faili nimi jne) ning tõlkemälu sisu. Süsteemis peavad olema vähemalt järgmised valikud:
+   1. parandusettepanekute ülevaatamine – teistelt kasutajatelt tulnud parandusettepanekute ülevaatamine (aktsepteerimine või nendest loobumine).
+   1. Tõlkemälu sisu muutmine (tõlkemälu sisu muutmine, prioriteetide määramine jne).
+
+   1. Tõlkemälu üldiste parameetrite muutmine (valdkond, keelesuunad jm).
+
+1. Tõlkemälu sisu muutmisel kuvatakse kasutajale vähemalt järgmised andmed:
+   1. algkeele ja sihtkeele tekstid;
+   1. otsingu võimalus;
+   1. „Asenda kõik“ valik.
+
+1. Parandusettepanekuid peab saama kinnitada ühekaupa või kogu tekstis korraga.
+
+
+
+### 1.8.3 Tõlkemälu jagamine
+
+1. Tõlkemälu jagamise/tagasivõtmise õigus on tõlkemälu omanikul.
+
+1. Tõlkemälu peab saama jagada tõlkemälu lisamise hetkel ja hiljem haldamise moodulis (tõlkemälu üldiste parameetrite muutmise all).
+
+1. Tõlkemälule peab olema võimalik määrata vähemalt järgmised staatused:
+   1. suletud – tõlkemälu on kasutamiseks kättesaadav ainult tõlkemälu omanikule;
+   1. avatud – tõlkemälu on kasutamiseks kättesaadav kõikidele kasutajatele;
+   1. osaliselt avatud – tõlkemälu on jagatud teatud kasutajatega (või asutustega).
+
+1. Peab olema võimalik möörata kas mäu jagatakse "loe" või "kirjuta" mäluna.
+
+1. Tõlkemälu peab olema võimalik tagasi võtta.
+
+1. Kasutaja peab saama lisada põhjuse tõlkemälu tagasivõtmise kohta. Tõlkemälu tagasivõtmise põhjus kuvatakse kasutajale, kellega tõlkemälu eelnevalt jagati.
+
+1. Tõlkemälu tagasivõtmisel kinnitatud segmendid (tõlgitud tekst) ei muutu, kuid kinnitamata segmendid kaovad ära.
+
+1. Tõlkemälude nimekirja peab saama eksportida.
+
+
+### 1.8.4 Tõlkemälu liitmine
+
+1. Tõlkemälusid peab olema võimalik liita. Näiteks liita üheks kõik eesti-inglise suunal olevad tõlkemälud, mis kuuluvad erinevatesse valdkondadesse.
+
+1. Kasutaja peab saama liita kõik tõlkemälud, mis on temale kättesaadavad. Liitmisel:
+   1. luuakse uus tõlkemälu ning määratakse kõik esialgsed parameetrid;
+   1. vanad tõlkemälud säilivad, kuni neid pole kehtetuks tunnistatud;
+   1. tuleb teha valik, kas tõlkemälude liitmisel säilitatakse kõik erinevad tõlkevasted või ainult viimatine (st kui ühele lausele on 10 erinevat tõlkeversiooni, siis mis nendega tehakse).
+
+1. Tõlkemälusid ei ole võimalik lahutada.
+
+* PS! Analüüsida kas eraldi liitmise funktsionaalsus on vajalik kuna tõlkemälude eksport/import on I etapis kaetud
+
+
+### 1.8.5 Tõlkemälu kustutamine
+
+1. Tõlkemälu kustutamise õigus on tõlkemälu omanikul.
+
+1. Tõlkemälu kustutamisel peavad olema võimalikud vähemalt järgmised variandid:
+   1. tõlkeversiooni kustutamine;
+   1. kogu tõlkemälu kustutamine.
+
+1. Tõlkemälu kustutamisel peab saama lisada põhjuse, miks tõlkemälu kustutatakse.
+
+1. Tõlkemälu kustutamisel hoitakse tõlkemälu süsteemis 30 päeva. Tähtaja möödudes kustutatakse tõlkemälu süsteemist lõplikult.
+   * Kuvada kasutajaliideses lõpliku kustutamise ootel tõlkemälusid (I etapp on süsteemis alles, kuid kasutajale pole need mälud kuvatud)
+
+
+### 1.8.6 Tõlkemälude valdkonnad II+ etapis
+
+1. Kaitseministeerium:
+   1. riigikaitse.
+
+1. Keskkonnaministeerium:
+   1. riigi keskkonna- ja looduskaitse;
+   1. maa ja ruumiandmekogud;
+   1. loodusvarade kasutamine, kaitse, taastootmine ja arvestamine;
+   1. keskkonnajärelevalve;
+   1. ilmavaatlused, loodus- ja mereuuringud, geoloogilised, kartograafilised ja geodeetilised tööd.
+
+1. Kultuuriministeerium:
+   1. kultuur,
+   1. sport,
+   1. muinsuskaitse,
+   1. kunst.
+
+1. Majandus- ja kommunikatsiooniministeerium:
+   1. riigi majanduspoliitika;
+   1. tööstus,
+   1. kaubandus,
+   1. energeetika,
+   1. elamumajandus,
+   1. ehitus,
+   1. transport,
+   1. liikluskorraldus ja liiklusohutus;
+   1. informaatika ja telekommunikatsioon (tehnoloogia).
+
+1. Maaeluministeerium:
+   1. maaelu,
+   1. põllumajandus,
+   1. kalanduspoliitika,
+   1. loomakaitse ning taimekaitse.
+
+1. Sotsiaalministeerium:
+   1. riigi sotsiaalprobleemid;
+   1. rahva tervise kaitse ja arstiabi;
+   1. tööhõive,
+   1. tööturg,
+   1. töökeskkond ja töösuhted;
+   1. sotsiaalne turvalisus;
+   1. sotsiaalkindlustus.
+
+1. Välisministeerium:
+   1. riigi välispoliitika;
+   1. välislepingud ja välismajandusega seotud küsimused.
+
+
+* Nimekiri ei ole lõplik ning võib täieneda vastavalt vajadustele. Kõik nimetatud valdkonnad võivad omakorda jaguneda ka alavaldkondadeks.
+
+
+
+## 1.9 Teavituste haldus kasutajaliidese kaudu
+
+
+
+
+## 1.10 Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (kindlasti II ära analüüsida)
+
+
+
+## 1.11 Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
+
+
+
+## 1.12 Teise masintõlkemootori integreerimine
+
+
+
+## 1.13 "Ametnik ise tõlgib" funktsionaalsus
+
+
+
+## 1.14 Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
+
 
 
 
@@ -166,7 +463,11 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 
 
+
 ## Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:
+
+
+
 
 ## Kasutajate ja rollide haldus
 
@@ -230,30 +531,20 @@ Teavitame, et Teie tõlkemälu "Valdkond" ei ole viimase kolme kuu jooksul kasut
 
 
 
-## Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu) 
-
-Tõlketeenuse tellimine, nõuded , ID: [TB-TT-003](https://wiki.rik.ee/requirements/KT/TB-TT-003) - Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu (kirjeldatud TO-BE tugiprotsessi [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS) nõuetes alates [TB-TP-024](https://wiki.rik.ee/requirements/KT/TB-TP-024) kuni [TB-TP-033](https://wiki.rik.ee/requirements/KT/TB-TP-033) ):
-
-osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorraldaja);
-
-sammude lisamine/eemaldamine (näiteks kõik tellimused saadetakse tõlkebüroole ja majasisese tegevuse sammud ei ole vajalikud).
-
-[TB-TP-031](https://wiki.rik.ee/requirements/KT/TB-TP-031) - [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS)
-
-Eelseadistatud tõlketeenuse töövoogu peab saama muuta - lisada/muuta/eemaldada tegevusi, lisada/muuta/eemaldada rolle.
-
-[TB-TP-032](https://wiki.rik.ee/requirements/KT/TB-TP-032) - [TP-TS](https://wiki.rik.ee/requirements/KT/TP-TS)
-
-Kasutajal peab olema võimalik salvestada töövoog isikliku eeldefineeritud tõlketeenuse töövoona ja kasutada seda tulevikus kõikide oma tellimuste jaoks.
-
 ## Edasised liidestused (II ja III etapp)
 Väline CAT tool, järgmiste masintõlkemootorite (mudelite) integreerimine; Tõlkebüroodega liidestumine; Kvaliteedikontrolli tööriist; Terminibaaside lisamine - Esterm, IATE; Sõnastikud- EuroVoc; TM andmebaas - Euramis, Tõlkemälu asemel võib olla ka eTranslation liidestus, mis ongi ELi tekstide masintõlge - eTranslation või Eur-Lex;  Outlook; Dokumendihaldussüsteemid; Riigi Teataja; SAP; Avaandmete portaal; 
+
+
+
 
 ## Tegevuste logimine ja logide vaatamise võimalus
 
 Logimine: [TB-TP-095](https://wiki.rik.ee/requirements/KT/TB-TP-095) Tõlkemälu sisu muutmisel või sõnastike terminite asendamisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi. [Auditlogide wiki's](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus)#:~:text=T%C3%B5lkem%C3%A4lu%20sisu%20muutmisel%20v%C3%B5i%20s%C3%B5nastike%20terminite%20asendamisel%20tuleb%20vastav%20tegevus%20logida%20ka%20objekti%20muudatusena%20ja%20muutjana%20kuvada%20kasutajat%2C%20kes%20muudatuse%20tegi.)
 
 _Kuna I etapis me ei saa TV's mälu sisu muuta (ainult segmente lisada) - siis seepärast on see nõue vaja viia II etappi!_
+
+
+
 
 
 ## Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
@@ -314,6 +605,9 @@ et märgendeid ei oleks puudu.
 Kvaliteedikontrolli tulemina luuakse raport – tõlkija/toimetaja käib raporti üle, parandab vajaliku ja märgib ära valepositiivsed.
 
 Kvaliteedikontrolli integreeritud spell-checker peab töötama pidevalt teksti sisestamise ajal (Selgitus: a la Wordi lahendus. Selline lähenemine ei tekita süsteemile täiendavat koormust).→ III etapp
+
+
+
 
 
 ### Toimetamine (III etapp)
@@ -397,271 +691,16 @@ Tervishoid
 
 Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkemootorite loomisel. Keskse tõlkekeskkonna arhitektuurimudeli koostamisel on arvestatud asjaoluga, et keskkonnaga võib ühendada mitu mootorit korraga ja vajadusel neid jooksvalt juurde lisada.
 
-## Tõlkemälude haldamise funktsionaalsus
 
-[TP-TMH](https://wiki.rik.ee/requirements/KT/TP-TMH) - Tõlkemälude loomine, muutmine, kehtetuks tunnistamine, muudatusettepanekute aktsepteerimine. Lisaks toimub haldamise raames tõlkemälude valdkondadesse jaotamine. Tõlkemälude haldamisega tegeleb tõlkemälude haldur (omanik).
 
-[TB-TP-042](https://wiki.rik.ee/requirements/KT/TB-TP-042) Peab olema võimalik teha tõlkemälu uuendamise ettepanekuid.
 
-[TB-TP-043](https://wiki.rik.ee/requirements/KT/TB-TP-043) Tõlkemälu uuendamise ettepanekuid peab saama teha iga kasutaja oma rollist sõltumata.
 
-[TB-TP-044](https://wiki.rik.ee/requirements/KT/TB-TP-044) Tõlkemälu peab saama uuendada sõltumata tõlketellimuse olemasolust (nt tõlkemälu haldur leiab, et tõlkemälu vajab uuendamist ja laeb uuendamise failid süsteemi ise ehk uuendamise ettepanekud ei ole seotud süsteemis oleva tellimusega).
-
-[TB-TP-045](https://wiki.rik.ee/requirements/KT/TB-TP-045) Tõlkemälude haldur peab saama loobuda tõlkemälu uuendamise ettepanekutest.
-
-[TB-TP-040](https://wiki.rik.ee/requirements/KT/TB-TP-040) Tõlkemälusid peab saama jagada teiste kasutajatega (detailsemalt kirjeldatud siin [4.3.6.3. Tõlkemälude haldamine - Keskne tõlkekeskkond - RIK Avalik Conflu](https://wiki.rik.ee/pages/viewpage.action?pageId=82483680) punktis 3). 
-
-[TB-TP-041](https://wiki.rik.ee/requirements/KT/TB-TP-041) Tõlkemälu saab jagada ainult vastava tõlkemälu haldur (omanik).
-
-
-
-### Tõlkemälu muutmise protsessi nõuded
-
-
-[TB-TP-063](https://wiki.rik.ee/requirements/KT/TB-TP-063) Tõlkemälu muutmise õigus on tõlkemälu omanikul.
-
-[TB-TP-064](https://wiki.rik.ee/requirements/KT/TB-TP-064) Tõlkemälu sisu (tõlgitud teksti) peab saama muuta.
-
-[TB-TP-065](https://wiki.rik.ee/requirements/KT/TB-TP-065) Tõlkemälu (sisu) kohta peab olema võimalik edastada parandusettepanekuid.
-
-[TB-TP-066](https://wiki.rik.ee/requirements/KT/TB-TP-066) Parandusettepanekuid peab saama edastada iga süsteemi kasutaja, kellele on tõlkemälu kasutamiseks kättesaadav.
-
-[TB-TP-067](https://wiki.rik.ee/requirements/KT/TB-TP-067) Parandusettepanekute ülevaatamisel peab olema võimalik:
-
-parandusettepanekust loobuda;
-
-asendada vana tõlkeversioon uuega (vana versioon muutub nähtamatuks);
-
-aktsepteerida uus tõlkeversioon lisaks olemasolevale (jäävad kehtima mõlemad versioonid). Sellisel juhul peab olema võimalik määrata tõlkeversiooni prioriteet (esimene, teine, kolmas, neljas, jne).
-
-[TB-TP-068](https://wiki.rik.ee/requirements/KT/TB-TP-068) Parandusettepanekuid peab saama teha kõikide süsteemis olevate tõlkemälude kohta.
-
-[TB-TP-069](https://wiki.rik.ee/requirements/KT/TB-TP-069) Tõlkemälu muutmise raames peab olema võimalik muuta tõlkemälu üldiseid parameetreid (keelesuunad, faili nimi jne) ning tõlkemälu sisu. Süsteemis peavad olema vähemalt järgmised valikud:
-
-parandusettepanekute ülevaatamine – teistelt kasutajatelt tulnud parandusettepanekute ülevaatamine (aktsepteerimine või nendest loobumine).
-
-Tõlkemälu sisu muutmine (tõlkemälu sisu muutmine, prioriteetide määramine jne).
-
-Tõlkemälu üldiste parameetrite muutmine (valdkond, keelesuunad jm).
-
-[TB-TP-070](https://wiki.rik.ee/requirements/KT/TB-TP-070) Tõlkemälu sisu muutmisel kuvatakse kasutajale vähemalt järgmised andmed:
-
-algkeele ja sihtkeele tekstid;
-
-otsingu võimalus;
-
-„Asenda kõik“ valik.
-
-[TB-TP-071](https://wiki.rik.ee/requirements/KT/TB-TP-071) Parandusettepanekuid peab saama kinnitada ühekaupa või kogu tekstis korraga.
-
-## Tõlkemälu jagamise protsessi nõuded
-
-
-[TB-TP-072](https://wiki.rik.ee/requirements/KT/TB-TP-072) Tõlkemälu jagamise/tagasivõtmise õigus on tõlkemälu omanikul.
-
-[TB-TP-073](https://wiki.rik.ee/requirements/KT/TB-TP-073) Tõlkemälu peab saama jagada tõlkemälu lisamise hetkel ja hiljem haldamise moodulis (tõlkemälu üldiste parameetrite muutmise all).
-
-[TB-TP-074](https://wiki.rik.ee/requirements/KT/TB-TP-074) Tõlkemälule peab olema võimalik määrata vähemalt järgmised staatused:
-
-suletud – tõlkemälu on kasutamiseks kättesaadav ainult tõlkemälu omanikule;
-
-avatud – tõlkemälu on kasutamiseks kättesaadav kõikidele kasutajatele;
-
-osaliselt avatud – tõlkemälu on jagatud teatud kasutajatega (või asutustega).
-
-[TB-TP-075](https://wiki.rik.ee/requirements/KT/TB-TP-075) Tõlkemälu peab olema võimalik tagasi võtta.
-
-[TB-TP-076](https://wiki.rik.ee/requirements/KT/TB-TP-076) Kasutaja peab saama lisada põhjuse tõlkemälu tagasivõtmise kohta. Tõlkemälu tagasivõtmise põhjus kuvatakse kasutajale, kellega tõlkemälu eelnevalt jagati.
-
-[TB-TP-077](https://wiki.rik.ee/requirements/KT/TB-TP-077) Tõlkemälu tagasivõtmisel kinnitatud segmendid (tõlgitud tekst) ei muutu, kuid kinnitamata segmendid kaovad ära.
-
-[TB-TP-121](https://wiki.rik.ee/requirements/KT/TB-TP-121) Tõlkemälude nimekirja peab saama eksportida.
-
-
-
-### Tõlkemälu liitmise protsessi nõuded
-
-[TB-TP-078](https://wiki.rik.ee/requirements/KT/TB-TP-078) Tõlkemälusid peab olema võimalik liita. Näiteks liita üheks kõik eesti-inglise suunal olevad tõlkemälud, mis kuuluvad erinevatesse valdkondadesse.
-
-[TB-TP-079](https://wiki.rik.ee/requirements/KT/TB-TP-079) Kasutaja peab saama liita kõik tõlkemälud, mis on temale kättesaadavad. Liitmisel:
-
-luuakse uus tõlkemälu ning määratakse kõik esialgsed parameetrid;
-
-vanad tõlkemälud säilivad, kuni neid pole kehtetuks tunnistatud;
-
-tuleb teha valik, kas tõlkemälude liitmisel säilitatakse kõik erinevad tõlkevasted või ainult viimatine (st kui ühele lausele on 10 erinevat tõlkeversiooni, siis mis nendega tehakse).
-
-[TB-TP-080](https://wiki.rik.ee/requirements/KT/TB-TP-080) Tõlkemälusid ei ole võimalik lahutada.
-
-
-### Tõlkemälu kustutamise protsessi nõuded
-
-[TB-TP-081](https://wiki.rik.ee/requirements/KT/TB-TP-081) Tõlkemälu kustutamise õigus on tõlkemälu omanikul.
-
-[TB-TP-082](https://wiki.rik.ee/requirements/KT/TB-TP-082) Tõlkemälu kustutamisel peavad olema võimalikud vähemalt järgmised variandid:
-
-tõlkeversiooni kustutamine;
-
-kogu tõlkemälu kustutamine.
-
-[TB-TP-083](https://wiki.rik.ee/requirements/KT/TB-TP-083) Tõlkemälu kustutamisel peab saama lisada põhjuse, miks tõlkemälu kustutatakse.
-
-[TB-TP-084](https://wiki.rik.ee/requirements/KT/TB-TP-084) Tõlkemälu kustutamisel hoitakse tõlkemälu süsteemis 30 päeva. Tähtaja möödudes kustutatakse tõlkemälu süsteemist lõplikult.
-
-
-### Tõlkemälude valdkonnad II + etapis
-
-* Kaitseministeerium:
-
-riigikaitse.
-
-Keskkonnaministeerium:
-
-riigi keskkonna- ja looduskaitse;
-
-maa ja ruumiandmekogud;
-
-loodusvarade kasutamine, kaitse, taastootmine ja arvestamine;
-
-keskkonnajärelevalve;
-
-ilmavaatlused, loodus- ja mereuuringud, geoloogilised, kartograafilised ja geodeetilised tööd.
-
-* Kultuuriministeerium:
-
-kultuur,
-
-sport,
-
-muinsuskaitse,
-
-kunst.
-
-* Majandus- ja kommunikatsiooniministeerium:
-
-riigi majanduspoliitika;
-
-tööstus,
-
-kaubandus,
-
-energeetika,
-
-elamumajandus,
-
-ehitus,
-
-transport,
-
-liikluskorraldus ja liiklusohutus;
-
-informaatika ja telekommunikatsioon (tehnoloogia).
-
-* Maaeluministeerium:
-
-maaelu,
-
-põllumajandus,
-
-kalanduspoliitika,
-
-loomakaitse ning taimekaitse.
-
-*  Sotsiaalministeerium:
-
-riigi sotsiaalprobleemid;
-
-rahva tervise kaitse ja arstiabi;
-
-tööhõive,
-
-tööturg,
-
-töökeskkond ja töösuhted;
-
-sotsiaalne turvalisus;
-
-sotsiaalkindlustus.
-
-Välisministeerium:
-
-riigi välispoliitika;
-
-välislepingud ja välismajandusega seotud küsimused.
-
-
-Nimekiri ei ole lõplik ning võib täieneda vastavalt vajadustele. Kõik nimetatud valdkonnad võivad omakorda jaguneda ka alavaldkondadeks.
-
-
-## Otsing
-
-[TP-AOT](https://wiki.rik.ee/requirements/KT/TP-AOT)
-
-[TB-TP-016](https://wiki.rik.ee/requirements/KT/TB-TP-016) Peab olema võimalik näha statistikat tõlketellimuste lõikes ja mis oli nende tulemus (tõlgitud, toimetatud, parandatud jne). → statistika II etapp
-
-[TB-TP-017](https://wiki.rik.ee/requirements/KT/TB-TP-017) Peab olema võimalik otsingute tulemusi eksportida.  → II etapp: Statistika vaatamine ja eksportimine
-
-[TB-TP-110](https://wiki.rik.ee/requirements/KT/TB-TP-110) Tõlkeabitööriistas peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust). Peab saama otsida konteksti.
-
-Peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest.
-
-[TB-TP-111](https://wiki.rik.ee/requirements/KT/TB-TP-111) Peab olema võimalik tehtud otsinguid salvestada. 
-
-[TB-TP-112](https://wiki.rik.ee/requirements/KT/TB-TP-112) Peab olema võimalik otsingute tulemusi jagada teiste kasutajatega.
-
-[TB-TP-114](https://wiki.rik.ee/requirements/KT/TB-TP-114) Peab olema võimalik teha hägusat ehk fuzzy search-otsingut.
-Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või tekstis võivad sõna lõpud olla erinevad, kuid päringu tulemustes oleks soov selliseid ridu koos näha.
-
-[TB-TP-115](https://wiki.rik.ee/requirements/KT/TB-TP-115) Kiirotsingut ja detailotsingut peab saama teha kõikide objektide kohta, mis selguvad detailanalüüsi raames, kuid arvestada tuleb vähemalt järgmiste objektidega:
-
-tõlkemälud
-
-tellimused
-
-sõnastikud
-
-terminibaasid
-
-tõlkijad/toimetajad
-
-hinnakirjad
-
-[TB-TP-116](https://wiki.rik.ee/requirements/KT/TB-TP-116) Detailotsingu parameetrites peab saama määrata vähemalt järgmist:
-
-valdkond
-
-ajavahemik
-
-keelesuunad (lähtekeel ja sihtkeel eraldi)
-
-seotud kasutaja andmed (tõlkija, toimetaja, tellija jne nimi)
-
-seotud tellimuse nr
-
-seotud asutus
-
-Muud parameetrid peavad selguma detailanalüüsi raames.
-
-[TB-TP-117](https://wiki.rik.ee/requirements/KT/TB-TP-117) Juhul kui kasutaja trükib otsingulahtrisse, peab süsteem talle alates kolmandast tähemärgist automaatselt pakkuma kuni viis populaarsemat otsisõna, märksõna või fraasi.
-
-[TB-TP-019](https://wiki.rik.ee/requirements/KT/TB-TP-019) Infosüsteemis peavad olema valmis aruanded. Näiteks peab saama aruandesse siduda kokku tõlketellimuste ja tõlkijate andmeid või tellija ja tõlketellimuste andmeid. 
-
-[TB-TP-020](https://wiki.rik.ee/requirements/KT/TB-TP-020) Kõikide infosüsteemis kasutatud andmete põhjal peab saama aruandlusvahendi abil koostada aruandeid ja raporteid. 
-
-[TB-TP-021](https://wiki.rik.ee/requirements/KT/TB-TP-021) Süsteem peab võimaldama teha aruandeid tõlketellimuste, tõlkemälude, tõlkijate, toimetajate, tellijate kohta ning näha nendega seotud ajakulu, tähemärkide arvu, rahakulu jne. 
-
-[TB-TP-022](https://wiki.rik.ee/requirements/KT/TB-TP-022) Peab saama koostada koondaruandeid nii asutuse, valitsemisala kui kogu riigi lõikes (aruanded). Aruandeid saab vaadata, trükkida ja salvestada.
-
-[TB-TP-023](https://wiki.rik.ee/requirements/KT/TB-TP-023) Peab saama otsida tõlketellimuste juurde lisatud tekstifaili sisust.
-
-[TB-TP-119](https://wiki.rik.ee/requirements/KT/TB-TP-119) Peakasutaja peab saama andmebaasi väljade nimekirjast valida endale sobivad väljad, mille alusel süsteem otsingutulemused nimekirjana väljastab. 
-
-[TB-TP-120](https://wiki.rik.ee/requirements/KT/TB-TP-120) Peakasutaja peab saama süsteemis defineerida väljad, mille alusel kasutaja saab süsteemis otsingut teha.
-
-## Tekstiliigi tuvastamise võimalused (II etapp)
+## Tekstiliigi tuvastamise võimalused 
 Teksti valdkonna tuvastamise tööriista implementeerimine
 
-## Sisu toimetamine (II + etapp)
+
+
+## Sisu toimetamine 
 [TP-ST](https://wiki.rik.ee/requirements/KT/TP-ST) - Üldise tõlkemälude osas tulnud muudatusettepanekute ülevaatamine, vajadusel nende korrigeerimine, andmekaitsenõuete jälgimine ning muud tegevused, mis on seotud terminite lisamisega kesksesse andmebaasi ning tõlkemälude edastamisega masintõlkemootorile.
 
 [TB-TP-107](https://wiki.rik.ee/requirements/KT/TB-TP-107) Üldise tõlkemälu osas tulnud ettepanekud suunatakse sisutoimetajale. Sisutoimetaja peab saama üldise tõlkemälu osas tulnud muudatusettepanekuid muuta (täiendada sisu), aktsepteerida ning nendest loobuda.
@@ -682,7 +721,9 @@ täiendada/muuta tõlgitud tellimuse sisu;
 
 loobuda tõlgitud tellimuse suunamisest masintõlkemootorile, lisades põhjuse, miks on loobutud.
 
-# Sõnastike haldamine (II etapp)
+
+
+# Sõnastike haldamine 
 [TP-TMH](https://wiki.rik.ee/requirements/KT/TP-TMH) - Isiklike sõnastike loomine, muutmine, kehtetuks tunnistamine, eksportimine ja importimine.
 
 [TB-TP-122](https://wiki.rik.ee/requirements/KT/TB-TP-122) Kasutaja peab saama luua sõnastikke. Süsteemis olevaid sõnastikke peab saama:
@@ -695,10 +736,10 @@ kustutada
 
 muuta
 
-## Statistika vaatamine ja eksportimine (II etapp)
-Statistika mooduli lisamine
 
-## Tagasiside andmine (II+ etapp)
+
+
+## Tagasiside andmine 
 [TP-TA](https://wiki.rik.ee/requirements/KT/TP-TA) - Süsteemi töö, võimaluste ning tõlkekvaliteedi kohta tagasiside andmine.
 
 [TB-TP-085](https://wiki.rik.ee/requirements/KT/TB-TP-085) Tagasisidet peab saama anda iga süsteemi kasutaja sõltumata sellest, kas ta on või ei ole süsteemi sisse logitud.
@@ -867,7 +908,10 @@ toimetaja tehtud parandustest loobuda,
 viia sisse oma parandusi.
 
 
-## Avaandmete defineerimine ja eksportimise võimalused (III etapp)
+
+
+
+## Avaandmete defineerimine ja eksportimise võimalused
 
 [TP-AA](https://wiki.rik.ee/requirements/KT/TP-AA) - Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile.
 
@@ -915,6 +959,6 @@ _Märkus. 4. mai 2023 - 1. Tõlkemälude avaldamine ja avalikkusega jagamise pla
 
 
 
-## Lõppkasutajate koolitamine (sh teavituskampaaniad) II + III etapp
+## Lõppkasutajate koolitamine (sh teavituskampaaniad) 
 
 
