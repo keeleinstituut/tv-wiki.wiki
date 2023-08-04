@@ -233,17 +233,17 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
 
-1. Tähemärgipõhine analüüsi koostamise võimalused - analüüsida kas antud funktsionaalsus on vajalik
+1. Tõlketöö tähemärgipõhise analüüsi koostamise võimalused - analüüsida kas antud funktsionaalsus on vajalik
 
 1. Lisada mitmekeelsuse tugi Matecat'i
 
 1. Tõlke segmentide autori salvestamine/kuvamine Matecat'is - analüüsida kas on vajalik funktsionaalsus
 
-1. MateCat masintõlkeanalüüsi mahuarvestusse kaasamine
+1. MateCat masintõlkeanalüüsi kaasamine mahuarvestusse (CAT arvestus)
 
-1. Tellimuse tõlkemälude vahetamisel peab olema võimalik koostada uus analüüs ja/või luua Matecat'i järelanalüüsi funktsionaalsus. 
+1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi ja/või tuleb luua Matecat'i järelanalüüsi funktsionaalsus. 
 
-1. Tõlgitud tellimuse järelanalüüsi tegemine ja selle põhjal töötasude arvestamine 
+1. Süsteem peab võimaldama teha tõlgitud tellimusele järelanalüüsi ja selle põhjal arvutada töötasu
 
 1. Luua eeltõlkefunktsionaalsus:
    1. XLIFFi eeltõlkefunktsionaalsuse võimaluste kaardistamine
@@ -297,6 +297,8 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
    1. „Asenda kõik“ valik.
 
 1. Parandusettepanekuid peab saama kinnitada ühekaupa või kogu tekstis korraga.
+
+1. Tõlkemälu sisu muutmisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi.
 
 
 
@@ -405,28 +407,122 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 ## 1.9 Teavituste haldus kasutajaliidese kaudu
 
+1. Süsteemi teavitused peavad olema seadistatavad:
+   1. konkreetsete kasutajate juures;
+   1. asutuse töövoo juures.
+
+1. Kasutajale saadetud teavitusi peab saama kasutaja tasandil süsteemis vaadata
+
+1. Süsteemi teavituste saatmist peab saama välja/sisse lülitada
+
+1. Teavitusi (nende sisu) peab saama kohaldada kasutajaliidese kaudu 
+
+
+### 1.9.1 Süsteemi peavad lisanduma järgmised teavitused:
+
+1. Teavitused tõlkemälude muudatusettepanekute kohta
+   1. Teavitused tõlkemälu omanikule
+      * Tõlkemälu "Valdkond" kohta on tulnud uued muudatusettepanekud. Ettepanekutega saate tutvuda siin: ... (link)
 
 
 
-## 1.10 Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (kindlasti II ära analüüsida)
+
+
+## 1.10 Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (analüüs II etapp)
+
+Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile
+
+1. Avaandmete avaldamiseks luua tõlkekeskkonnas avaandmete moodul, mille eesmärgiks on perioodiliselt värskendada avaandmeteks kategoriseeritud andmeid ning teha need kättesaadavaks laiemale publikule avaandmete portaali kaudu
+   * Detailsemalt on avaandmete avaldamise viis kirjeldatud [eelanalüüsi dokumendis](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285) peatükis 3.3.9. Avaandmete eksportimise moodul.
+
+1. Avaandmete avalikustamisel peab olema võimalik:
+   1. valida objekt, mille andmeid soovitakse avaandmete portaalis avaldada;
+   1. lisada valitud objektile metaandmeid. Kohustuslikud ja võimalikud metaandmed on kirjeldatud siin: [Teabevärav (eesti.ee)](https://avaandmed.eesti.ee/instructions/andmestiku-lisamine-muutmine-ja-kustutamine).
+
+1. Avalikustada tuleb vähemalt järgmised andmed:
+   1. Õigustõlkide nimistu
+   1. Avalik tõlkemälu
+   1. Asutuste andmed, kes tõlkeplatvormi kasutavad
+   1. Statistika:
+       1. palju lehekülgi on aastas/kokku tõlgitud
+       1. palju lehekülgi on aastas/kvartalis tõlgitud erinevate keelesuundade lõikes
+       1. palju lehekülgi on aastas/kvartalis tõlgitud erinevate asutuste lõikes
+
+1. Koostada anonüümimiseerimise võimaluste detailanalüüs
+
+Andmete uuendamise sagedus sõltub asutuste töökorraldusest. Esialgu tuleb arvestada, et andmete uuendamine toimub järgnevalt:
+
+<br class="Apple-interchange-newline">
+
+Andmed | Uuendamise sagedus
+-- | --
+Õigustõlkide nimistu | Kord aastas
+Asutuste andmed, kes tõlkeplatvormi kasutavad | Kord aastas
+Avalik tõlkemälu | Kord kvartalis
+Statistika | Kord kvartalis
+
+### 1.10.1 Märkused
+
+1. tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)
+1. Tõlkemälude avaldamine ja avalikkusega jagamise plaanid Avaandmete portaalis (4. mai 2023). 
+    1. Avaandmete portaal lähtub avaliku teabe seadusest. Seal on andmeid kahte tüüpi: piiratud andmed ja avalikustatud andmed. Sellest lähtuvalt on vaja lahendust ka edaspidi TV tõlkemälude avaldamiseks. Otsustasime, et I etapi TV lahenduses mälude jagamine avaandmetesse ei toimu automaatselt, vaid asutused peaksid ise oma mälusid Avaandmete portaali avalikuks kasutamiseks andma. Tõlkevärava II etapi jaoks analüüsime täpsemalt tehnilist lahendust, et seda automaatseks teha (sh et tulevikus mitte duubeldada mälusid Avaandmete portaalis ja Tõlkeväravas, mõlemaid hoitakse Riigipilves). 
+    1. I etapi jaoks teeb Mari Peetris nö pilootprojektina katsetused seaduste mäludega. Infoks: Avaandmete portaal jagab Eesti avaandmeid ka teiste ELi riikidega (EU open data portal, seal võib olla teiste ELi riikide mälusid, millest võib ka meile kasu olla).
 
 
 
 ## 1.11 Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
 
+Uurida koostöövõimalusi Riikliku Keeletehnoloogiaplatvormiga (NLTP), et kasutada nende poolt välja arendatud veebilehtede automaattõlke moodulit
+
+NLTP: [NLTP: Riiklik Keeletehnoloogiaplatvorm](https://nltp.ut.ee/products/website-translator/about) 
+
+Veebilehtede tõlkimise koodibaas Githubis: [GitHub - tilde-nlp/website-translator: Website translation JS library for website localization](https://github.com/tilde-nlp/website-translator)
+
+1. Süsteem peab võimaldama veebilehti erinevatesse keeltesse tõlkida ja tõlget sobivaks kohaldada
+
 
 
 ## 1.12 Teise masintõlkemootori integreerimine
+
+Masintõlkemootori valik toimub vastavalt analüüsile. Valiku kriteeriumiteks on pakutav tõlkekvaliteet, toetatud keeled, töökiirus, kättesaadavus ja kasutamisele seatud limiidid
+
+1. Süsteem võimaldab valida masintõlkemootori valdkonda ja masintõlke ning tõlkemälu prioriteete 
+
+1. Süsteem võimaldab masintõlke domeeni automaattuvastust 
+   * MTee’s on antud funktsionaalsus olemas
+
+### 1.12.1 Masintõlke valdkonnad
+
+1. Masintõlkemootorite valdkondade esialgne nimekiri:
+   1. Õigusvaldkond
+   1. Keskkond ja kultuur
+   1. Haridus- ja sotsiaalvaldkond
+   1. Majandus
+   1. Üldine masintõlkemootor
+   1. Kriisivaldkond
+   1. Tervishoid
+
+Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkemootorite loomisel. Keskse tõlkekeskkonna arhitektuurimudeli koostamisel on arvestatud asjaoluga, et keskkonnaga võib ühendada mitu mootorit korraga ja vajadusel neid jooksvalt juurde lisada.
 
 
 
 ## 1.13 "Ametnik ise tõlgib" funktsionaalsus
 
+Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaalne ja lihtne, sisaldades vähimat võimaliku tegevuste arvu tõlketöö tegemiseks
+
+1. Ametnik peab saama luua endale projekti ning määrata sellele lihtsustatud töövoogu kus ta ise on teostaja
+
+1. Peab olema võimalik kasutada masintõlget oma projekti tõlkimisel (teksti ja faili tõlkimine)
+
 
 
 ## 1.14 Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
 
+EKT - Eesti keeletehnoloogia projekt
 
+1. Analüüsida vajalikke muudatusi ja võimalikke kohandusi tõlketööriistas, et saavutada sujuv koostoimimine kahe süsteemi vahel
+
+1. Link - TODO
 
 
 
@@ -467,88 +563,37 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 ## Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:
 
 
-
-
 ## Kasutajate ja rollide haldus
 
 [TB-TP-089](https://wiki.rik.ee/requirements/KT/TB-TP-089) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
 
 Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt lahkunud. Vastavad andmed liiguvad süsteemi RTIP-i kaudu. 
 
-Tundub pigem “nice to have”, võiks olla II etapis.
 
 
-## Klassifikaatorite haldus ja kõige vajalikumaid klassifikaatorid
+## Teavitused
 
+Süsteemi peavad lisanduma järgmised teavitused:
 
-[TB-TP-102](https://wiki.rik.ee/requirements/KT/TB-TP-002) - [TP-KH](https://wiki.rik.ee/requirements/KT/TP-KH)
+1. Avaliku kasutaja teavitused 
 
-Tõlketellimustele peab olema võimalik määrata loetletud staatuseid. Lisaks peab saama tõlketellimuse staatuseid hallata. Peavad olema võimalikud vähemalt järgmised staatused:
-( kõnetuvastus on III etapi nõue)
-Transkribeeritud
+   1. Teavitused projektide kohta
+       * Teavitame, et Teie tõlkeprojekti "Nimetus" ei ole viimase kolme kuu jooksul kasutatud. Tõlkeprojekt kustutatakse süsteemi poolt automaatselt 10 päeva pärast. Kui soovite tõlkeprojekti kasutamist jätkata, palun logige sisse .... (link).
 
-
-## Teavituste edasiarendus. Teavituste  haldus kasutajaliidese kaudu (II etapp) 
-[TB-TP-009](https://wiki.rik.ee/requirements/KT/TB-TP-009) - [TP-TH](https://wiki.rik.ee/requirements/KT/TP-TH)
-
-Süsteem peab saatma kasutajatele automaatseid teavitusi.
+   1. Teavitused tõlkemälude kohta
+       * Teavitame, et Teie tõlkemälu "Valdkond" ei ole viimase kolme kuu jooksul kasutatud. Tõlkemälu kustutatakse süsteemi poolt automaatselt 10 päeva pärast. Kui soovite tõlkemälu kasutamist jätkata, palun logige sisse .... (link).
 
 
 
+## Edasised liidestused
 
-[TB-TP-012](https://wiki.rik.ee/requirements/KT/TB-TP-012) - [TP-TH](https://wiki.rik.ee/requirements/KT/TP-TH)
-
-Süsteemi teavitused peavad olema seadistatavad:
-
-konkreetsete kasutajate juures;
-
-asutuse töövoo juures. 
-
-
-[TB-TP-013](https://wiki.rik.ee/requirements/KT/TB-TP-013) Teavitusi peab saama saata e-postiaadressidele, rakenduse sees. Kasutajale saadetud teavitusi peab saama kasutaja tasandil süsteemis vaadata.
-
-Ettepanek: I etapis võmaldame vaid meili teel teavitused.
-
- 
-
-### Süsteemis peavad olema vähemalt järgmised teavitused:
-
-2. Teavitused tõlkemälude muudatusettepanekute kohta
-
-2.1. Teavitused tõlkemälu omanikule
-
-Tõlkemälu "Valdkond" kohta on tulnud uued muudatusettepanekud. Ettepanekutega saate tutvuda siin: ... (link)
-
-3. Avaliku kasutaja teavitused 
-
-3.1. Teavitused projektide kohta
-
-Teavitame, et Teie tõlkeprojekti "Nimetus" ei ole viimase kolme kuu jooksul kasutatud. Tõlkeprojekt kustutatakse süsteemi poolt automaatselt 10 päeva pärast. Kui soovite tõlkeprojekti kasutamist jätkata, palun logige sisse .... (link).
-
-3.2. Teavitused tõlkemälude kohta
-
-Teavitame, et Teie tõlkemälu "Valdkond" ei ole viimase kolme kuu jooksul kasutatud. Tõlkemälu kustutatakse süsteemi poolt automaatselt 10 päeva pärast. Kui soovite tõlkemälu kasutamist jätkata, palun logige sisse .... (link).
-
-
-
-## Edasised liidestused (II ja III etapp)
 Väline CAT tool, järgmiste masintõlkemootorite (mudelite) integreerimine; Tõlkebüroodega liidestumine; Kvaliteedikontrolli tööriist; Terminibaaside lisamine - Esterm, IATE; Sõnastikud- EuroVoc; TM andmebaas - Euramis, Tõlkemälu asemel võib olla ka eTranslation liidestus, mis ongi ELi tekstide masintõlge - eTranslation või Eur-Lex;  Outlook; Dokumendihaldussüsteemid; Riigi Teataja; SAP; Avaandmete portaal; 
 
 
 
 
-## Tegevuste logimine ja logide vaatamise võimalus
-
-Logimine: [TB-TP-095](https://wiki.rik.ee/requirements/KT/TB-TP-095) Tõlkemälu sisu muutmisel või sõnastike terminite asendamisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi. [Auditlogide wiki's](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus)#:~:text=T%C3%B5lkem%C3%A4lu%20sisu%20muutmisel%20v%C3%B5i%20s%C3%B5nastike%20terminite%20asendamisel%20tuleb%20vastav%20tegevus%20logida%20ka%20objekti%20muudatusena%20ja%20muutjana%20kuvada%20kasutajat%2C%20kes%20muudatuse%20tegi.)
-
-_Kuna I etapis me ei saa TV's mälu sisu muuta (ainult segmente lisada) - siis seepärast on see nõue vaja viia II etappi!_
-
-
-
-
-
 ## Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
-Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll - III etapp
+Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll 
 
 ### Tõlketeenuse tellimine
 
@@ -609,9 +654,7 @@ Kvaliteedikontrolli integreeritud spell-checker peab töötama pidevalt teksti s
 
 
 
-
-### Toimetamine (III etapp)
-
+### Toimetamine
 
 [TB-KTT-010](https://wiki.rik.ee/requirements/KT/TB-KTT-010) Peab olema võimalik käivitada automaatset kvaliteedikontrolli.
 
@@ -672,27 +715,6 @@ II etapi tulem: Masintõlkemootori valdkonna valikuvõimalused ja masintõlke ni
 
 III etapi tulem: Tõlkemootori treeningmoodul
 
-### Masintõlke valdkonnad
-Masintõlkemootorite valdkondade esialgne nimekiri:
-
-Õigusvaldkond
-
-Keskkond ja kultuur
-
-Haridus- ja sotsiaalvaldkond
-
-Majandus
-
-Üldine masintõlkemootor
-
-Kriisivaldkond
-
-Tervishoid
-
-Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkemootorite loomisel. Keskse tõlkekeskkonna arhitektuurimudeli koostamisel on arvestatud asjaoluga, et keskkonnaga võib ühendada mitu mootorit korraga ja vajadusel neid jooksvalt juurde lisada.
-
-
-
 
 
 ## Tekstiliigi tuvastamise võimalused 
@@ -701,6 +723,7 @@ Teksti valdkonna tuvastamise tööriista implementeerimine
 
 
 ## Sisu toimetamine 
+
 [TP-ST](https://wiki.rik.ee/requirements/KT/TP-ST) - Üldise tõlkemälude osas tulnud muudatusettepanekute ülevaatamine, vajadusel nende korrigeerimine, andmekaitsenõuete jälgimine ning muud tegevused, mis on seotud terminite lisamisega kesksesse andmebaasi ning tõlkemälude edastamisega masintõlkemootorile.
 
 [TB-TP-107](https://wiki.rik.ee/requirements/KT/TB-TP-107) Üldise tõlkemälu osas tulnud ettepanekud suunatakse sisutoimetajale. Sisutoimetaja peab saama üldise tõlkemälu osas tulnud muudatusettepanekuid muuta (täiendada sisu), aktsepteerida ning nendest loobuda.
@@ -723,8 +746,7 @@ loobuda tõlgitud tellimuse suunamisest masintõlkemootorile, lisades põhjuse, 
 
 
 
-# Sõnastike haldamine 
-[TP-TMH](https://wiki.rik.ee/requirements/KT/TP-TMH) - Isiklike sõnastike loomine, muutmine, kehtetuks tunnistamine, eksportimine ja importimine.
+## Sõnastike haldamine 
 
 [TB-TP-122](https://wiki.rik.ee/requirements/KT/TB-TP-122) Kasutaja peab saama luua sõnastikke. Süsteemis olevaid sõnastikke peab saama:
 
@@ -735,6 +757,8 @@ importida
 kustutada
 
 muuta
+
+[TB-TP-095](https://wiki.rik.ee/requirements/KT/TB-TP-095) Tõlkemälu sisu muutmisel või sõnastike terminite asendamisel tuleb vastav tegevus logida ka objekti muudatusena ja muutjana kuvada kasutajat, kes muudatuse tegi.
 
 
 
@@ -906,56 +930,6 @@ toimetaja tehtud parandusi aktsepteerida,
 toimetaja tehtud parandustest loobuda,
 
 viia sisse oma parandusi.
-
-
-
-
-
-## Avaandmete defineerimine ja eksportimise võimalused
-
-[TP-AA](https://wiki.rik.ee/requirements/KT/TP-AA) - Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile.
-
-[TB-TP-123](https://wiki.rik.ee/requirements/KT/TB-TP-123) Avaandmete avalikustamisel peab olema võimalik:
-
-valida objekt, mille andmeid soovitakse avaandmete portaalis avaldada;
-
-lisada valitud objektile metaandmeid. Kohustuslikud ja võimalikud metaandmed on kirjeldatud siin: [Teabevärav (eesti.ee)](https://avaandmed.eesti.ee/instructions/andmestiku-lisamine-muutmine-ja-kustutamine).
-
-Avalikustada tuleb vähemalt järgmised andmed:
-
-Õigustõlkide nimistu
-
-Avalik tõlkemälu
-
-Asutuste andmed, kes tõlkeplatvormi kasutavad
-
-Statistika:
-
-* palju lehekülgi on aastas/kokku tõlgitud
-
-* palju lehekülgi on aastas/kvartalis tõlgitud erinevate keelesuundade lõikes
-
-* palju lehekülgi on aastas/kvartalis tõlgitud erinevate asutuste lõikes
-
-Andmete uuendamise sagedus sõltub asutuste töökorraldusest. Esialgu tuleb arvestada, et andmete uuendamine toimub järgnevalt:
-
-<br class="Apple-interchange-newline">
-
-Andmed | Uuendamise sagedus
--- | --
-Õigustõlkide nimistu | Kord aastas
-Asutuste andmed, kes tõlkeplatvormi kasutavad | Kord aastas
-Avalik tõlkemälu | Kord kvartalis
-Statistika | Kord kvartalis
-
-_Märkus: tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)_
-
-## Avaandmete kättesaadavaks tegemise viis ja koht
-Avaandmete avaldamiseks luuakse tõlkekeskkonnas avaandmete moodul, mille eesmärk on perioodiliselt värskendada avaandmeteks kategoriseeritud andmeid ning teha need kättesaadavaks laiemale publikule avaandmete portaali kaudu.
-
-Detailsemalt on avaandmete avaldamise viis kirjeldatud [arhitektuuri analüüsis ](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285)peatükis 3.3.9. Avaandmete eksportimise moodul.
-
-_Märkus. 4. mai 2023 - 1. Tõlkemälude avaldamine ja avalikkusega jagamise plaanid Avaandmete portaalis. Avaandmete portaal lähtub avaliku teabe seadusest. Seal on andmeid kahte tüüpi: piiratud andmed ja avalikustatud andmed. Sellest lähtuvalt on vaja lahendust ka edaspidi TV tõlkemälude avaldamiseks. Otsustasime, et I etapi TV lahenduses mälude jagamine avaandmetesse ei toimu automaatselt, vaid asutused peaksid ise oma mälusid Avaandmete portaali avalikuks kasutamiseks andma. Tõlkevärava II etapi jaoks analüüsime täpsemalt tehnilist lahendust seda automaatseks teha (sh et tulevikus mitte duubeldada mälusid Avaandmete portaalis ja Tõlkeväravas, mõlemaid hoitakse Riigipilves). 2. I etapi jaoks teeb Mari Peetris nö pilootprojektina katsetused seaduste mäludega. Infoks: Avaandmete portaal jagab Eesti avaandmeid ka teiste ELi riikidega (EU opaen data portal, seal võib olla teiste ELi riikide mälusid, millest võib ka meile kasu olla)._
 
 
 
