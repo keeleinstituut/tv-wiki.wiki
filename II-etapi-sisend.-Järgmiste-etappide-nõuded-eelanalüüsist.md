@@ -3,15 +3,15 @@
 II etappi on planeeritud järgnevad teemad
 
 1. Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
-1. Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
-1. Tellimuste loomine, korraldamine, tõlkimine - edasiarendused
+1. Kasutajate ja rollide haldus (edasiarendused: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
+1. Tellimuste loomine, korraldamine, tõlkimine (edasiarendused)
 1. Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
-1. Statistika vaatamine ja eksportimine. (Sh piiratud üld-otsing)
+1. Statistika vaatamine ja eksportimine (Sh piiratud üld-otsing)
 1. Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
-1. Tõlketööriista lisafunktsionaalsused / edasiarendus vastavalt I etapi kasutajate tagasisidele
+1. Tõlketööriista lisafunktsionaalsused (edasiarendused)
 1. Tõlkemälu haldamise funktsionaalsuse loomine
 1. Teavituste haldus kasutajaliidese kaudu
-1. Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (kindlasti II ära analüüsida)
+1. Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (analüüs II etapp)
 1. Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
 1. Teise masintõlkemootori integreerimine
 1. "Ametnik ise tõlgib" funktsionaalsus
@@ -63,7 +63,7 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 
 
-## 1.3 Tellimuste loomine, korraldamine, tõlkimine - edasiarendused
+## 1.3 Tellimuste loomine, korraldamine, tõlkimine (edasiarendused)
 
 1. Liidestus välise tõlketööriistaga ja tellimuste edastamine 
    * Peab olema võimalik tõlketellimust eksportida: kui välise süsteemiga on olemas liidestus, siis toimub tõlketellimuse ja tõlkemälude automaatne edastamine
@@ -152,7 +152,7 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
    * Kui tellijale teatud alamtellimuse töö ei sobi, siis parandustööde tellimisel peab saama alamtellimuste töövooge avada 
 
 
-## 1.5 Statistika vaatamine ja eksportimine. (Sh piiratud üld-otsing)
+## 1.5 Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
 
 1. Peab olema võimalik teha kiirotsingut üle kogu infosüsteemi märksõna, isikute ja tõlketellimuse numbri põhjal.
    * Analüüsida asutuste ülese otsingu vajadust ning vajadusel viia see III etappi
@@ -229,7 +229,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 
 
-## 1.7 Tõlketööriista lisafunktsionaalsused / edasiarendus vastavalt I etapi kasutajate tagasisidele
+## 1.7 Tõlketööriista lisafunktsionaalsused (edasiarendused)
 
 1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
 
@@ -265,6 +265,8 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 1. Tõlkemälusid peab saama jagada teiste kasutajatega (detailid on p 1.8.3)
 
 1. Tõlkemälu saab jagada ainult vastava tõlkemälu haldur (omanik).
+
+1. Peab olema võimalik joondada kokku algteksti ja sihtteksti segmentide kaupa (lähteteksti ja sihtteksti laused joondatakse paralleelseteks ühtseteks segmentideks ning transporditakse seejärel tõlkemälusse).
 
 
 
@@ -422,9 +424,13 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 1. Teavitused tõlkemälude muudatusettepanekute kohta
    1. Teavitused tõlkemälu omanikule
-      * Tõlkemälu "Valdkond" kohta on tulnud uued muudatusettepanekud. Ettepanekutega saate tutvuda siin: ... (link)
+      * Tõlkemälu nr ${translationMemoryID} kohta on tulnud uued muudatusettepanekud. Ettepanekutega saate tutvuda siin: ${ProjectLink}”
 
-
+1. Teavitused tellimuse kohta
+   1. Tellijale saadetavad teavitused (II etapp saab ise sättida kas soovitakse või mitte, I etapp jäävad need välja, et mitte liigselt spämmida tellijat):
+      * "Tellimus nr ${projectID} on teostaja poolt vastuvõetud ja töös. Tellimuse andmetega saab tutvuda siin: ${ProjectLink}”
+      * "Tellimus nr ${projectID} on tõlgitud. Tellimuse andmetega saab tutvuda siin: ${ProjectLink}”
+      * "Tellimus nr ${projectID} on toimetatud. Tellimuse andmetega saab tutvuda siin: ${ProjectLink}”
 
 
 
@@ -462,7 +468,7 @@ Statistika | Kord kvartalis
 
 ### 1.10.1 Märkused
 
-1. tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)
+1. Tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)
 1. Tõlkemälude avaldamine ja avalikkusega jagamise plaanid Avaandmete portaalis (4. mai 2023). 
     1. Avaandmete portaal lähtub avaliku teabe seadusest. Seal on andmeid kahte tüüpi: piiratud andmed ja avalikustatud andmed. Sellest lähtuvalt on vaja lahendust ka edaspidi TV tõlkemälude avaldamiseks. Otsustasime, et I etapi TV lahenduses mälude jagamine avaandmetesse ei toimu automaatselt, vaid asutused peaksid ise oma mälusid Avaandmete portaali avalikuks kasutamiseks andma. Tõlkevärava II etapi jaoks analüüsime täpsemalt tehnilist lahendust, et seda automaatseks teha (sh et tulevikus mitte duubeldada mälusid Avaandmete portaalis ja Tõlkeväravas, mõlemaid hoitakse Riigipilves). 
     1. I etapi jaoks teeb Mari Peetris nö pilootprojektina katsetused seaduste mäludega. Infoks: Avaandmete portaal jagab Eesti avaandmeid ka teiste ELi riikidega (EU open data portal, seal võib olla teiste ELi riikide mälusid, millest võib ka meile kasu olla).
@@ -519,16 +525,16 @@ Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaaln
 
 EKT - Eesti keeletehnoloogia projekt
 
+Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatika vigade parandust - [link](http://193.40.154.207/docs)
+
+
 1. Analüüsida vajalikke muudatusi ja võimalikke kohandusi tõlketööriistas, et saavutada sujuv koostoimimine kahe süsteemi vahel
 
-1. Link - TODO
 
 
 
 
-# 2. Järgmiste etappide nõuded
-
-##  Võimalik üldnimekiri III etapi töödest:
+# 2. Võimalik üldnimekiri III etapi töödest
 
 1. Avalikkusele mõeldud ülejäänud vaated; projektide, tõlkemälude haldamine jne (isik ise tõlgib lihtsustatud kujul edasiarendused, nn projekti loomine ise tõlkimiseks).  (poolitatud II etappis loodava funktsiooniga 'Ametinik ise tõlgib')
 1. Kahe esimese etapi jooksul lisandunud liidesed
@@ -557,12 +563,12 @@ EKT - Eesti keeletehnoloogia projekt
     1. Tradosega ühendamise plugin MTeega (NLTP https://nltp.ut.ee/about#/)
 
 
+# 3. Nõuded eelanalüüsis
+
+**Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:**
 
 
-## Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:
-
-
-## Kasutajate ja rollide haldus
+## 3.1 Kasutajate ja rollide haldus
 
 [TB-TP-089](https://wiki.rik.ee/requirements/KT/TB-TP-089) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
 
@@ -570,7 +576,7 @@ Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt la
 
 
 
-## Teavitused
+## 3.2 Teavitused
 
 Süsteemi peavad lisanduma järgmised teavitused:
 
@@ -584,14 +590,14 @@ Süsteemi peavad lisanduma järgmised teavitused:
 
 
 
-## Edasised liidestused
+## 3.3 Edasised liidestused
 
 Väline CAT tool, järgmiste masintõlkemootorite (mudelite) integreerimine; Tõlkebüroodega liidestumine; Kvaliteedikontrolli tööriist; Terminibaaside lisamine - Esterm, IATE; Sõnastikud- EuroVoc; TM andmebaas - Euramis, Tõlkemälu asemel võib olla ka eTranslation liidestus, mis ongi ELi tekstide masintõlge - eTranslation või Eur-Lex;  Outlook; Dokumendihaldussüsteemid; Riigi Teataja; SAP; Avaandmete portaal; 
 
 
 
 
-## Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
+## 3.4 Tellimuste loomine, korraldamine ja tõlkimine (ehk sisemise tõlkimise tööriista kasutamist)
 Kõnetuvastusmoodul, toimetamise funktsionaalsus, kvaliteedikontroll 
 
 ### Tõlketeenuse tellimine
@@ -650,6 +656,16 @@ Kvaliteedikontrolli tulemina luuakse raport – tõlkija/toimetaja käib raporti
 
 Kvaliteedikontrolli integreeritud spell-checker peab töötama pidevalt teksti sisestamise ajal (Selgitus: a la Wordi lahendus. Selline lähenemine ei tekita süsteemile täiendavat koormust).→ III etapp
 
+### Tellimuse tagastamine 
+
+[TB-TTPTT-001](https://wiki.rik.ee/requirements/KT/TB-TTPTT-001) Kasutaja peab saama tõlkemälu süsteemi üles laadida.
+
+Tõlkemälude võimalikud formaadid on [TB-TP-058](https://wiki.rik.ee/requirements/KT/TB-TP-058)
+
+Tavakasutaja kõikide tõlkemälude maht saab olla kokku 1GB ( [TB-AK-023](https://wiki.rik.ee/requirements/KT/TB-AK-023) ). Ühe lisatava faili maht saab olla maksimaalselt 20MB. 
+
+Ametniku tõlkemälu maksimaalne maht ei ole piiratud.
+
 
 
 
@@ -699,14 +715,14 @@ toimetaja kommentaarid.
 
 
 
-## Anonümiseerimise teenus 
+## 3.5 Anonümiseerimise teenus 
 
 analüüs II etapp, arendus III etapp
 
 
 
 
-## Järgnevate masintõlkemootorite integreerimine
+## 3.6 Järgnevate masintõlkemootorite integreerimine
 
 Lisame masintõlkemootoreid (I etapis ainult MTee), vaja täpsustada sihtkasutajatega.
 
@@ -716,12 +732,12 @@ III etapi tulem: Tõlkemootori treeningmoodul
 
 
 
-## Tekstiliigi tuvastamise võimalused 
+## 3.7 Tekstiliigi tuvastamise võimalused 
 Teksti valdkonna tuvastamise tööriista implementeerimine
 
 
 
-## Sisu toimetamine 
+## 3.8 Sisu toimetamine 
 
 [TP-ST](https://wiki.rik.ee/requirements/KT/TP-ST) - Üldise tõlkemälude osas tulnud muudatusettepanekute ülevaatamine, vajadusel nende korrigeerimine, andmekaitsenõuete jälgimine ning muud tegevused, mis on seotud terminite lisamisega kesksesse andmebaasi ning tõlkemälude edastamisega masintõlkemootorile.
 
@@ -745,7 +761,7 @@ loobuda tõlgitud tellimuse suunamisest masintõlkemootorile, lisades põhjuse, 
 
 
 
-## Sõnastike haldamine 
+## 3.9 Sõnastike haldamine 
 
 [TB-TP-122](https://wiki.rik.ee/requirements/KT/TB-TP-122) Kasutaja peab saama luua sõnastikke. Süsteemis olevaid sõnastikke peab saama:
 
@@ -762,7 +778,7 @@ muuta
 
 
 
-## Tagasiside andmine 
+## 3.10 Tagasiside andmine 
 [TP-TA](https://wiki.rik.ee/requirements/KT/TP-TA) - Süsteemi töö, võimaluste ning tõlkekvaliteedi kohta tagasiside andmine.
 
 [TB-TP-085](https://wiki.rik.ee/requirements/KT/TB-TP-085) Tagasisidet peab saama anda iga süsteemi kasutaja sõltumata sellest, kas ta on või ei ole süsteemi sisse logitud.
@@ -782,7 +798,7 @@ Märkus: tagasiside funktsioon peab töötama nagu Google translate'i tagasiside
 
 
 
-## Avalikkusele mõeldud protsessid
+## 3.11 Avalikkusele mõeldud protsessid
 
 [TB-AK-001](https://wiki.rik.ee/requirements/KT/TB-AK-001) Süsteem peab teostama tekstianalüüsi lisatud faili kohta. Tekstianalüüsi tulemusena kuvatakse kasutajale aruanne, mis sisaldab:
 
@@ -932,6 +948,46 @@ viia sisse oma parandusi.
 
 
 
-## Lõppkasutajate koolitamine (sh teavituskampaaniad) 
+## 3.12 Lõppkasutajate koolitamine (sh teavituskampaaniad) 
+
+
+
+# 4. I etapis lisandunud nõuded mille rakendamist kaaluda III+ etapis
+
+## 4.1 Bürokratti liidestamine TV-sse
+
+1. Liidestus
+
+1. Abitekste kasutada Bürokrati treeningtekstidena. Kui bürokratt ei suuda kasutaja küsimusele vastata, siis suunab küsimuse kasutajatoele. Vaadata üle mis formaadis me sõnastame kasutaajliidese abitekstid. 
+
+## 4.2 Töövood
+
+1. Kehvakvaliteediliste pdf dokumentide Word'i konverteerimine kui töövoo osa - pdf dokumente mida vaja Word'i konverteerida (kuna kvaliteet on halb, siis ilmselt manuaalse tööta ei ole võimalik seda lahendada). Tulevikus saaks määrata ühe kindla inimese, kes teeb tehnilist tööd.
+
+1. Digiallkirjastatud dokumentide eeltöötlus - digiallkirjastatud dokumendid on vaja enne tõlkimist lahti pakkida.
+
+1. Tõlgete digiallkirjastamine - Kohtutes tuleb kõik tõlked peale valmimist digiallkirjastada. Praegu tekitab see juurde omajagu lisatööd, ideaalis võiks tõlkija teha ka digiallkirjastamise CATis. 
+
+1. Hinnapakkumiste küsimine töövoo osana- Tellija küsib hinda, Tõlkijad annavad hinna ja läheb tagasi tellijale. Kui on suuremahuliste tõlketööde tegemine, siis tahavad lisaks hinnale ka teist kriteeriumi juurde mille alusel pakkumust vastu võtta.
+
+1. Edaspidine plaan võiks olla, et lähte keel võiks olla mitmes keeles - sisendkeele põhjal jaguneks tellimus mitmeks projektiks. (esialgu jagame sihtkeele põhjal).
+
+1. Keelata failide alla laadimise (nagu nt MemoQs, ka see võimalus peaks Tõlkevärava CATis olemas olema) ja failid liiguksid edasi tagasi turvaliselt ainult serveris. See lahendus tõstaks oluliselt turvalisust. Praegu ei omata ülevaadet, kuhu ja kelle arvutisse fail alles jääb ning mis sellega edasi tehakse. 
+
+1. Vandetõlkidele lisavajadus - falide edasi-tagasi saatmine: “muudetud/korrigeeritud” staatused võivad vajalikud olla
+
+## 4.3 Hinnakirjad
+
+1. Oma hinnakirjade seadistamise võimalused teostajatele ja tõlkebüroodele
+
+1. Hinnakirja lisamine üleslaadides -  Kas saaks teha templiit faili? Seal oleks kirjas suund, hind, ühik. Kuidas välja näeb? Tellijad/tõlkijad lepivad kokku formaadi ja seda võiks küsida riigihanke lisana, Tõlkevärav toetaks selle üles laadimist. Mitu asutust ja Tõlkefirmad lepiksid omavahel kokku. Parima tava dokument luua? 
+
+## 4.4 Liidestused
+
+1. RTIP liidestus, et teha kooskõlastamist töövoo osana - Rahandusministeerium kooskõlastab RTIPis, hinnapakkumised lähevad sinna ja seal vaadatakse üle (ülevaatajateks on üldiselt tellija rollis oleva ametniku juht ja finantsjuht).
+
+
+
+
 
 
