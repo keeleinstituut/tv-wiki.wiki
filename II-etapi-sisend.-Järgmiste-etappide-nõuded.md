@@ -563,7 +563,7 @@ Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatika 
     1. Tradosega ühendamise plugin MTeega (NLTP https://nltp.ut.ee/about#/)
 
 
-# 3. Nõuded eelanalüüsis
+# 3. III+ etapi nõuded eelanalüüsist
 
 **Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:**
 
@@ -952,7 +952,9 @@ viia sisse oma parandusi.
 
 
 
-# 4. I etapis lisandunud nõuded mille rakendamist kaaluda III+ etapis
+# 4. III+ etapi nõuded I etapi detailanalüüsist 
+
+Siin peatükis on loetletud ideed/nõuded mis selgusid I etapi kasutajaintervjuude käigus, kuid mis jäid II etapi arendusplaanist välja.
 
 ## 4.1 Bürokratti liidestamine TV-sse
 
