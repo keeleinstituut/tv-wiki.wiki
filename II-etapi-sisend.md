@@ -28,10 +28,10 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
     * Kasutajad saavad valida millist tellimuste infot nad tellimuste /alamtellimuste vaates näha soovivad
 
 1. Süsteemihalduri kasutajaliides. Võimalikud funktsionaalused millele läbi kasutajaliidese ligipääs luuakse:  
-    * klassifikaatorite haldus 
-    * süsteemiüleste töövoogude haldus
-    * asutuste kontode loomine
-    * muud süsteemiülesed seaded
+    1. klassifikaatorite haldus 
+    1. süsteemiüleste töövoogude haldus
+    1. asutuste kontode loomine
+    1. muud süsteemiülesed seaded
 
 1. Abitekstide kasutajaliideses haldamine
     * Abitekste on võimalik lisada, muuta ja kustutada kasutajaliidese kaudu
@@ -166,9 +166,10 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 1. Peab olema võimalik otsingute tulemusi eksportida.  
 
-1. Tõlkeabitööriistas peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust). 
-    * Peab saama otsida konteksti.
-    * Peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest.
+1. Tõlkeabitööriistas: 
+    1. peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust) 
+    1. peab saama otsida konteksti
+    1. peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest
 
 1. Peab olema võimalik tehtud otsinguid salvestada. 
 
