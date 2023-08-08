@@ -27,9 +27,11 @@
     1. Tradosega ühendamise plugin MTeega (NLTP https://nltp.ut.ee/about#/)
 
 
-# 2. III+ etapi nõuded eelanalüüsist
+# 2. III etapi nõuded eelanalüüsist
 
-**Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III+ etappi:**
+Eelanalüüsi dokument: [Keskse tõlkemooduli ärianalüüs ning prototüübi loomine](https://wiki.rik.ee/pages/viewpage.action?pageId=82480426)
+
+**Allpool toodud nõuded on välja jäänud I ja II etapist. Analüüsida mida neist kaasata III etappi:**
 
 
 ## 2.1 Kasutajate ja rollide haldus
@@ -416,29 +418,31 @@ viia sisse oma parandusi.
 
 
 
-# 3. III+ etapi nõuded I etapi detailanalüüsist 
+# 3. III etapi nõuded I etapi detailanalüüsist 
 
 Siin peatükis on loetletud ideed/nõuded mis selgusid I etapi kasutajaintervjuude käigus, kuid mis jäid II etapi arendusplaanist välja.
 
 ## 3.1 Bürokratti liidestamine TV-sse
 
-1. Liidestus
+1. Liidestuse tegemine
 
 1. Abitekste kasutada Bürokrati treeningtekstidena. Kui bürokratt ei suuda kasutaja küsimusele vastata, siis suunab küsimuse kasutajatoele. Vaadata üle mis formaadis me sõnastame kasutaajliidese abitekstid. 
 
-## 3.2 Töövood
+## 3.2 Tellimused
 
-1. Kehvakvaliteediliste pdf dokumentide Word'i konverteerimine kui töövoo osa - pdf dokumente mida vaja Word'i konverteerida (kuna kvaliteet on halb, siis ilmselt manuaalse tööta ei ole võimalik seda lahendada). Tulevikus saaks määrata ühe kindla inimese, kes teeb tehnilist tööd.
+1. Mitme lähtekeele lisamine tellimusele - sisendkeele põhjal jaguneks tellimus mitmeks projektiks. (esialgu jagame sihtkeele põhjal).
 
 1. Digiallkirjastatud dokumentide eeltöötlus - digiallkirjastatud dokumendid on vaja enne tõlkimist lahti pakkida.
 
 1. Tõlgete digiallkirjastamine - Kohtutes tuleb kõik tõlked peale valmimist digiallkirjastada. Praegu tekitab see juurde omajagu lisatööd, ideaalis võiks tõlkija teha ka digiallkirjastamise CATis. 
 
+1. Keelata failide alla laadimine (nagu nt MemoQs, ka see võimalus peaks Tõlkevärava CATis olemas olema) ja failid liiguksid edasi tagasi turvaliselt ainult serveris. See lahendus tõstaks oluliselt turvalisust. Praegu ei omata ülevaadet, kuhu ja kelle arvutisse fail alles jääb ning mis sellega edasi tehakse. 
+
+## 3.3 Töövood
+
+1. Kehvakvaliteediliste pdf dokumentide Word'i konverteerimine kui töövoo osa - pdf dokumente mida vaja Word'i konverteerida (kuna kvaliteet on halb, siis ilmselt manuaalse tööta ei ole võimalik seda lahendada). Tulevikus saaks määrata ühe kindla inimese, kes teeb tehnilist tööd.
+
 1. Hinnapakkumiste küsimine töövoo osana- Tellija küsib hinda, Tõlkijad annavad hinna ja läheb tagasi tellijale. Kui on suuremahuliste tõlketööde tegemine, siis tahavad lisaks hinnale ka teist kriteeriumi juurde mille alusel pakkumust vastu võtta.
-
-1. Edaspidine plaan võiks olla, et lähte keel võiks olla mitmes keeles - sisendkeele põhjal jaguneks tellimus mitmeks projektiks. (esialgu jagame sihtkeele põhjal).
-
-1. Keelata failide alla laadimise (nagu nt MemoQs, ka see võimalus peaks Tõlkevärava CATis olemas olema) ja failid liiguksid edasi tagasi turvaliselt ainult serveris. See lahendus tõstaks oluliselt turvalisust. Praegu ei omata ülevaadet, kuhu ja kelle arvutisse fail alles jääb ning mis sellega edasi tehakse. 
 
 1. Vandetõlkidele lisavajadus - falide edasi-tagasi saatmine: “muudetud/korrigeeritud” staatused võivad vajalikud olla
 
