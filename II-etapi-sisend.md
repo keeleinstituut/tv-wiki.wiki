@@ -45,7 +45,7 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 ## 1.2 Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
 
-1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal tellimusi oma tõlkidele edasi suunata
+1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal asutustelt tulnud tellimusi oma tõlkidele edasi suunata (I etapis koordineerivad tõlketellimusi ainult asutuste tõlkekorraldajad)
 
    1. Tõlkebürool on oma institutsioon. Tõlkebüroo institutsioon peab nägema teise institutsiooni (asutuse) projekte ja peab saama neid muuta ja asutuse institutsioonile need tagasi saata.
    1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega 
