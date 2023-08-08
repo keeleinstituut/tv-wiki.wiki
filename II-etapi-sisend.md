@@ -158,17 +158,17 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
    * Analüüsida asutuste ülese otsingu vajadust ning vajadusel viia see III etappi
 
 1.  Otsingu tegemisel peab saama määrata:
-   1. otsitakse ainult kasutajaga seotud asjadest;
-   1. otsitakse valitud asutusega seotud asjadest;
-   1. otsitakse üle kogu infosüsteemi.
+    1. otsitakse ainult kasutajaga seotud asjadest
+    1. otsitakse valitud asutusega seotud asjadest
+    1. otsitakse üle kogu infosüsteemi
 
 1. Peab olema võimalik näha statistikat tõlketellimuste lõikes ja mis oli nende tulemus (tõlgitud, toimetatud, parandatud jne). 
 
 1. Peab olema võimalik otsingute tulemusi eksportida.  
 
-1. Tõlkeabitööriistas peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust). Peab saama otsida konteksti.
-
-Peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest.
+1. Tõlkeabitööriistas peab saama otsida tõlgitavas, tõlgitud, toimetamata ja toimetatud tekstis, kommentaarides, avalikus ja isiklikus tõlkemälus, liidestatud sõnastikes (terminibaasidest ja isiklikust sõnastikust). 
+    * Peab saama otsida konteksti.
+    * Peab olema võimalik otsida kõikidest varasemalt tõlgitud tekstidest.
 
 1. Peab olema võimalik tehtud otsinguid salvestada. 
 
@@ -193,7 +193,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
    1. seotud tellimuse nr
    1. seotud asutus
 
-   * Muud parameetrid peavad selguma detailanalüüsi raames.
+   * **Muud parameetrid peavad selguma detailanalüüsi raames.**
 
 1. Juhul kui kasutaja trükib otsingulahtrisse, peab süsteem talle alates kolmandast tähemärgist automaatselt pakkuma kuni viis populaarsemat otsisõna, märksõna või fraasi.
 
@@ -222,7 +222,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
    * Kalendris on näha tellimuste kuupäevad ja kellaajad
 
 1. Tellimuste kalender asutusele - süsteem peab kuvama asutuse kalendris kõiki selle asutuse tellimusi
-   * Kalendris on näha, mis kuupäeval, mis kell ja kes tellimust täidab
+   * Kalendris on näha mis kuupäeval, mis kell ja kes tellimust täidab
 
 1. Tõlkekorraldaja puhkuse korral peab süsteem saatma tellimuse tõlkekorraldaja asendajale
 
@@ -239,11 +239,11 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 1. Tõlke segmentide autori salvestamine/kuvamine Matecat'is - analüüsida kas on vajalik funktsionaalsus
 
-1. MateCat masintõlkeanalüüsi kaasamine mahuarvestusse (CAT arvestus)
+1. Kaasta MateCat masintõlkeanalüüs mahuarvestusse (CAT arvestus)
 
-1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi ja/või tuleb luua Matecat'i järelanalüüsi funktsionaalsus. 
+1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi ja/või tuleb luua Matecat'i järelanalüüsi funktsionaalsus (1.7.7). 
 
-1. Süsteem peab võimaldama teha tõlgitud tellimusele järelanalüüsi ja selle põhjal arvutada töötasu
+1. Süsteem peab võimaldama teha tõlgitud tellimusele järelanalüüsi ja selle põhjal arvutama töötasu
 
 1. Luua eeltõlkefunktsionaalsus:
    1. XLIFFi eeltõlkefunktsionaalsuse võimaluste kaardistamine
@@ -288,7 +288,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 1. Parandusettepanekuid peab saama teha kõikide süsteemis olevate tõlkemälude kohta.
 
 1. Tõlkemälu muutmise raames peab olema võimalik muuta tõlkemälu üldiseid parameetreid (keelesuunad, faili nimi jne) ning tõlkemälu sisu. Süsteemis peavad olema vähemalt järgmised valikud:
-   1. parandusettepanekute ülevaatamine – teistelt kasutajatelt tulnud parandusettepanekute ülevaatamine (aktsepteerimine või nendest loobumine).
+   1. Parandusettepanekute ülevaatamine – teistelt kasutajatelt tulnud parandusettepanekute ülevaatamine (aktsepteerimine või nendest loobumine).
    1. Tõlkemälu sisu muutmine (tõlkemälu sisu muutmine, prioriteetide määramine jne).
 
    1. Tõlkemälu üldiste parameetrite muutmine (valdkond, keelesuunad jm).
@@ -337,7 +337,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 1. Tõlkemälusid ei ole võimalik lahutada.
 
-* PS! Analüüsida kas eraldi liitmise funktsionaalsus on vajalik kuna tõlkemälude eksport/import on I etapis kaetud
+* **PS! Analüüsida kas eraldi liitmise funktsionaalsus on vajalik kuna tõlkemälude eksport/import on I etapis kaetud**
 
 
 ### 1.8.5 Tõlkemälu kustutamine
@@ -525,7 +525,7 @@ Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaaln
 
 EKT - Eesti keeletehnoloogia projekt
 
-Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatika vigade parandust - [link](http://193.40.154.207/docs)
+Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatikavigade parandust - [link](http://193.40.154.207/docs)
 
 
 1. Analüüsida vajalikke muudatusi ja võimalikke kohandusi tõlketööriistas, et saavutada sujuv koostoimimine kahe süsteemi vahel
