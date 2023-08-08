@@ -36,9 +36,7 @@ Eelanalüüsi dokument: [Keskse tõlkemooduli ärianalüüs ning prototüübi lo
 
 ## 2.1 Kasutajate ja rollide haldus
 
-[TB-TP-089](https://wiki.rik.ee/requirements/KT/TB-TP-089) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH)
-
-Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt lahkunud. Vastavad andmed liiguvad süsteemi RTIP-i kaudu. 
+[TB-TP-089](https://wiki.rik.ee/requirements/KT/TB-TP-089) - [TP-KKH](https://wiki.rik.ee/requirements/KT/TP-KKH) Ametniku kasutajakonto peab sulguma automaatselt siis, kui ametnik on töölt lahkunud. Vastavad andmed liiguvad süsteemi RTIP-i kaudu. 
 
 
 
