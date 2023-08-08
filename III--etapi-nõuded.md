@@ -422,11 +422,14 @@ viia sisse oma parandusi.
 
 Siin peatükis on loetletud ideed/nõuded mis selgusid I etapi kasutajaintervjuude käigus, kuid mis jäid II etapi arendusplaanist välja.
 
-## 3.1 Bürokratti liidestamine TV-sse
+## 3.1 Bürokrati liidestamine TV-sse
 
 1. Liidestuse tegemine
+    * Github: https://github.com/buerokratt
 
 1. Abitekste kasutada Bürokrati treeningtekstidena. Kui bürokratt ei suuda kasutaja küsimusele vastata, siis suunab küsimuse kasutajatoele. Vaadata üle mis formaadis me sõnastame kasutaajliidese abitekstid. 
+   * Treeningtekstid on RASA formaadis: https://rasa.com/docs/rasa/training-data-format/
+
 
 ## 3.2 Tellimused
 
