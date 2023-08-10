@@ -285,7 +285,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketööriista MateCat'i koodibaasi muuta / edasiarendada.
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1.[CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
+   1. [CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
 
 1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
 
@@ -310,7 +310,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 ## 1.8 Tõlkemälu haldamise funktsionaalsuse loomine
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1.[Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
 
 
 ### 1.8.1 Tõlkemälu haldamine 
@@ -471,7 +471,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 ## 1.9 Teavituste haldus kasutajaliidese kaudu
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1.[Teavitused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-20.-Teavitusmoodul,--S%C3%B5numiteenus-(emailid))
+   1. [Teavitused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-20.-Teavitusmoodul,--S%C3%B5numiteenus-(emailid))
 
 1. Süsteemi teavitused peavad olema seadistatavad:
    1. konkreetsete kasutajate juures;
@@ -547,8 +547,7 @@ Statistika | Kord kvartalis
 
 ## 1.11 Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
 
-* Teemaga seonduv dokumentatsioon I etapist:
-   1. -
+* Teemaga seonduv dokumentatsioon I etapist: - 
 
 Uurida koostöövõimalusi Riikliku Keeletehnoloogiaplatvormiga (NLTP), et kasutada nende poolt välja arendatud veebilehtede automaattõlke moodulit
 
