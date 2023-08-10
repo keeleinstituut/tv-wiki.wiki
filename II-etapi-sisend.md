@@ -1,6 +1,12 @@
 # 1. II etapi sisend
 
-II etappi on planeeritud järgnevad teemad
+Tõlkevärava II etapi arendustööd on jätk I etapis tehtud töödele, I etapi analüüsi dokumentatsioon on leitav: [Tõlkevärava Github'i](https://github.com/keeleinstituut/tv-tolkevarav) Wiki alamlehtedel 1 kuni B24. 
+
+Iga II etapi teema juurde (1.1-1.14) on lisatud ka täpsemad viited Wiki alamlehtedele kus on teemaga seonduv I etapi dokumentatsioon.
+
+I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dymn7L1gGoAOK27/EKI-t%C3%B5lkev%C3%A4rav?type=design&node-id=0-1&mode=design).
+
+**II etappi on planeeritud järgnevad teemad**
 
 1. Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
 1. Kasutajate ja rollide haldus (edasiarendused: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
@@ -17,9 +23,21 @@ II etappi on planeeritud järgnevad teemad
 1. "Ametnik ise tõlgib" funktsionaalsus
 1. Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
 
+
+
 ## 1.1 Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
 
-Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõningad arendused mis võiksid antud teema alla kategoriseeruda:
+Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad arendused mis võiksid antud teema alla kategoriseeruda.
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Tellimused vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#41-tellimused-projects-list-view)
+   1. [Klassifikaatorid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/2.-Klassifikaatorid,-baasfunktsionaalsus-(Klassifikaatorite-haldus-ja-k%C3%B5ige-vajalikumaid-klassifikaatorid))
+   1. [Töövood, Camunda](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Asutuste loomine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus)#8-script-for-the-institution-and-user)
+   1. [Abitekstid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-24.-Kasutajaliidese-abitekstid)
+   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
+   1. [Auditlogid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus))
+   
 
 1. Avalehe seadistamine
     * Kasutajad saavad valida millist infot nad avalehel näha soovivad
@@ -28,6 +46,7 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
     * Kasutajad saavad valida millist tellimuste infot nad tellimuste /alamtellimuste vaates näha soovivad
     * Luua kasutajate jaoks eelseadistatud ja salvestatud filtreerimisvalikud, et kasutaja saaks loendist valida oma eelistatud filtreerimisvaate, et ei oleks vajadust iga kord filtreid seadistada
 
+
 1. Süsteemihalduri kasutajaliides. Võimalikud funktsionaalused millele läbi kasutajaliidese ligipääs luuakse:  
     1. klassifikaatorite haldus 
     1. süsteemiüleste töövoogude haldus
@@ -35,16 +54,24 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
     1. muud süsteemiülesed seaded
 
 1. Abitekstide kasutajaliideses haldamine
-    * Abitekste on võimalik lisada, muuta ja kustutada kasutajaliidese kaudu
+    1. Abitekste on võimalik lisada, muuta ja kustutada kasutajaliidese kaudu
+
 
 1. Teostajate hinnakirja valuutade lisamine
-    * Teostajatae andmebaasi hinnakirjades on võimalik valida rahaühikuks ka teisi valuutasid peale Euro
+    1. Teostajate andmebaasi hinnakirjades on võimalik valida rahaühikuks ka teisi valuutasid peale Euro
 
 1. Auditlogide konfigureerimine
-    * Ausutus saab ise konfigureerida kas teatud auditlogid salvestatakse või mitte
+    1. Ausutus saab ise konfigureerida kas teatud auditlogid salvestatakse või mitte
+
+
 
 
 ## 1.2 Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Sisselogimine ja autentimine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/1.-Sisselogimine--&--autentimine-(Kasutajate-ja-rollide-haldus))
+   1. [Rollihaldus](https://github.com/keeleinstituut/tv-tolkevarav/wiki/4.-Rollihalduse-moodul-(Kasutajate-ja-rollide-haldus))
+   1. [Autoriseerimine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus))
 
 1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal asutustelt tulnud tellimusi oma tõlkidele edasi suunata (I etapis koordineerivad tõlketellimusi ainult asutuste tõlkekorraldajad)
 
@@ -66,12 +93,23 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 ## 1.3 Tellimuste loomine, korraldamine, tõlkimine (edasiarendused)
 
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Tellija vaade, Tellimused, Alamtellimused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [CAT tööriista liidestus](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse tagastamine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-15.-Tellimuse-tagastamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Masintõlge](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
+
+
 1. Liidestus välise tõlketööriistaga ja tellimuste edastamine 
    * Peab olema võimalik tõlketellimust eksportida: kui välise süsteemiga on olemas liidestus, siis toimub tõlketellimuse ja tõlkemälude automaatne edastamine
    * Arutada kui oluline see on ja millises etapis vajalik!
 
 1. Tellimuse failide lisamisel peab käivituma tekstianalüüs
-   * Analüüsi tulemusena kuvatakse failide maht
+   * Analüüsi tulemusena kuvatakse iga üksiku faili maht (sõnade ja/või tähemärkide arv)
 
 1. Tõlketellimuse aktsepteerimise korral luuakse koondraport, mis sisaldab järgmisi andmeid:
    1. tõlke- ja toimetamistööde maksumus
@@ -88,7 +126,9 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 1. Peab olema võimalik tühistatud tellimust taastada
 
 1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid 
-   * kasutajale kohaldatud töövoogudes on salvestatud milliseid kasutajad külge määratakse, 
+   1. Otsing toimub süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
+   1. Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkebüroodest või teavitus ressursi puudumise kohta.
+   1. Kasutajale kohaldatud töövoogudes on salvestatud milliseid kasutajad külge määratakse, 
        * valitud kasutajatele päringu saatmise ajastamine
        * on seotud teemaga "Töövoogude seadistamise täiendavad võimalused" (p 1.4)
 
@@ -98,10 +138,6 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 1. Tellimuse tagastamisel peab kasutaja saama tõlkemälu süsteemi üles laadida 
    * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
-
-1. Süsteem peab automaatselt otsima majasisest ressurssi ja tõlkebüroosid. 
-   1. Otsing toimub süsteemis registreeritud koosseisuliste tõlkijate ja tõlkebüroode seast.
-   1. Otsingu tulemuseks on nimekiri sobivatest koosseisulistest tõlkijatest/tõlkebüroodest või teavitus ressursi puudumise kohta.
 
 1. Tekstianalüüsi tulemustes peab kuvama eelnevalt määratud seadistusi (kasutaja seadistustes):
    1. tõlkemälude ja masintõlke kasutamise prioriteedid 
@@ -131,8 +167,14 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
    1. Parandatud majavälise tõlketellimuse tagastamisel saadetakse tellijale ja tõlkekorraldajale teavitus, et tellimus on parandatud.
 
 
-
 ## 1.4 Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Töövood](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+
 
 1. Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu:
    1. osalejate lisamine/eemaldamine (osaleb ainult tellija või tellija ja tõlkekorraldaja);
@@ -150,10 +192,14 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
    1. Teostamisel (started) - ülesanne on töös
 
 1. Töövoos ülesande eelmisesse sammu tagasi saatmise võimaluste edasi arendus
+   * Lisada teostajatele võimalus saata töö eelmisesse ülesandesse
    * Kui tellijale teatud alamtellimuse töö ei sobi, siis parandustööde tellimisel peab saama alamtellimuste töövooge avada 
 
 
 ## 1.5 Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
 
 1. Peab olema võimalik teha kiirotsingut üle kogu infosüsteemi märksõna, isikute ja tõlketellimuse numbri põhjal.
    * Analüüsida asutuste ülese otsingu vajadust ning vajadusel viia see III etappi
@@ -216,6 +262,10 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 ## 1.6 Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
 
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Kalender](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-19.-Kalender)
+   1. [Teostajate lisamine alamtellimuse ülesandele](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#82-flow-adding-vendors-from-database)
+
 1. Peab olema võimalik näha teostajate tellimustega hõivatuse astet
 
 1. Suulistele tõlketellimustele teostajate otsimisel kasutatakse kalendrit, kus on näha kõik teostaja aktsepteeritud tellimused ja nende kuupäevad ning kellaajad
@@ -230,8 +280,12 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 
 
+## 1.7 Tõlketööriista lisafunktsionaalsused
 
-## 1.7 Tõlketööriista lisafunktsionaalsused (edasiarendused)
+All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketööriista MateCat'i koodibaasi muuta / edasiarendada.
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1.[CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
 
 1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
 
@@ -243,7 +297,8 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 1. Kaasta MateCat masintõlkeanalüüs mahuarvestusse (CAT arvestus)
 
-1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi ja/või tuleb luua Matecat'i järelanalüüsi funktsionaalsus (1.7.7). 
+1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi
+   * Kui Matecat projekt on loodud, siis I etapis enam uut analüüsi ei koostata (Matecat baasfunktsionaalsus). On vaja funktsionaalsus, et vahetaeds juba loodud projektis tõlkemälusid, tuleks koostada ka uus analüüs.
 
 1. Süsteem peab võimaldama teha tõlgitud tellimusele järelanalüüsi ja selle põhjal arvutama töötasu
 
@@ -253,6 +308,10 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 
 ## 1.8 Tõlkemälu haldamise funktsionaalsuse loomine
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1.[Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+
 
 ### 1.8.1 Tõlkemälu haldamine 
 
@@ -411,6 +470,9 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 ## 1.9 Teavituste haldus kasutajaliidese kaudu
 
+* Teemaga seonduv dokumentatsioon I etapist:
+   1.[Teavitused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-20.-Teavitusmoodul,--S%C3%B5numiteenus-(emailid))
+
 1. Süsteemi teavitused peavad olema seadistatavad:
    1. konkreetsete kasutajate juures;
    1. asutuse töövoo juures.
@@ -437,6 +499,12 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 
 
 ## 1.10 Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (analüüs II etapp)
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Asutuse andmed](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#6-managing-institutions-data)
+   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
 
 Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile
 
@@ -479,6 +547,9 @@ Statistika | Kord kvartalis
 
 ## 1.11 Avaliku sektori veebilehtede automaattõlge (uurida võimalusi koostööks NLTPga)
 
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. -
+
 Uurida koostöövõimalusi Riikliku Keeletehnoloogiaplatvormiga (NLTP), et kasutada nende poolt välja arendatud veebilehtede automaattõlke moodulit
 
 NLTP: [NLTP: Riiklik Keeletehnoloogiaplatvorm](https://nltp.ut.ee/products/website-translator/about) 
@@ -490,6 +561,9 @@ Veebilehtede tõlkimise koodibaas Githubis: [GitHub - tilde-nlp/website-translat
 
 
 ## 1.12 Teise masintõlkemootori integreerimine
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Masintõlge](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
 
 Masintõlkemootori valik toimub vastavalt analüüsile. Valiku kriteeriumiteks on pakutav tõlkekvaliteet, toetatud keeled, töökiirus, kättesaadavus ja kasutamisele seatud limiidid
 
@@ -515,6 +589,11 @@ Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkem
 
 ## 1.13 "Ametnik ise tõlgib" funktsionaalsus
 
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [Tellija vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Töövood](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+
 Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaalne ja lihtne, sisaldades vähimat võimaliku tegevuste arvu tõlketöö tegemiseks
 
 1. Ametnik peab saama luua endale projekti ning määrata sellele lihtsustatud töövoogu kus ta ise on teostaja
@@ -524,6 +603,9 @@ Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaaln
 
 
 ## 1.14 Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
+
+* Teemaga seonduv dokumentatsioon I etapist:
+   1. [CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
 
 EKT - Eesti keeletehnoloogia projekt
 
