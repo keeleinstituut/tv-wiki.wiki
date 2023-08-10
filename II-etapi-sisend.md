@@ -26,6 +26,7 @@ Tööd saab kokku leppida II etapi alguses. Järgnevalt on välja toodud mõning
 
 1. Tellimuste vaate (tulpade) seadistamine
     * Kasutajad saavad valida millist tellimuste infot nad tellimuste /alamtellimuste vaates näha soovivad
+    * Luua kasutajate jaoks eelseadistatud ja salvestatud filtreerimisvalikud, et kasutaja saaks loendist valida oma eelistatud filtreerimisvaate, et ei oleks vajadust iga kord filtreid seadistada
 
 1. Süsteemihalduri kasutajaliides. Võimalikud funktsionaalused millele läbi kasutajaliidese ligipääs luuakse:  
     1. klassifikaatorite haldus 
