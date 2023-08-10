@@ -23,7 +23,7 @@ I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dy
 1. "Ametnik ise tõlgib" funktsionaalsus
 1. Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
 
-
+* Nõuded, mis on planeeritud III etappi on leitavad siit: [III etapi nõuded](https://github.com/keeleinstituut/tv-tolkevarav/wiki/III--etapi-n%C3%B5uded)
 
 ## 1.1 Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
 
