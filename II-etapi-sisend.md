@@ -6,7 +6,7 @@ Iga II etapi teema juurde (1.1-1.14) on lisatud ka täpsemad viited Wiki alamleh
 
 I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dymn7L1gGoAOK27/EKI-t%C3%B5lkev%C3%A4rav?type=design&node-id=0-1&mode=design).
 
-**II etappi on planeeritud järgnevad teemad**
+**II etappi on planeeritud järgnevad teemad:**
 
 1. Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
 1. Kasutajate ja rollide haldus (edasiarendused: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
