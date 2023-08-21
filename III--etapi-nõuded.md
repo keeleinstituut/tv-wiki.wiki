@@ -320,6 +320,7 @@ algkeel ja sihtkeel
 
 Üleslaetava faili võimalikud formaadid on: Microsoft Word, Excel, PowerPoint, OpenOffice, Adobe, Adobe PageMaker6.5, Adobe InDesign CS, Adobe FrameMaker 7, HTML, XML, SGML, XLIFF, Interleaf/Quicksilver, StarOffice, Clipboard, Helifailid (wav/mp3/ogg/amr/mp2).
 
+
 [TB-AK-018](https://wiki.rik.ee/requirements/KT/TB-AK-018) Avalehel peab olema kuvatud tagasiside andmise võimalus.
 
 [TB-AK-019](https://wiki.rik.ee/requirements/KT/TB-AK-019) Sisselogitud kasutajal peab olema võimalik kasutada tõlkimiseks oma tõlkemälu ja sõnastikke.
@@ -438,6 +439,9 @@ Siin peatükis on loetletud ideed/nõuded mis selgusid I etapi kasutajaintervjuu
 1. Tõlgete digiallkirjastamine - Kohtutes tuleb kõik tõlked peale valmimist digiallkirjastada. Praegu tekitab see juurde omajagu lisatööd, ideaalis võiks tõlkija teha ka digiallkirjastamise CATis. 
 
 1. Keelata failide alla laadimine (nagu nt MemoQs, ka see võimalus peaks Tõlkevärava CATis olemas olema) ja failid liiguksid edasi tagasi turvaliselt ainult serveris. See lahendus tõstaks oluliselt turvalisust. Praegu ei omata ülevaadet, kuhu ja kelle arvutisse fail alles jääb ning mis sellega edasi tehakse. 
+
+1. Lähtefailide formaat: Järgnevad formaadid mida kasutajad intervjuudes välja tõid, kuid MateCat ei toeta nende tõlkimist: msg, asice, zip, 7z, eml, jpg, akt, xst
+   * Kaaluda lisaarendust, et tagada antud formaadis lähtefailide üleslaadimine ja tõlketööriistas tõlkimine ning tagasi alg formaati konverteerimine
 
 ## 3.3 Töövood
 
