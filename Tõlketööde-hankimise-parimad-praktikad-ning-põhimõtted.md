@@ -64,7 +64,7 @@ Tõlkemälu tuleb ülevõtmisel kontrollida, et oleks tagatud tõlkemälu kvalit
 Kui asutuses ei ole kasutusel tõlkeabiprogramme, kuid on olemas tõlked ja nende lähtetekstid, on võimalik nende tekstide alusel luua tõlkemälu (seda nimetatakse tekstide joondamiseks). Kui seda teenust soovitakse tõlketeenuse pakkujalt, tuleb arvestada lisatasuga, sest tekstide joondamine tõlkemälu saamiseks võtab samuti aega. Kui on valmisolek seda ise luua, siis on selleks võimalik kasutada tõlkeabitööriistasid, aga ka vabavaralisi veebipõhiseid lahendusi, näiteks [Matecati](https://www.matecat.com/plugins/aligner/index#/) tööriista „Aligner".
 Tõlkemälude tasuta loomist pakub ka [ELRC](https://www.lr-coordination.eu/), aidates luua kõigile vabalt kasutatavad paralleelkorpuseid. ELRC teenus sobib seega kõigile asutustele, kelle dokumendid pole mõeldud ainult sisemiseks kasutamiseks.
 
-Tõlkemälu tuleks avalikustada avaandmete teabeväravas ([avaandmed.eesti.ee](https://avaandmed.eesti.ee/)), kuna see aitab kaasa eestikeelse keeletehnoloogia arengule ja aitab vähendada avalikus sektoris tõlgetele kuluvat aega ja raha.
+Tõlkemälu tuleks avalikustada avaandmete teabeväravas ([avaandmed.eesti.ee](https://avaandmed.eesti.ee/)), kuna see aitab kaasa eestikeelse keeletehnoloogia arengule ja aitab vähendada avalikus sektoris tõlgetele kuluvat aega ja raha. Eesti avaandmete portaal jagab avaandmeid ka teiste ELi riikidega ([EU opaen data portal](https://data.europa.eu/en), seal võib olla tõlkemälusid, millest võib ka meile kasu olla).
 
 
 # **Tõlkeabiprogrammide kasutamine**
