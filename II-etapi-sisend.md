@@ -22,6 +22,7 @@ I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dy
 1. Teise masintõlkemootori integreerimine
 1. "Ametnik ise tõlgib" funktsionaalsus
 1. Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
+1. Veebiliikluse analüütika tööriistade analüüs
 
 * Nõuded, mis on planeeritud III etappi on leitavad siit: [III etapi nõuded](https://github.com/keeleinstituut/tv-tolkevarav/wiki/III--etapi-n%C3%B5uded)
 
@@ -612,6 +613,10 @@ Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatikav
 
 
 1. Analüüsida vajalikke muudatusi ja võimalikke kohandusi tõlketööriistas, et saavutada sujuv koostoimimine kahe süsteemi vahel
+
+## 1.15 Veebiliikluse analüütika tööriistade analüüs
+
+* Avaliku TV osa veebiliikluse analüüs peaks toimuma Matoma, GA vm vahendiga. Analüüsida ja täpsustada vastavad nõuded (GPDR jms järgimine, kasutajatele vähene sekkumine st eelistatult nii et ei peaks nõusolekuid küsima jms).
 
 
 
