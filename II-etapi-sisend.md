@@ -316,6 +316,8 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 
 ### 1.8.1 Tõlkemälu haldamine 
 
+1. Tõlkemälude halduse vaates peab olema võimalik näha viimase impordi ajajälge ja imporditud segmentide arvu
+
 1. Peab olema võimalik teha tõlkemälu uuendamise ettepanekuid.
 
 1. Tõlkemälu uuendamise ettepanekuid peab saama teha iga kasutaja oma rollist sõltumata.
