@@ -78,7 +78,7 @@ Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
 Tellimusega seotud üksikasjad.
 
 **1. Tellimuse tüüp**  
-Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja tüüpide lühenditest:  
+Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja nende lühenditest:  
 Suuline tõlge – S  
 Järeltõlge – JÄ  
 Sünkroontõlge – SÜ  
@@ -105,25 +105,25 @@ Vandetõlge – VT
 
 **2. Valdkond**  
 Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
-Arhiivindus – ARH  
-Avalik kord ja sisejulgeolek – ASP  
-Eelarvepoliitika – EAP  
-Finants– ja kindlustuspoliitika – FKP  
-Haridus – HAR  
-Justiitshalduspoliitika – JHP  
-Kinnisvara– ja osaluspoliitika – KOP  
-Kodakondsuse, rände ja identiteedihaldus – KRI  
-Kriisireguleerimine ja päästetööd – KPT  
-Kriminaalpoliitika – KRP  
-Maksu– ja tollipoliitika – MTP  
-Noorte– ja keelepoliitika – NKP  
-Õiguspoliitika – ÕIP  
-Piirivalve – PRV  
-Rahvastiku– ja perepoliitika – RPP  
-Riigiraamatupidamine – RRP  
-Riiklik statistika – RST  
-Seadusetõlked – SET  
-Teadus – TEA  
+- Arhiivindus – ARH  
+- Avalik kord ja sisejulgeolek – ASP  
+- Eelarvepoliitika – EAP  
+- Finants– ja kindlustuspoliitika – FKP  
+- Haridus – HAR  
+- Justiitshalduspoliitika – JHP  
+- Kinnisvara– ja osaluspoliitika – KOP  
+- Kodakondsuse, rände ja identiteedihaldus – KRI  
+- Kriisireguleerimine ja päästetööd – KPT  
+- Kriminaalpoliitika – KRP  
+- Maksu– ja tollipoliitika – MTP  
+- Noorte– ja keelepoliitika – NKP  
+- Õiguspoliitika – ÕIP  
+- Piirivalve – PRV  
+- Rahvastiku– ja perepoliitika – RPP  
+- Riigiraamatupidamine – RRP  
+- Riiklik statistika – RST  
+- Seadusetõlked – SET  
+- Teadus – TEA  
 
 **3. Tähtaeg**  
 Tähtaeg viitab tellimusele määratud valmimise ajale.
