@@ -47,7 +47,7 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 - Tühistatud – tühistatud tellimus  
 - Tellijale edastatud – tellijale saadetud valmis tellimus  
 - Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
-- Parandatud – tellijale saadetud valmis tellimus  
+- Parandatud – tellijale saadetud parandatud valmis tellimus  
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 ## Tellimuse detailid
@@ -165,8 +165,8 @@ Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksu
 - Tühistatud – tühistatud tellimus  
 - Tellijale edastatud – tellijale saadetud valmis tellimus  
 - Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
-- Parandatud – tellijale saadetud valmis tellimus  
-- Vastu võetud – poolt tellija vastu võetud valmis tellimus
+- Parandatud – tellijale saadetud muudatustega valmis tellimus  
+- Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 ## Minu ülesanded
 
