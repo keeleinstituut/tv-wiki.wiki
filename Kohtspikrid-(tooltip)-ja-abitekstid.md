@@ -218,10 +218,11 @@ Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab
 
 ## Teostajate andmebaas
 
-Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kelle rolliks on määratud „Tõlkija“, „Toimetaja“ või mõni muu asutuse enda loodud roll, mis on mõeldud teostajatele. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsa menüüst „Kasutajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
- Iga teostaja konto andmete all saab hallata temaga seotud hinnakirju ja temaga kokkulepitud analüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja kirjutada tema kohta kommentaare. Teostaja ise enda konto külge lisatud silte ja kommentaare ei näe. Need on mõeldud asutuse siseseks kasutamiseks (eelkõige tõlkekorraldajale).
- Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid.
- Tõlkevärava kasutajate kontod on seotud kasutaja pärisnimega ja tema isikukoodiga. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab asutuse väline partner (nt FIE; OÜ, vms) mitte eraisik või põhikohaga töötaja, siis soovitame teostajale lisada ka ärinime või viite koostöövormile. Kui asutus kasutab hankepartnerist tõlkebürood, siis soovitame hankepartneri töötajatele (tõlkebüroo tõlkekorraldajatele või projektijuhtidele) Tõlkeväravasse eraldi kontod luua ja nad enda kasutajate ja teostajate andmebaasi lisada.
+Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kes on teostajate andmebaasi lisatud. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsa menüüst „Kasutajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
+
+Iga teostaja konto andmete all saab hallata temaga seotud hinnakirju ja temaga kokkulepitud analüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja kirjutada tema kohta kommentaare. Teostaja ise enda konto külge lisatud silte ja kommentaare ei näe. Need on mõeldud asutuse siseseks kasutamiseks (eelkõige tõlkekorraldajale). Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid.
+
+Tõlkevärava kasutajate kontod on seotud kasutaja pärisnimega ja tema isikukoodiga. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab asutuse väline partner (nt FIE; OÜ, vms) mitte eraisik või põhikohaga töötaja, siis soovitame teostajale lisada ka ärinime või viite koostöövormile. Kui asutus kasutab hankepartnerist tõlkebürood, siis soovitame hankepartneri töötajatele (tõlkebüroo tõlkekorraldajatele või projektijuhtidele) Tõlkeväravasse eraldi kontod luua ja nad enda kasutajate ja teostajate andmebaasi lisada.
 
 [BREAK]
 
