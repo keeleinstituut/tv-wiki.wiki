@@ -322,7 +322,15 @@ Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetes
 ## Auditlogid
 
 Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.  
-Logidest saab vaadata järgmist: kasutajate sisse-ja väljalogimine; kasutajate lisamine/deaktiveerimine/arhiveerimine; teostajate andmete muutmine; tellimuste lisamine/muutmine/tühistamine; rollide lisamine/muutmine/kustutamine; süsteemiteadete saatmine; failide lisamine/kustutamine/eksportimine.
+Logidest saab vaadata järgmist:
+- kasutajate sisse-ja väljalogimine;
+- kasutajate lisamine/deaktiveerimine/arhiveerimine;
+- teostajate andmete muutmine;
+- tellimuste lisamine/muutmine/tühistamine;
+- rollide lisamine/muutmine/kustutamine;
+- süsteemiteadete saatmine;
+- failide lisamine/kustutamine/eksportimine.
+
 Logisid säilitatakse kuni 6 kuud.
 
 [BREAK]
@@ -334,6 +342,7 @@ Soovitame Tõlkeväravasse luua järgmised rollidi:
 * tõlkija;  
 * toimetaja;  
 * asutuse peakasutaja.  
+
 Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde luua, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
 
 [BREAK]
