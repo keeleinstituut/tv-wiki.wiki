@@ -269,6 +269,8 @@ Kui puudub soovi mälusid teiste asutustega või avalikkusega jagada, siis tuleb
 
 [BREAK]
 
+Tõlkemällu saab importida olemasolevaid mälusid. Tõlkeväravasse importimiseks sobib .tmx faililaiendiga tõlkemälufail.
+
 ## Tellimuste aruande eksport
 
 Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande tellimuste andmetest. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõiki tellimused olenemata sellest kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
