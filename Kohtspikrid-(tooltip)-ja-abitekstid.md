@@ -1,6 +1,6 @@
 # User management view
 
-## User management (Kasutajate haldus)
+## Kasutajate haldus
 
 **Kasutaja lisamine**
 
