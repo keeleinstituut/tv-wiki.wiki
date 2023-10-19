@@ -26,9 +26,303 @@ Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuse luua. Arh
 
 ## Kasutajate lisamine
 
-Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit. Kasutaja(te) lisamine töötab vaid selle malliga.
- Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
+Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit. Kasutaja(te) lisamine töötab vaid selle malliga. Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
 
+# TELLIMUSED
 
+## Tellimused
+
+Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimusi.
+Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki tellimusi.
+Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, staatuse ja maksumuse järgi.
+
+[BREAK]
+
+**Tellimuste staatused**  
+Uus – tellija loodud uus tellimus
+Registreeritud – tõlkekorraldajale tööse registreeritud tellimus
+Tühistatud – tühistatud tellimus
+Tellijale edastatud – tellijale saadetud valmis tellimus
+Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus
+Parandatud – tellijale saadetud valmis tellimus 
+Vastu võetud – poolt tellija vastu võetud valmis tellimus
+
+## Tellimuse detailid
+
+Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse alg-ja valmisfaile.
+Tellimuse üldandmeid ja sellega seotud alamtellimusi saab muuta tõlkekorraldaja rolliga kasutaja.
+Tellija rolliga kasutaja (kellele on vastav privileeg) saab tellimuse üldandmetes muuta vaid tellimuse omaniku nime (isik, kelle nimele tellimus on tehtud).
+
+[BREAK]
+
+## Tellimuse lisamine
+
+Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
+ - Määrata tellija (isik, kelle nimele tellimus vormsitatakse ja/või kellele valmis tellimus tagasi saadetakse).
+ - Määrata tõlkekorraldaja, kellele tellimus suunatakse. Selle välja võib ka tühjaks jätta.
+ - Määrata tellimuse tüüp. See on teenus, mida soovitakse tellida.
+ - Määrata tellimuse valdkond.
+ - Määrata tellimusele soovitud valmimise aeg.
+ - Kirjutada tõlkekorraldajale tellimuse erijuhised (näiteks tõlke vormistamise soov, kasutatava terminoloogia erisoovid või muud vajalikud juhised).
+ - Kirjutada viitenumber (olenevalt asutusest võib siia märkida asutusesiseselt kokkulepitud viis tellimusi nimetada/nummerdada). Selle välja võib ka tühjaks jätta.
+ - Määrata algkeel ja sihtkeel(ed).
+ - Lisada tõlgitav(ad) fail(id).
+ - Lisada soovi korral abifail(id) ja määra nendele tüüp (abifail, stiilijuhis või terminibaas). Abifail on materjal, mis võib tellimuse teostamisel olla vajalik (nt varasemad tõlked, algfailiga seotud dokumendid või muu taustamaterjal).
+ Kõiki tellimuse parameetreid ja faile saab hiljem tõlkekorraldaja vajadusel muuta ja täiendada.
+
+[BREAK]
+
+Tellimusega seotud üksikasjad.
+
+**1. Tellimuse tüüp**
+Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja tüüpide lühenditest:
+Suuline tõlge – S
+Järeltõlge – JÄ	
+Sünkroontõlge – SÜ
+Viipekeel – VK
+Tõlkimine(CAT), Ülevaatus – T
+Tõlkimine(CAT) – T
+Tõlkimine, Ülevaatus – T
+Tõlkimine – T
+Toimetamine, Ülevaatus – TO
+Toimetamine – TO
+Toimetatud tõlge, Ülevaatus – TO
+Toimetatud tõlge – TT
+Tõlkimine(CAT), Toimetamine, Ülevaatus – TT
+Tõlkimine(CAT), Toimetamine – TT
+Tõlkimine, Toimetamine, Ülevaatus – TT
+Tõlkimine, Toimetamine – TT
+Käsikirjaline tõlge, Ülevaatus – KT
+Käsikirjaline tõlge – KT
+Terminoloogia töö – TR
+Vandetõlge (CAT), ülevaatus – VT
+Vandetõlge (CAT) – VT
+Vandetõlge, Ülevaatus – VT
+Vandetõlge – VT
+
+**2. Valdkond**
+Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:
+Arhiivindus – ARH
+Avalik kord ja sisejulgeolek – ASP
+Eelarvepoliitika – EAP
+Finants– ja kindlustuspoliitika – FKP
+Haridus – HAR
+Justiitshalduspoliitika – JHP
+Kinnisvara– ja osaluspoliitika – KOP
+Kodakondsuse, rände ja identiteedihaldus – KRI
+Kriisireguleerimine ja päästetööd – KPT
+Kriminaalpoliitika – KRP
+Maksu– ja tollipoliitika – MTP  
+Noorte– ja keelepoliitika – NKP
+Õiguspoliitika – ÕIP
+Piirivalve – PRV
+Rahvastiku– ja perepoliitika – RPP
+Riigiraamatupidamine – RRP
+Riiklik statistika – RST
+Seadusetõlked – SET
+Teadus – TEA
+
+**3. Tähtaeg**
+Tähtaeg viitab tellimusele määratud valmimise ajale.
+
+**4. Erijuhised tellimuse kohta**
+Iga tellimusega võib kaasa panna ka juhiseid. Need on mõeldud tõlkekorraldajale, tõlkijale/tõlgile ja/või toimetajatele. 
+
+**5. Viitenumber**
+Tellimuse viitenumbri reale saab sisestada tellimuse nimetuse või muu numbri, mille järgi saab tellimust hiljem süsteemist otsida. Sõltuvalt asutusest võib viitenumbri lisamise süsteem ja kord erineda.
+
+**6. Algkeel**
+Valida saab ühe algkeele. Kui soovitakse tõlkida mitmest algkeelest, siis tuleks luua eraldi tellimused.
+
+**7. Sihtkeel**
+Valida saab ühe või mitu sihtkeelt. Iga keele kohta luuakse tellimuse alla eraldi keelepaaripõhine alamtellimus.
+
+**8. Lähtefailid**
+Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt, .xls, .xlsx, .png, .rtf, .odt, .ods, .txt, .html, .xml ja .csv. Tõlkeväravas töötab automaatne tekstituvastus vaid masinloetavate failide peal (nt .docx, .rtf., .xlsx jms). Faililaiendiga .pdf, .jpg, .eml, .png vms dokumentide tõlkimiseks peab tõlkekorraldaja/tõlketeenuse osutaja tõlkimiseks tekstifail ise ette valmistama/vormistama. Neid ei saa otse tõlketööriista importida.
+
+**9. Abifailid**
+Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määrata soovi korral abifail tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
+Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua asutuse siseselt enda vajadusele sobiva tellimise süsteemi. 
+
+## Alamtellimused
+
+Alamtellimuste lehel kuvatakse kõiki sisseloginunud kasutajaga seotud tellimuste alamtellimusi.
+Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi alamtellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki alamtellimusi.
+Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksumuse järgi.
+
+[BREAK]
+
+**Alamtellimuste staatused**
+Uus – tellija loodud uus tellimus
+Registreeritud – tõlkekorraldajale tööse registreeritud tellimus
+Teostajale edastatud (ülesanne) – alamtellimuse ülesanne on saadetud teostajale
+Teostamisel (ülesanne) – alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
+Teostatud (ülesanne) – alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
+Teostatud – kõik alamtellimuse ülesanded on lõpetatuks märgitud
+Tühistatud – tühistatud tellimus
+Tellijale edastatud – tellijale saadetud valmis tellimus
+Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus
+Parandatud – tellijale saadetud valmis tellimus 
+Vastu võetud – poolt tellija vastu võetud valmis tellimus
+
+## Minu ülesanded
+
+Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid.
+Võimalik on vaadata aktiivseid ülesandeid ja ka tehtud ülesannete ajalugu.
+Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
+
+## Tellimuse detailide muutmine
+
+Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust ja sellega seotud alamtellimust muuta ja hallata.
+**Tellimuse üldandmete muutmine**
+* Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
+* Muuta tellimuse tellijat.
+* Muuta vastutavat tõlkekorraldajat.
+* Muuta tellimuse tüüpi (teenust).
+* Kustutada/lisada lähtefaile.
+* Kustutada/lisada abifaile.
+* Muuta tellimuse tähtaega.
+* Muuta tellimuse viitenumbrit (kokkulepitud viis tellimusi nimetada/nummerdada).
+* Muuta tellimuse algkeelt ja sihtkeeli.
+* Lisada tellimusele asutusepõhiseid silte.
+* Muuta tellimuse valdkonda.
+* Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega). Lisaks saab tellimuse algkeelt ja sihtkeeli muuta samuti vaid tellimuse üldandmete all.
+**Alamtellimuse üldandmete muutmine**
+* Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud algkeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
+* Määrata ja muuta töövoo ülesannete tähtaegasid.
+* Kustutada/lisada lähtefaile.
+* Lisada teostajate ülesannetele erijuhiseid.
+* Valida teksti tõlkimiseks tõlketööriista. Määrata kasutatavad tõlkemälud ja teha nende põhjal tõlkemahuanalüüse.
+* Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt).
+* Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
+* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale.
+ 
+## Tellimuse tühistamine
+
+Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“.
+Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ära tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale. Tühistatud tellimust saab 3 kuud pärast tühistamist taastada. Kolme kuu möödumisel tuleb sama töö uuesti tellimiseks luua uus tellimus.
+Tellimuse vastuvõtmine (tellija)
+Kui tellimus on valmis, siis saab tellija selle kohta Tõlkeväravast teate pealkirjaga „Tellimus vastuvõtmiseks valmis“. Valmis tellimuse faili(d) saab alla laadida tellimusega seotud alamtellimuse sektsioonist „Valmisfailid teostajatelt“. Lisaks on vaja tellimus heaks kiita klõpsates nupule „Võta vastu“. Seejärel on tellimus lõplikult valmis ja sellega seotud alamtellimused ja ülesanded suletakse.
+ Kui tellija soovib tellimuse tõlkekorraldajale/tõlkijale/toimetajale tagasi saata, siis saab tellimuse tagasi lükata klõpsates nupule „Lükka tagasi“. Seejärel tuleb valida alamtellimus(ed), mida soovitakse tagasi lükata. Hea oleks juurde lisada ka lühike tagasilükkamise põhjendus ja kirjeldus, mida on vaja teisiti teha. Juhul kui tellijal on kaasa panna alamtellimusega seotud tagasisidefail, siis saab ka selle juurde lisada.
+ Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab tõlkekorraldaja tellijaga eraldi ühendust. Kui tellimust on vastavalt tellija tagasisidele muudetud ja see on valmis, siis saadetakse tellijale uuesti teade pealkirjaga „Tellimus vastuvõtmiseks valmis“. Tellimus loetakse lõpetatuks ning sellega seotud alamtellimused ja ülesanded suletakse kui see vastu võetakse.
+
+# TEOSTAJATE ANDMEBAAS
+
+## Teostajate andmebaas
+
+Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kelle rolliks on määratud „Tõlkija“, „Toimetaja“ või mõni muu asutuse enda loodud roll, mis on mõeldud teostajatele. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsa menüüst „Kasutajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
+ Iga teostaja konto andmete all saab hallata temaga seotud hinnakirju ja temaga kokkulepitud analüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja kirjutada tema kohta kommentaare. Teostaja ise enda konto külge lisatud silte ja kommentaare ei näe. Need on mõeldud asutuse siseseks kasutamiseks (eelkõige tõlkekorraldajale).
+ Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid.
+ Tõlkevärava kasutajate kontod on seotud kasutaja pärisnimega ja tema isikukoodiga. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab asutuse väline partner (nt FIE; OÜ, vms) mitte eraisik või põhikohaga töötaja, siis soovitame teostajale lisada ka ärinime või viite koostöövormile. Kui asutus kasutab hankepartnerist tõlkebürood, siis soovitame hankepartneri töötajatele (tõlkebüroo tõlkekorraldajatele või projektijuhtidele) Tõlkeväravasse eraldi kontod luua ja nad enda kasutajate ja teostajate andmebaasi lisada.
+
+[BREAK]
+
+**Teostaja hinnakirja seadistamine**
+Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja menüüst „Hinnakiri“ klõpsata nupule „+ lisa keelesuund“.
+1. Esmalt tuleb valida keelepaar, millele soovitakse oskust(teenust) lisada. Valida saab ühe algkeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi.
+2. Järgmiseks saab valitud keelepaari(de)le määrata oskused.
+3. Viimaseks saab oskus(t)ele määrata ühikupõhised tasud. Juhul, kui mõnda arvestusühikut selle teostaja puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
+
+**Analüüsipõhine soodustus**
+Ühiku tasud ja tasustamise kord võib asutustes erineda. Kui teie asutus soovib enamuse enda tellimustest tõlkida kasutades tõlketööriista (sh kasutades tõlkemälusid ja tõlkemahuanalüüsi soodustusi), siis soovitame kõikide teostajatega kokku leppida ja seadistada sõnapõhine ühikuarvestus. Tõlkevärava tõlkemälupõhine tõlkemahuanalüüs ei kalkuleeri ega kuva algteksti(de) mahtu tähemärgi ja lehekülje põhiselt.
+Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+
+## Koondhinnakiri
+Koondhinnakirja vaates saab filtreerida teostajaid keelte, oskuste, nimede ja nende hindade järgi.
+
+## Ülesanded
+Siin kuvatakse selle kasutajaga seotud ülesandeid.
+
+## Tõlkemälud
+Tõlkemälude nimekirjas kuvatakse kõiki asutuse siseseid, asutustega jagatud ja avalikke tõlkemälusid.
+ Tõlkemälusid saab filtreerida järgmiste parameetrite järgi: nimetus, sildid, valdkond ja keelesuund.
+ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
+ „Asutuste sisene“ – tõlkemälu on jagatud ainult asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+ „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+ „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
+ Tõlkemälu haldamine
+ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Muuta saab tõlkemälu nime, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
+ 1) Tõlkemälusse saab salvestada väljaspool Tõlkeväravat koostatud tõlkemälu. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx failina sellesse importida.
+ 2) Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna salvestatakse selle alamtellimuse tõlkesegmendid sellesse tõlkemällu. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
+
+[BREAK]
+
+## Tõlkemälu loomine 
+Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:
+„Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+„Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+„Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
+Kui puudub soovi mälusid teiste asutustega või avalikkusega jagada, siis tuleb määrata tõlkemälu kasutuseks „Asutuste sisene“.
+[BREAK]
+
+## Tellimuste aruande eksport
+Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande tellimuste andmetest. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõiki tellimused olenemata sellest kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
+[BREAK]
+
+## Sildid
+Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.
+**Oskused**
+Need sildid on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.
+**Tellimus**
+Tellimustele saab lisada silte, mis aitavad kasutajaid tõlketellimuste haldamisel ja siltide järgi tellimusi otsida ja filtreerida.
+**Teostaja**
+Teostajatele saab lisada silte, mis aitavad kasutajaid teostajate andmebaasis siltide järgi teostajaid otsida ja filtreerida.
+**Tõlkemälud**
+Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamisel ja siltide järgi tõlkemälusid otsida ja filtreerida.
+
+[BREAK]
+
+* Oskuste all on loetelu teenustest, mida teostajad osutavad. Oskuseid saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel külge lisada. Oskuste põhjal saav teostajatele hinnakirju luua. Oskuseid ei saa juurde luua, muuta ega kustutada.
+* Tellimusega seotud siltide funktsionaalsus lubab tellimustele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva märkide süsteemi.
+* Teostajatega seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva märkide süsteemi.
+* Tõlkemäludega seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.
+ 
+Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
+
+## Asutuse andmete haldamine
+
+Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
+**Tööajad ja puhkepäevad**
+Asutuse üldandmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevasid. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajate. Soovi korral saab kasutaja andmete all neid muuta.
+**Üksused**
+Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid saab kasutada asutuse kasutajate kontaktandmetes.
+
+[BREAK]
+
+## Asutuse ülesed süsteemi sätted
+Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabelit. Analüüsipõhise soodustuse protsendid võetakse üle vaikeväärtusena teostajate hinnakirjadesse. Kui asutuse analüüsipõhine soodustuse tabel on kinnitatud, siis võib selle alusel luua teostajatele hinnakirjad.
+**Märkus.** Kui muuta asutuse üleseid soodustuse protsente pärast teostajate hinnakirjade loomist, siis see ei kirjuta tagasiulatuvalt teostajatele juba loodud hinnakirja soodustusportsente üle.
+
+[BREAK]
+
+Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid*. Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.
+Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+* % hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast
+ 
+## Auditlogid
+Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.
+Logidest saab vaadata järgmist: kasutajate sisse-ja väljalogimine; kasutajate lisamine/deaktiveerimine/arhiveerimine; teostajate andmete muutmine; tellimuste lisamine/muutmine/tühistamine; rollide lisamine/muutmine/kustutamine; süsteemiteadete saatmine; failide lisamine/kustutamine/eksportimine.
+Logisid säilitatakse kuni 6 kuud.
+[BREAK]
+
+## Rollihaldus
+Tõlkeväravas saab kasutajatele määrata viite* erinevat rolli:
+* tellija;
+* tõlkekorraldaja;
+* tõlkija;
+* toimetaja;
+* asutuse peakasutaja.
+Soovi korral saab ühele kasutajale määrata ka mitu rolli.
+Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde lisada, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
+
+[BREAK]
+
+Rollidele haldamisega seotud privileegid:
+* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;
+* „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;
+* „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;
+* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.
+Link rollide näidistabelile, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
+ 
