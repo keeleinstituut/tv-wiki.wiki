@@ -262,15 +262,17 @@ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlke
 ## Tõlkemälu loomine 
 
 Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:  
-„Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
-„Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
-„Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
+- „Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
+- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
+- „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
 Kui puudub soovi mälusid teiste asutustega või avalikkusega jagada, siis tuleb määrata tõlkemälu kasutuseks „Asutuste sisene“.
+
 [BREAK]
 
 ## Tellimuste aruande eksport
 
 Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande tellimuste andmetest. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõiki tellimused olenemata sellest kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
+
 [BREAK]
 
 ## Sildid
@@ -309,30 +311,30 @@ Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid 
 ## Asutuse ülesed süsteemi sätted
 
 Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabelit. Analüüsipõhise soodustuse protsendid võetakse üle vaikeväärtusena teostajate hinnakirjadesse. Kui asutuse analüüsipõhine soodustuse tabel on kinnitatud, siis võib selle alusel luua teostajatele hinnakirjad.
+
 **Märkus.** Kui muuta asutuse üleseid soodustuse protsente pärast teostajate hinnakirjade loomist, siis see ei kirjuta tagasiulatuvalt teostajatele juba loodud hinnakirja soodustusportsente üle.
 
 [BREAK]
 
-Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid*. Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.  
-Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt  
-* % hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast
+Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid (% hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast). Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.  
+Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt 
  
 ## Auditlogid
 
 Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.  
 Logidest saab vaadata järgmist: kasutajate sisse-ja väljalogimine; kasutajate lisamine/deaktiveerimine/arhiveerimine; teostajate andmete muutmine; tellimuste lisamine/muutmine/tühistamine; rollide lisamine/muutmine/kustutamine; süsteemiteadete saatmine; failide lisamine/kustutamine/eksportimine.
 Logisid säilitatakse kuni 6 kuud.
+
 [BREAK]
 
 ## Rollihaldus
-Tõlkeväravas saab kasutajatele määrata viite* erinevat rolli:  
+Soovitame Tõlkeväravasse luua järgmised rollidi:  
 * tellija;  
 * tõlkekorraldaja;  
 * tõlkija;  
 * toimetaja;  
 * asutuse peakasutaja.  
-Soovi korral saab ühele kasutajale määrata ka mitu rolli.  
-Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde lisada, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
+Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde luua, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
 
 [BREAK]
 
@@ -341,5 +343,6 @@ Rollidele haldamisega seotud privileegid:
 * „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
 * „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
+
 Link rollide näidistabelile, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
  
