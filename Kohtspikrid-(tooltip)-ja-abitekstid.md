@@ -322,14 +322,14 @@ Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetes
 ## Auditlogid
 
 Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.  
-Logidest saab vaadata järgmist:
-- kasutajate sisse-ja väljalogimine;
-- kasutajate lisamine/deaktiveerimine/arhiveerimine;
-- teostajate andmete muutmine;
-- tellimuste lisamine/muutmine/tühistamine;
-- rollide lisamine/muutmine/kustutamine;
-- süsteemiteadete saatmine;
-- failide lisamine/kustutamine/eksportimine.
+Logidest saab vaadata järgmist:  
+- kasutajate sisse-ja väljalogimine;  
+- kasutajate lisamine/deaktiveerimine/arhiveerimine;  
+- teostajate andmete muutmine;  
+- tellimuste lisamine/muutmine/tühistamine;  
+- rollide lisamine/muutmine/kustutamine;  
+- süsteemiteadete saatmine;  
+- failide lisamine/kustutamine/eksportimine.  
 
 Logisid säilitatakse kuni 6 kuud.
 
