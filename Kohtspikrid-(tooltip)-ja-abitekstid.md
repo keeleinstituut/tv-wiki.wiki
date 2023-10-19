@@ -260,48 +260,53 @@ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlke
 [BREAK]
 
 ## Tõlkemälu loomine 
-Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:
-„Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
-„Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+
+Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:  
+„Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
+„Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
 „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
 Kui puudub soovi mälusid teiste asutustega või avalikkusega jagada, siis tuleb määrata tõlkemälu kasutuseks „Asutuste sisene“.
 [BREAK]
 
 ## Tellimuste aruande eksport
+
 Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande tellimuste andmetest. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõiki tellimused olenemata sellest kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
 [BREAK]
 
 ## Sildid
-Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.
-**Oskused**
-Need sildid on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.
-**Tellimus**
-Tellimustele saab lisada silte, mis aitavad kasutajaid tõlketellimuste haldamisel ja siltide järgi tellimusi otsida ja filtreerida.
-**Teostaja**
-Teostajatele saab lisada silte, mis aitavad kasutajaid teostajate andmebaasis siltide järgi teostajaid otsida ja filtreerida.
-**Tõlkemälud**
+Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.  
+**Oskused**  
+Need sildid on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.  
+**Tellimus**  
+Tellimustele saab lisada silte, mis aitavad kasutajaid tõlketellimuste haldamisel ja siltide järgi tellimusi otsida ja filtreerida.  
+**Teostaja**  
+Teostajatele saab lisada silte, mis aitavad kasutajaid teostajate andmebaasis siltide järgi teostajaid otsida ja filtreerida.  
+**Tõlkemälud**  
 Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamisel ja siltide järgi tõlkemälusid otsida ja filtreerida.
 
 [BREAK]
 
-* Oskuste all on loetelu teenustest, mida teostajad osutavad. Oskuseid saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel külge lisada. Oskuste põhjal saav teostajatele hinnakirju luua. Oskuseid ei saa juurde luua, muuta ega kustutada.
-* Tellimusega seotud siltide funktsionaalsus lubab tellimustele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva märkide süsteemi.
-* Teostajatega seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva märkide süsteemi.
-* Tõlkemäludega seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.
+* **Oskuste** all on loetelu teenustest, mida teostajad osutavad. Oskuseid saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel külge lisada. Oskuste põhjal saav teostajatele hinnakirju luua. Oskuseid ei saa juurde luua, muuta ega kustutada.
+* **Tellimusega** seotud siltide funktsionaalsus lubab tellimustele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva märkide süsteemi.
+* **Teostajatega** seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva märkide süsteemi.
+* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.
  
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 ## Asutuse andmete haldamine
 
 Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
+
 **Tööajad ja puhkepäevad**
 Asutuse üldandmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevasid. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajate. Soovi korral saab kasutaja andmete all neid muuta.
+
 **Üksused**
 Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid saab kasutada asutuse kasutajate kontaktandmetes.
 
 [BREAK]
 
 ## Asutuse ülesed süsteemi sätted
+
 Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabelit. Analüüsipõhise soodustuse protsendid võetakse üle vaikeväärtusena teostajate hinnakirjadesse. Kui asutuse analüüsipõhine soodustuse tabel on kinnitatud, siis võib selle alusel luua teostajatele hinnakirjad.
 **Märkus.** Kui muuta asutuse üleseid soodustuse protsente pärast teostajate hinnakirjade loomist, siis see ei kirjuta tagasiulatuvalt teostajatele juba loodud hinnakirja soodustusportsente üle.
 
