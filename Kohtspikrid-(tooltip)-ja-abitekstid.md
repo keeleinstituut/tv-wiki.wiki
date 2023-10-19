@@ -328,7 +328,7 @@ Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetes
  
 ## Auditlogid
 
-Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.  
+Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille kohta andmeid otsitakse.  
 Logidest saab vaadata järgmist:  
 - kasutajate sisse-ja väljalogimine;  
 - kasutajate lisamine/deaktiveerimine/arhiveerimine;  
