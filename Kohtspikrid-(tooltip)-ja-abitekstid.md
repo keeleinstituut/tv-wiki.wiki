@@ -275,6 +275,7 @@ Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süste
 
 ## Sildid
 Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.  
+
 **Oskused**  
 Need sildid on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.  
 **Tellimus**  
@@ -297,10 +298,10 @@ Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: �
 
 Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
 
-**Tööajad ja puhkepäevad**
+**Tööajad ja puhkepäevad**  
 Asutuse üldandmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevasid. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajate. Soovi korral saab kasutaja andmete all neid muuta.
 
-**Üksused**
+**Üksused**  
 Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid saab kasutada asutuse kasutajate kontaktandmetes.
 
 [BREAK]
@@ -312,32 +313,33 @@ Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabel
 
 [BREAK]
 
-Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid*. Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.
-Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid*. Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.  
+Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt  
 * % hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast
  
 ## Auditlogid
-Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.
+
+Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille koha andmeid otsitakse.  
 Logidest saab vaadata järgmist: kasutajate sisse-ja väljalogimine; kasutajate lisamine/deaktiveerimine/arhiveerimine; teostajate andmete muutmine; tellimuste lisamine/muutmine/tühistamine; rollide lisamine/muutmine/kustutamine; süsteemiteadete saatmine; failide lisamine/kustutamine/eksportimine.
 Logisid säilitatakse kuni 6 kuud.
 [BREAK]
 
 ## Rollihaldus
-Tõlkeväravas saab kasutajatele määrata viite* erinevat rolli:
-* tellija;
-* tõlkekorraldaja;
-* tõlkija;
-* toimetaja;
-* asutuse peakasutaja.
-Soovi korral saab ühele kasutajale määrata ka mitu rolli.
+Tõlkeväravas saab kasutajatele määrata viite* erinevat rolli:  
+* tellija;  
+* tõlkekorraldaja;  
+* tõlkija;  
+* toimetaja;  
+* asutuse peakasutaja.  
+Soovi korral saab ühele kasutajale määrata ka mitu rolli.  
 Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde lisada, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
 
 [BREAK]
 
-Rollidele haldamisega seotud privileegid:
-* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;
-* „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;
-* „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;
-* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.
+Rollidele haldamisega seotud privileegid:  
+* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;  
+* „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
+* „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
+* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
 Link rollide näidistabelile, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
  
