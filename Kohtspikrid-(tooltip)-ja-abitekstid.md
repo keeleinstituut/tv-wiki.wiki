@@ -41,14 +41,13 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 
 [BREAK]
 
-**Tellimuste staatused**
-Uus – tellija loodud uus tellimus
-
-Registreeritud – tõlkekorraldajale tööse registreeritud tellimus
-Tühistatud – tühistatud tellimus
-Tellijale edastatud – tellijale saadetud valmis tellimus
-Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus
-Parandatud – tellijale saadetud valmis tellimus 
+**Tellimuste staatused**  
+Uus – tellija loodud uus tellimus  
+Registreeritud – tõlkekorraldajale tööse registreeritud tellimus  
+Tühistatud – tühistatud tellimus  
+Tellijale edastatud – tellijale saadetud valmis tellimus  
+Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
+Parandatud – tellijale saadetud valmis tellimus  
 Vastu võetud – poolt tellija vastu võetud valmis tellimus
 
 ## Tellimuse detailid
