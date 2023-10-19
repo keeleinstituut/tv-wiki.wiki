@@ -42,13 +42,13 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 [BREAK]
 
 **Tellimuste staatused**  
-Uus – tellija loodud uus tellimus  
-Registreeritud – tõlkekorraldajale tööse registreeritud tellimus  
-Tühistatud – tühistatud tellimus  
-Tellijale edastatud – tellijale saadetud valmis tellimus  
-Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
-Parandatud – tellijale saadetud valmis tellimus  
-Vastu võetud – tellija poolt vastu võetud valmis tellimus
+- Uus – tellija loodud uus tellimus  
+- Registreeritud – tõlkekorraldajale tööse registreeritud tellimus  
+- Tühistatud – tühistatud tellimus  
+- Tellijale edastatud – tellijale saadetud valmis tellimus  
+- Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
+- Parandatud – tellijale saadetud valmis tellimus  
+- Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 ## Tellimuse detailid
 
@@ -79,29 +79,29 @@ Tellimusega seotud üksikasjad.
 
 **1. Tellimuse tüüp**  
 Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja nende lühenditest:  
-Suuline tõlge – S  
-Järeltõlge – JÄ  
-Sünkroontõlge – SÜ  
-Viipekeel – VK  
-Tõlkimine(CAT), Ülevaatus – T  
-Tõlkimine(CAT) – T  
-Tõlkimine, Ülevaatus – T  
-Tõlkimine – T  
-Toimetamine, Ülevaatus – TO  
-Toimetamine – TO  
-Toimetatud tõlge, Ülevaatus – TO  
-Toimetatud tõlge – TT  
-Tõlkimine(CAT), Toimetamine, Ülevaatus – TT  
-Tõlkimine(CAT), Toimetamine – TT  
-Tõlkimine, Toimetamine, Ülevaatus – TT  
-Tõlkimine, Toimetamine – TT  
-Käsikirjaline tõlge, Ülevaatus – KT  
-Käsikirjaline tõlge – KT  
-Terminoloogia töö – TR  
-Vandetõlge (CAT), ülevaatus – VT  
-Vandetõlge (CAT) – VT  
-Vandetõlge, Ülevaatus – VT  
-Vandetõlge – VT
+- Suuline tõlge – S  
+- Järeltõlge – JÄ  
+- Sünkroontõlge – SÜ  
+- Viipekeel – VK  
+- Tõlkimine(CAT), Ülevaatus – T  
+- Tõlkimine(CAT) – T  
+- Tõlkimine, Ülevaatus – T  
+- Tõlkimine – T  
+- Toimetamine, Ülevaatus – TO  
+- Toimetamine – TO  
+- Toimetatud tõlge, Ülevaatus – TO  
+- Toimetatud tõlge – TT  
+- Tõlkimine(CAT), Toimetamine, Ülevaatus – TT  
+- Tõlkimine(CAT), Toimetamine – TT  
+- Tõlkimine, Toimetamine, Ülevaatus – TT  
+- Tõlkimine, Toimetamine – TT  
+- Käsikirjaline tõlge, Ülevaatus – KT  
+- Käsikirjaline tõlge – KT  
+- Terminoloogia töö – TR  
+- Vandetõlge (CAT), ülevaatus – VT  
+- Vandetõlge (CAT) – VT  
+- Vandetõlge, Ülevaatus – VT  
+- Vandetõlge – VT
 
 **2. Valdkond**  
 Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
@@ -155,18 +155,18 @@ Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksu
 
 [BREAK]
 
-**Alamtellimuste staatused**
-Uus – tellija loodud uus tellimus
-Registreeritud – tõlkekorraldajale tööse registreeritud tellimus
-Teostajale edastatud (ülesanne) – alamtellimuse ülesanne on saadetud teostajale
-Teostamisel (ülesanne) – alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
-Teostatud (ülesanne) – alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
-Teostatud – kõik alamtellimuse ülesanded on lõpetatuks märgitud
-Tühistatud – tühistatud tellimus
-Tellijale edastatud – tellijale saadetud valmis tellimus
-Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus
-Parandatud – tellijale saadetud valmis tellimus 
-Vastu võetud – poolt tellija vastu võetud valmis tellimus
+**Alamtellimuste staatused**  
+- Uus – tellija loodud uus tellimus  
+- Registreeritud – tõlkekorraldajale tööse registreeritud tellimus  
+- Teostajale edastatud (ülesanne) – alamtellimuse ülesanne on saadetud teostajale  
+- Teostamisel (ülesanne) – alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud  
+- Teostatud (ülesanne) – alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud  
+- Teostatud – kõik alamtellimuse ülesanded on lõpetatuks märgitud  
+- Tühistatud – tühistatud tellimus  
+- Tellijale edastatud – tellijale saadetud valmis tellimus  
+- Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
+- Parandatud – tellijale saadetud valmis tellimus  
+- Vastu võetud – poolt tellija vastu võetud valmis tellimus
 
 ## Minu ülesanded
 
@@ -177,6 +177,7 @@ Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
 ## Tellimuse detailide muutmine
 
 Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust ja sellega seotud alamtellimust muuta ja hallata.
+
 **Tellimuse üldandmete muutmine**
 * Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
 * Muuta tellimuse tellijat.
