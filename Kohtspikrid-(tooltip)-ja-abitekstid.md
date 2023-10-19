@@ -48,7 +48,7 @@ Tühistatud – tühistatud tellimus
 Tellijale edastatud – tellijale saadetud valmis tellimus  
 Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
 Parandatud – tellijale saadetud valmis tellimus  
-Vastu võetud – poolt tellija vastu võetud valmis tellimus
+Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 ## Tellimuse detailid
 
@@ -77,73 +77,73 @@ Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
 
 Tellimusega seotud üksikasjad.
 
-**1. Tellimuse tüüp**
-Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja tüüpide lühenditest:
-Suuline tõlge – S
-Järeltõlge – JÄ	
-Sünkroontõlge – SÜ
-Viipekeel – VK
-Tõlkimine(CAT), Ülevaatus – T
-Tõlkimine(CAT) – T
-Tõlkimine, Ülevaatus – T
-Tõlkimine – T
-Toimetamine, Ülevaatus – TO
-Toimetamine – TO
-Toimetatud tõlge, Ülevaatus – TO
-Toimetatud tõlge – TT
-Tõlkimine(CAT), Toimetamine, Ülevaatus – TT
-Tõlkimine(CAT), Toimetamine – TT
-Tõlkimine, Toimetamine, Ülevaatus – TT
-Tõlkimine, Toimetamine – TT
-Käsikirjaline tõlge, Ülevaatus – KT
-Käsikirjaline tõlge – KT
-Terminoloogia töö – TR
-Vandetõlge (CAT), ülevaatus – VT
-Vandetõlge (CAT) – VT
-Vandetõlge, Ülevaatus – VT
+**1. Tellimuse tüüp**  
+Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt valitud tellimuse tüübist seadistatakse tellimusele soovitud töövoog. Tellimuse tüübi lühendit kasutatakse osana tellimuse ID genereerimisel. Loetelu teenuse tüüpidest ja tüüpide lühenditest:  
+Suuline tõlge – S  
+Järeltõlge – JÄ  
+Sünkroontõlge – SÜ  
+Viipekeel – VK  
+Tõlkimine(CAT), Ülevaatus – T  
+Tõlkimine(CAT) – T  
+Tõlkimine, Ülevaatus – T  
+Tõlkimine – T  
+Toimetamine, Ülevaatus – TO  
+Toimetamine – TO  
+Toimetatud tõlge, Ülevaatus – TO  
+Toimetatud tõlge – TT  
+Tõlkimine(CAT), Toimetamine, Ülevaatus – TT  
+Tõlkimine(CAT), Toimetamine – TT  
+Tõlkimine, Toimetamine, Ülevaatus – TT  
+Tõlkimine, Toimetamine – TT  
+Käsikirjaline tõlge, Ülevaatus – KT  
+Käsikirjaline tõlge – KT  
+Terminoloogia töö – TR  
+Vandetõlge (CAT), ülevaatus – VT  
+Vandetõlge (CAT) – VT  
+Vandetõlge, Ülevaatus – VT  
 Vandetõlge – VT
 
-**2. Valdkond**
-Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:
-Arhiivindus – ARH
-Avalik kord ja sisejulgeolek – ASP
-Eelarvepoliitika – EAP
-Finants– ja kindlustuspoliitika – FKP
-Haridus – HAR
-Justiitshalduspoliitika – JHP
-Kinnisvara– ja osaluspoliitika – KOP
-Kodakondsuse, rände ja identiteedihaldus – KRI
-Kriisireguleerimine ja päästetööd – KPT
-Kriminaalpoliitika – KRP
+**2. Valdkond**  
+Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
+Arhiivindus – ARH  
+Avalik kord ja sisejulgeolek – ASP  
+Eelarvepoliitika – EAP  
+Finants– ja kindlustuspoliitika – FKP  
+Haridus – HAR  
+Justiitshalduspoliitika – JHP  
+Kinnisvara– ja osaluspoliitika – KOP  
+Kodakondsuse, rände ja identiteedihaldus – KRI  
+Kriisireguleerimine ja päästetööd – KPT  
+Kriminaalpoliitika – KRP  
 Maksu– ja tollipoliitika – MTP  
-Noorte– ja keelepoliitika – NKP
-Õiguspoliitika – ÕIP
-Piirivalve – PRV
-Rahvastiku– ja perepoliitika – RPP
-Riigiraamatupidamine – RRP
-Riiklik statistika – RST
-Seadusetõlked – SET
-Teadus – TEA
+Noorte– ja keelepoliitika – NKP  
+Õiguspoliitika – ÕIP  
+Piirivalve – PRV  
+Rahvastiku– ja perepoliitika – RPP  
+Riigiraamatupidamine – RRP  
+Riiklik statistika – RST  
+Seadusetõlked – SET  
+Teadus – TEA  
 
-**3. Tähtaeg**
+**3. Tähtaeg**  
 Tähtaeg viitab tellimusele määratud valmimise ajale.
 
-**4. Erijuhised tellimuse kohta**
+**4. Erijuhised tellimuse kohta**  
 Iga tellimusega võib kaasa panna ka juhiseid. Need on mõeldud tõlkekorraldajale, tõlkijale/tõlgile ja/või toimetajatele. 
 
-**5. Viitenumber**
+**5. Viitenumber**  
 Tellimuse viitenumbri reale saab sisestada tellimuse nimetuse või muu numbri, mille järgi saab tellimust hiljem süsteemist otsida. Sõltuvalt asutusest võib viitenumbri lisamise süsteem ja kord erineda.
 
-**6. Algkeel**
+**6. Algkeel**  
 Valida saab ühe algkeele. Kui soovitakse tõlkida mitmest algkeelest, siis tuleks luua eraldi tellimused.
 
-**7. Sihtkeel**
+**7. Sihtkeel**  
 Valida saab ühe või mitu sihtkeelt. Iga keele kohta luuakse tellimuse alla eraldi keelepaaripõhine alamtellimus.
 
-**8. Lähtefailid**
+**8. Lähtefailid**  
 Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt, .xls, .xlsx, .png, .rtf, .odt, .ods, .txt, .html, .xml ja .csv. Tõlkeväravas töötab automaatne tekstituvastus vaid masinloetavate failide peal (nt .docx, .rtf., .xlsx jms). Faililaiendiga .pdf, .jpg, .eml, .png vms dokumentide tõlkimiseks peab tõlkekorraldaja/tõlketeenuse osutaja tõlkimiseks tekstifail ise ette valmistama/vormistama. Neid ei saa otse tõlketööriista importida.
 
-**9. Abifailid**
+**9. Abifailid**  
 Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määrata soovi korral abifail tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
 Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua asutuse siseselt enda vajadusele sobiva tellimise süsteemi. 
 
