@@ -31,7 +31,7 @@ Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud an
 
 [BREAK]
 
-# TELLIMUSED
+
 
 ## Tellimused
 
@@ -214,7 +214,7 @@ Kui tellija soovib tellimuse tõlkekorraldajale/tõlkijale/toimetajale tagasi sa
 
 Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab tõlkekorraldaja tellijaga eraldi ühendust. Kui tellimust on vastavalt tellija tagasisidele muudetud ja see on valmis, siis saadetakse tellijale uuesti teade pealkirjaga „Tellimus vastuvõtmiseks valmis“. Tellimus loetakse lõpetatuks ning sellega seotud alamtellimused ja ülesanded suletakse kui see vastu võetakse.
 
-# TEOSTAJATE ANDMEBAAS
+
 
 ## Teostajate andmebaas
 
