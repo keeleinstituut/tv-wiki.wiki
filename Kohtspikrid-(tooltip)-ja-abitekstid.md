@@ -269,11 +269,11 @@ Tõlketööriistas saab lähteteksti mahtu sõnapõhiselt analüüsida. Analüü
 Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit.
 
 **Näidis analüüsipõhisest soodustusest**  
-Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 20%  
-100% kattuvad vasted: tasu täishinnast 30%  
-95%-99% kattuvad vasted: tasu täishinnast 30%  
-85%-94% kattuvad vasted: tasu täishinnast 60%  
-75%-84% kattuvad vasted: tasu täishinnast 60%  
+Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%  
+100% kattuvad vasted: tasu täishinnast 25%  
+95%-99% kattuvad vasted: tasu täishinnast 50%  
+85%-94% kattuvad vasted: tasu täishinnast 50%  
+75%-84% kattuvad vasted: tasu täishinnast 75%  
 50%-74% kattuvad vasted: tasu täishinnast 100%  
 0-49% kattuvad vasted: tasu täishinnast 100%  
 
