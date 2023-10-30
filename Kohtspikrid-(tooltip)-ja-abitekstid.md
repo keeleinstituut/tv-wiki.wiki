@@ -265,23 +265,21 @@ Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „T�
 
 Tõlketööriistas saab lähteteksti mahtu sõnapõhiselt analüüsida. Analüüsitakse lähteteksti tekstisisest kattuvust ja ka kattuvusi tõlkemäludega. Analüüsi põhjal saab tõlkimise tasu arvestada ja hinnata tõlkimiseks planeeritavat töökiirust.
 
-**Mahuanalüüs**
-
+**Mahuanalüüs**  
 Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit.
 
-**Näidis analüüsipõhisest soodustus**
-
-Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 20%
-100% kattuvad vasted: tasu täishinnast 30%
-95%-99% kattuvad vasted: tasu täishinnast 30%
-85%-94% kattuvad vasted: tasu täishinnast 60%
-75%-84% kattuvad vasted: tasu täishinnast 60%
-50%-74% kattuvad vasted: tasu täishinnast 100%
-0-49% kattuvad vasted: tasu täishinnast 100%
+**Näidis analüüsipõhisest soodustus**  
+Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 20%  
+100% kattuvad vasted: tasu täishinnast 30%  
+95%-99% kattuvad vasted: tasu täishinnast 30%  
+85%-94% kattuvad vasted: tasu täishinnast 60%  
+75%-84% kattuvad vasted: tasu täishinnast 60%  
+50%-74% kattuvad vasted: tasu täishinnast 100%  
+0-49% kattuvad vasted: tasu täishinnast 100%  
 
 101% ja 100% kattuvad vasted peaksid olema tasustatud, sest tõlkija peab need siiski üle kontrollima ja tõlkesse lisame. Tõlkemällu võib kõigest hoolimata vigu jääda ja terminoloogia võib aja jooksul muutuda. Sama sõna, fraas või lause võib nõuda sõltuvalt kontekstist eri kohtades erinevat tõlget. Kui tellija ei soovi 100% kattuvate vastetega teksti eest maksta, ei vastuta tõlkija 100% kattuvate vastetega tõlke õigsuse eest.
 
-**Tõlkimiskiirus**
+**Tõlkimiskiirus**  
 Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest.
 
 ## Tõlkemälu loomine 
