@@ -266,9 +266,11 @@ Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „T�
 Tõlketööriistas saab lähteteksti mahtu sõnapõhiselt analüüsida. Analüüsitakse lähteteksti tekstisisest kattuvust ja ka kattuvusi tõlkemäludega. Analüüsi põhjal saab tõlkimise tasu arvestada ja hinnata tõlkimiseks planeeritavat töökiirust.
 
 **Mahuanalüüs**
+
 Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit.
 
 **Näidis analüüsipõhisest soodustus**
+
 Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 20%
 100% kattuvad vasted: tasu täishinnast 30%
 95%-99% kattuvad vasted: tasu täishinnast 30%
