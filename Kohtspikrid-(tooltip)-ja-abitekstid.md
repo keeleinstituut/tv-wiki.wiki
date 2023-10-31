@@ -365,10 +365,9 @@ Logisid säilitatakse kuni 6 kuud.
 
 ## Rollihaldus
 Soovitame Tõlkeväravasse luua järgmised rollidi:  
-* tellija;  
+* tellija;    
+* teostaja;  
 * tõlkekorraldaja;  
-* tõlkija;  
-* toimetaja;  
 * asutuse peakasutaja.  
 
 Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde luua, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
