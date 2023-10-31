@@ -196,6 +196,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
    * Lisada teostajatele võimalus saata töö eelmisesse ülesandesse
    * Kui tellijale teatud alamtellimuse töö ei sobi, siis parandustööde tellimisel peab saama alamtellimuste töövooge avada 
 
+1. Peale alamtellimuse teostajatele saatmist peab tõlkekorraldajal olema võimalik teostajaid alamtellimuse ülesandele lisada ja neid sealt eemaldada
+
 
 ## 1.5 Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
 
