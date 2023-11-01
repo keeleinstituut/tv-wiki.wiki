@@ -31,7 +31,25 @@ Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud an
 
 [BREAK]
 
+## Rollihaldus
 
+Soovitame Tõlkeväravasse luua järgmised rollid:  
+* tellija;    
+* teostaja;  
+* tõlkekorraldaja;  
+* asutuse peakasutaja.  
+
+Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde luua, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
+
+[BREAK]
+
+Rollidele haldamisega seotud privileegid:  
+* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;  
+* „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
+* „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
+* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
+
+Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
 
 ## Tellimused
 
@@ -363,22 +381,3 @@ Logisid säilitatakse kuni 6 kuud.
 
 [BREAK]
 
-## Rollihaldus
-Soovitame Tõlkeväravasse luua järgmised rollid:  
-* tellija;    
-* teostaja;  
-* tõlkekorraldaja;  
-* asutuse peakasutaja.  
-
-Asutuse rollidele antud privileege saab lisada ja kustutada asutuse peakasutaja. Uusi rolle luua või rolle kustutada saab samuti vaid asutuse peakasutaja. Iga asutus saab rolle juurde luua, kustutada ja ümber nimetada. Seega rollide arv ja nende nimetused võivad erineda sõltuvalt asutusest.
-
-[BREAK]
-
-Rollidele haldamisega seotud privileegid:  
-* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;  
-* „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
-* „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
-* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
-
-Link rollide näidistabelile, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
- 
