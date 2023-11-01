@@ -266,8 +266,8 @@ Tõlkemälude nimekirjas kuvatakse kõiki asutuse siseseid, asutustega jagatud j
 Tõlkemälusid saab filtreerida järgmiste parameetrite järgi: nimetus, sildid, valdkond ja keelesuund.
 
 Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:  
-- „Asutuste sisene“ – tõlkemälu on jagatud ainult asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
-- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;
+- „Asutuste sisene“ – tõlkemälu on jagatud ainult asutuse kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
+- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
 - „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
 
 **Tõlkemälu haldamine**  
@@ -303,10 +303,10 @@ Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 s�
 ## Tõlkemälu loomine 
 
 Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:  
-- „Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
-- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kellel on roll mälusid vaadata, hallata ja/või kasutada;  
+- „Asutuste sisene“ – tõlkemälu on jagatud asutuse kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;  
+- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;  
 - „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
-Kui puudub soovi mälusid teiste asutustega või avalikkusega jagada, siis tuleb määrata tõlkemälu kasutuseks „Asutuste sisene“.
+Kui puudub soov mälusid teiste asutustega või avalikkusega jagada, siis tuleb määrata tõlkemälu kasutuseks „Asutuste sisene“.
 
 [BREAK]
 
