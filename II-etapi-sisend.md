@@ -158,6 +158,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 1. Tõlkemälude uuendamise ettepanekute edastamisel saadab süsteem teavituse tõlkemälu omanikule, et tõlkemälu uuendamise ettepanekud on tulnud.
    * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
+1. Mälu andmete vaates peab kasutaja nägema tõlkemälu autori/looja isiku nime.
+
 1. Parandustööde tellimise edasiarendused (seotud B2B lahendusega teemas "Kasutajate ja rollide haldus" (p 1.2)):
    1. Parandustööde edastamisel peab süsteem tuvastama, kas tegemist on majasisese või tõlkebüroo (majavälise) tellimusega. 
    1. Süsteem peab majasisese tõlketellimuse parandustööde tellimused edastama koosseisulisele tõlkijale.
