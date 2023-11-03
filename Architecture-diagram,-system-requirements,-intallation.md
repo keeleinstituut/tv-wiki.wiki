@@ -11,9 +11,9 @@ Worker node 2 - 8 vCPU ning 24GB RAM, 40 GB standard ketast OSile, 60 GB HDD doc
 
 
 
-# 2. Infra setup 
+# 2. Setup manual
 
 20.09.2023
 
-[infra.zip](https://github.com/keeleinstituut/tv-tolkevarav/files/13251351/infra.zip)
+[README.md](https://github.com/keeleinstituut/tv-tolkevarav/files/13252274/README.md)
 
