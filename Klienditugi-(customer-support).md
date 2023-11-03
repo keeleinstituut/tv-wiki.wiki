@@ -1,8 +1,8 @@
 Peakasutajatele ja lõppkasutaja tootetoele meili ja tekstivestluse kaudu toe pakkumine, intsidentide ja probleemide registreerimine ja lahendamine garantiiperioodi jooksul. Kriitilistele pöördumistele tuleb vastata ja lahendus pakkuda 4 tunni jooksul, muudele 2 tööpäeva jooksul. 
 
-**Klienditugi meil teel:**
+**Klienditugi meili teel:**
 
-Klienditoe email: [tolkevarav@singleton.ee](mailto:tolkevarav@singleton.ee)
+Klienditoe meiliaadress: [tolkevarav@singleton.ee](mailto:tolkevarav@singleton.ee)
 
 Intsidendi registreerimine:
 1. Probleemi kirjeldus 
