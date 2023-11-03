@@ -1,4 +1,4 @@
-# User management view
+# Kasutusjuhend
 
 ## Kasutajate haldus
 
