@@ -3,8 +3,11 @@
 # 1. System requirements
 
 Controlplane node - 4 vCPU ning 8GB RAM, 40GB standard ketast OSile, ketas 30GB SSD
+
 Worker node 1 - 8 vCPU ning 24GB RAM, 40 GB standard ketast OSile, 60 GB HDD dockerile ketast, 100GB HDD storage ketast
+
 Worker node 2 - 8 vCPU ning 24GB RAM, 40 GB standard ketast OSile, 60 GB HDD dockerile ketast, 100GB HDD storage ketast
+
 
 
 
