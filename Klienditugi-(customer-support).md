@@ -12,10 +12,15 @@ Intsidendi registreerimine:
 
 Intsidendi lahendamine:
 1. Probleemi liigitamine (1.1. süsteemi kasutamise viga või 2. tehniline viga)
+
 1.1. kasutajale edastatakse suunised probleemi lahendamiseks
+
 2. Süsteemi tehniline viga:
+
 2.1 probleem registreeritakse github keskkonnas (töö suunatakse arendajale, tööle määratakse parandamiseks kuluv aeg, töö teostatakse, töö testitakse test-keskkonnas, töö edastatakse Teliale paigaldamiseks toodangukeskkonda)
+
 3. Kasutajale antakse tagasiside koos Github pileti lingiga ning orienteeruv aeg millal parandus saab teostatud.
+
 4. Kasutajat teavitatakse probleemi lahendamisest
 
 Reageerimine: 
