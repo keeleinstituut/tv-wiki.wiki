@@ -146,6 +146,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 
 1. Peab olema võimalik vahetada tõlkemälude ja masintõlke kasutamise prioriteete.
 
+1. Peab olema võimalik manuaalselt valida Masintõlke valdkonda.
+
 1. Peab olema võimalik edastada tõlkemälude uuendamise ettepanekud tõlkemälude omanikele.
    * On seotud teemaga "Tõlkemälu haldamise funktsionaalsuse loomine" (p 1.8)
 
