@@ -300,7 +300,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 
 1. Tõlke segmentide autori salvestamine/kuvamine Matecat'is - analüüsida kas on vajalik funktsionaalsus
 
-1. Kaasta MateCat masintõlkeanalüüs mahuarvestusse (CAT arvestus)
+1. Kaasata MateCat masintõlkeanalüüs mahuarvestusse (CAT arvestus)
 
 1. Alamtellimuse tõlkemälude vahetamisel peab süsteem koostama uue mahuanalüüsi
    * Kui Matecat projekt on loodud, siis I etapis enam uut analüüsi ei koostata (Matecat baasfunktsionaalsus). On vaja funktsionaalsus, et vahetaeds juba loodud projektis tõlkemälusid, tuleks koostada ka uus analüüs.
@@ -310,6 +310,9 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 1. Luua eeltõlkefunktsionaalsus:
    1. XLIFFi eeltõlkefunktsionaalsuse võimaluste kaardistamine
    1. Eeltõlke välja eksportimise (pre-translate from TM / MT) võimaldamine
+
+1. Luua automaatne termini otsing tõlkeabitööriistas
+   1. Süsteem peaks ise terminid leidma ja ära tundma ning pakkuma vasteid (termini vaates).
 
 
 ## 1.8 Tõlkemälu haldamise funktsionaalsuse loomine
