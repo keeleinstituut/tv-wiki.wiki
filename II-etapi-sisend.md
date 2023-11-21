@@ -64,6 +64,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 1. Auditlogide konfigureerimine
     1. Ausutus saab ise konfigureerida kas teatud auditlogid salvestatakse või mitte
 
+1. Teostajate andmete alla failide üleslaadimise funktsioon (nt leping, allkirjastatud tööjuhis, CV vms)
+
 
 
 
