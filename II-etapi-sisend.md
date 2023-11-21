@@ -66,6 +66,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 
 1. Teostajate andmete alla failide üleslaadimise funktsioon (nt leping, allkirjastatud tööjuhis, CV vms)
 
+1. Siltide kuvamine Teostajate andmebaasi ja Teostajate lisamine vaadetes. Kuvada kõiki silte tabeli vaates ilma ära lõikamata
+
 
 
 
