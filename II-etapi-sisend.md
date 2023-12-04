@@ -206,6 +206,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 
 1. Peale alamtellimuse teostajatele saatmist peab tõlkekorraldajal olema võimalik teostajaid alamtellimuse ülesandele lisada ja neid sealt eemaldada
 
+1. Ülesannete koondvaate edasiarendus - lisada keelesuundade filtrisse mitu keelepaari valikut.
+
 
 ## 1.5 Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
 
