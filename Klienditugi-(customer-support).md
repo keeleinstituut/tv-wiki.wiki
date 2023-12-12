@@ -2,7 +2,7 @@ Peakasutajatele ja lõppkasutaja tootetoele meili ja tekstivestluse kaudu toe pa
 
 **Klienditugi meili teel:**
 
-Klienditoe meiliaadress: [tolkevarav@singleton.ee](mailto:tolkevarav@singleton.ee)
+Klienditoe meiliaadress: [tolkevarav@eki.ee](mailto:tolkevarav@eki.ee)
 
 Intsidendi registreerimine:
 1. Probleemi kirjeldus 
@@ -27,4 +27,6 @@ Reageerimine:
 Tööpäevadel 9:00-18:00
 
 
-**Klienditugi tekstivestluse kaudu:** teenus valimisel
+**Klienditugi tekstivestluse kaudu:** toimub TEAMS grupivestluse vahendusel.
+
+
