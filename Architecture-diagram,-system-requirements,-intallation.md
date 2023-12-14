@@ -16,7 +16,5 @@ Worker node 2 - 8 vCPU ning 24GB RAM, 40 GB standard ketast OSile, 60 GB HDD doc
 
 # 2. Setup manual
 
-20.09.2023
-
-[README.md](https://github.com/keeleinstituut/tv-tolkevarav/files/13252274/README.md)
+Setup manual is located at EKI gitlab where Terraform is hosted.
 
