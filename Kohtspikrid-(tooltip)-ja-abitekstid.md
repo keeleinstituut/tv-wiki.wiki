@@ -4,7 +4,7 @@
 
 [BREAK]
 
-**Töötamine tõlketööriistaga**  
+### Töötamine tõlketööriistaga
 Tõlkimiseks ava XLIFF-fail. Vasakul pool on lähtetekst, mis on jaotatud segmentideks. Alusta tõlkimist sihtsegmenti, redigeerides tõlkemälust esitatud tõlkevasteid või masintõlke ettepanekuid.  
 Tõlketööriist kuvab vasakul lähtesegmenti ja paremal sihtsegmenti. Klõpsa suvalisel sihtsegmendil, et avada see tõlkimiseks. Tõlkesegmentide sirvimiseks saad lehel üles- ja allapoole kerida.  
 Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt tõlgitud segmenti, peab segmendi segmendi kinnitama. Kinnitatud segment salvestatakse tõlkemällu ja seejärel saab liikuda järgmise segmendi tõlkimise juurde.  
@@ -22,8 +22,12 @@ Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veeb
 
 **Mis juhtub, kui internetiühendus katkeb?**  
 Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
-Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.
+Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
+**Kiirklahvide otseteed**
+Nipid kiiremini töötamiseks
+Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Allpool toodud otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida.
+Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.
 
 
 
