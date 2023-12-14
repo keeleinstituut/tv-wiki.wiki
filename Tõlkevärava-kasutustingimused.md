@@ -1,7 +1,7 @@
 
 Tõlkevärava kasutustingimused on koostamisel. Järgnevalt on toodud Tõlkevärava masintõlkekomponendi MTee kasutustingimused.
 
-# **TÕLKETÖÖRIIST**
+# TÕLKETÖÖRIIST
 
 MTee masintõlketeenus toetub avaliku sektori masintõlketehnoloogiale, mis on üldvaldkonna ja kohandatud spetsiifiliste valdkondade tekstide automaatseks tõlkimiseks.
 
@@ -9,7 +9,7 @@ MTee masintõlketeenuse, kui masintõlkesüsteemi, omanik ja vastutav töötleja
 
 MTee masintõlketeenuse kasutajad on kõik füüsilised või juriidilised isikud, kes kasutavad MTee masintõlketeenuse veebilehte või kasutavad teenust üle rakendusliidese (edaspidi API).
 
-## **Üldtingimused**
+## Üldtingimused
 * MTee masintõlketeenuse kasutamiseks loetakse MTee masintõlketeenuse kaudu kättesaadavaks tehtud masintõlkesüsteemi ja selle funktsioonide kasutamist mistahes viisil või eesmärgil läbi API või teenuse veebilehe ning veebilehel kuvatava muu teabe kasutamist mistahes viisil või eesmärgil.
 * MTee masintõlketeenuse veebilehe külastamine on lubatud vaid üldotstarbeliste veebilehitsejatega (Chrome, Internet Explorer, Mozilla Firefox, Mozilla, Opera, Safari).
 * MTee masintõlketeenuse veebilehe külastamine eriotstarbeliste programmidega, mis tahes eesmärgil, on ilma EKI eelneva kirjaliku loata keelatud. Eriotstarbeline programm on programm, mis ei ole mõeldud üldotstarbeliseks interneti sirvimiseks või mille tööd ei kontrolli vahetult inimene. Eriotstarbelisteks programmideks loetakse muuhulgas üle API kasutamist, skripte, roboteid ja automatiseeritud tööriistu või programme, mis ei ole mõeldud interneti sirvimiseks.
