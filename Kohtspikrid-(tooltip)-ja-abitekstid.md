@@ -95,7 +95,7 @@ Valikus on segmentide filtreerimine järgmiste staatuste järgi.
 **Tõlgitud**: tõlgitud ja salvestatud segmendid.  
 **Kinnitatud**: tõlgitud ja salvestatud segmendid, mis on teist korda üle kinnitatud ja märgitud kinnitatuks.  
 
-**Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.  **
+**Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.**  
 101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
 Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
 Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
