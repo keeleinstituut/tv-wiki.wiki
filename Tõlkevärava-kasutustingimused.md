@@ -44,7 +44,7 @@ Kasutades MTee masintõlketeenust, oled tutvunud ülaltoodud kasutustingimustega
 
 
 **EKI kontaktid**
-Eesti Keele Instituut
-Roosikrantsi 6
-10119 Tallinn, EESTI
-E-post: tolkevarav@eki.ee 
+Eesti Keele Instituut 
+Roosikrantsi 6 
+10119 Tallinn, EESTI 
+E-post: tolkevarav@eki.ee  
