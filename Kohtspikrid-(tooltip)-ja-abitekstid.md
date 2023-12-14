@@ -24,10 +24,95 @@ Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veeb
 Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
 Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
-**Kiirklahvide otseteed**
-Nipid kiiremini töötamiseks
-Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Allpool toodud otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida.
-Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.
+### Kiirklahvide otseteed  
+
+**Nipid kiiremini töötamiseks**  
+Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Allpool toodud otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida.  
+Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
+
+### Korduste eeltõlkimine  
+
+Kui ühes töös on identsed/korduvad segmendid, tähistab tõlketööriist need kordusena.  
+
+Pärast korduva/identse segmendi kinnitamist ja tõlkemällu salvestamist eeltõlgib ja kinnitab tõlketööriist automaatselt identsed/korduvad segmendid, nii et esimese korduva segmendi tõlget kasutatakse läbivalt eeltõlkena terve faili ulatuses.  
+Need segmendid tähistatakse valge ja sinise triibulise staatuse ribaga ja märgisega „Eeltõlgitud kordus“.  
+ 
+Need segmendid kinnitatakse ja salvestatakse automaatselt. See tähendab, et kasutaja ei pea korduseid ise ükshaaval tõlkima ja kinnitama.
+Sel viisil saab kasutaja otsustada, kas automaatselt eeltõlgitud segmente on vaja topelt kontrollida või mitte.  
+Kui klõpsata nuppu „Tõlgitud“, salvestatakse automaatselt eeltõlgitud segment ja märgis muutub taas korduseks.  
+ 
+Kui kasutaja muudab ühte tõlget, siis süsteem küsib, kas tõlkija soovib seda muudatust ka teistele tõlgetele rakendada.  
+ 
+Need märgistatakse uuesti kui „Eeltõlgitud kordus“. Vt järgmist näidet:  
+ 
+Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile hüpikakna sõnum.  
+
+### Otsi ja asenda  
+
+Tõlketööriista paremas ülaosas on luubi ikoon, mis avab otsingu- ja asenduse tööriista.  
+See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
+
+Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
+* **Erista suur- ja väiketähti**: otsingutulemuses arvestatatakse otsitava teksti suur- ja väiketähti.  
+* **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
+Siin on mõned näited.
+ 
+Sellisel juhul on üks tulemustest, mis on esitatud sõna ... kohta, ... .
+ 
+Kui märgistada valik „Kogu sõna“, pakub otsing ainult sõna ... (kuid mitte children) esinemisi.
+ 
+Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: uus, mustand, tõlgitud, kinnitatud, tagasi lükatud. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
+Klõpsa nuppu „Segmendi staatus“ ja vali, millistele segmentidele soovid otsingut rakendada.  
+ 
+Lisaks saab luubi ikoonist avatud otsingupaneelist teha sihtsegmentides sõnade asendamist. Selleks saab kasutada nuppe „ASENDA“ ja „ASENDA KÕIK“.  
+ 
+Pane tähele, et asendamist rakendatakse kõikidele segmentidele. Lisaks teksti muutmisele muudab see ka segmendi staatust. Seega kui asendada termin mustandi staatusega segmendis, siis see muudetakse ja salvestatakse tõlgitud staatusega segmendina.  
+ 
+**Otsi ja asenda funktsioon jagatud tööfailis**  
+Kui tõlketellimus on jagatud mitmeks osaks ja määratud tõlkimisse rohkem kui ühele teostajale, siis on ühe osa teostajal võimalik rakendada otsingufunktsiooni kas ainult endale määratud osas või laiendada otsing kogu tööfailile.  
+ 
+Märgi valik „Otsi kõiki osi“ ja klõpsa uuesti nuppu „Leia“.  
+ 
+Sellisel juhul saab liikuda segmentides isegi siis, kui need ei kuulu sulle määratud osasse. Aga nendesse ei saa mingeid muudatusi teha.  
+
+
+### Segmentide filtreerimine  
+
+Parempoolne segmendi staatuse riba muudab oma värvi sõltuvalt segmendis tehtud tegevustest. Klõpsa ribale, et kuvada staatuse valikute loetelu ja määrata/muuta segmendi staatust.  
+
+**UUS**: segment on puutumata ja seda pole veel avatud. Segmendi staatuse riba värv on valge.  
+**MUSTAND**: segmenti ei ole veel redigeeritud ega salvestatud. Segmendi staatuse riba värv on hall.  
+**TÕLGITUD**: segmendi tõlge on salvestatud. Segmendi staatuse riba värv muutub valgest siniseks. See näitab, et segment on kinnitatud ja tõlkemällu salvestatud. Kui segmenti ei kinnitata nupust „Tõlgitud“ ja liigutakse käsitsi edasi järgmisele (või klahvidega „Ctrl+Alla“) või eelmisele (või klahvidega „Ctrl+Üles“) segmendile, salvestatakse tõlge XLIFF-faili kuni veebilehe värskendamiseni, kuid tõlkemällu seda ei salvestata. Sellisel juhul muutub segmendi staatuse riba triibuliseks.  
+**KINNITATUD**: segmendi tõlge on korrektne (ja toimetatud). Segmendi staatuse riba värv on roheline. Roheline staatuse riba ilmub ka tõlkimisrežiimis, kui segmendil on konteksti sees täpne vaste (101% vaste).  
+
+**Segmendi staatuse järgi filtreerimine**  
+Mõnel juhul võib olla tõlkimise ajal vajalik töötada vaid teatud tüüpi segmendiga.  
+Tõlketööriista lehe ülemisel ribal on lehtriikoon, mis võimaldab segmente filtreerida. 
+Valikus on segmentide filtreerimine järgmiste staatuste järgi.
+ 
+**Uus**: puutumata segmendid, mida ei ole eeltõlgitud tõlkemälu vastete ega masintõlke ettepanekutega.  
+**Mustand**: toimetatud/redigeeritud segmendid, kuid veel salvestamata.  
+**Tõlgitud**: tõlgitud ja salvestatud segmendid.  
+**Kinnitatud**: tõlgitud ja salvestatud segmendid, mis on teist korda üle kinnitatud ja märgitud kinnitatuks.  
+
+**Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.  **
+101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
+Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
+Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
+Kordused: näitab korduvaid segmente.  
+MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
+100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
+75%–84% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
+85%–94% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
+95%–99% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
+Teha: näitab veel tegemata/tõlkimata segmente. 
+
+
+
+
+
+
+
 
 
 
