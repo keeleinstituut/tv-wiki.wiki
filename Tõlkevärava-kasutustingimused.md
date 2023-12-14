@@ -1,5 +1,6 @@
 
-Tõlkevärava kasutustingimused on koostamisel. Järgnevalt on toodud Tõlkevärava masintõlkekomponendi MTee kasutustingimused.
+Tõlkevärava kasutustingimused on koostamisel. 
+Järgnevalt on toodud Tõlkevärava masintõlkekomponendi MTee kasutustingimused.
 
 # TÕLKETÖÖRIIST
 
@@ -43,8 +44,7 @@ Kasutaja poolt MTee masintõlketeenuse kasutamiseks kõnetuvastuse kaudu loodud 
 Kasutades MTee masintõlketeenust, oled tutvunud ülaltoodud kasutustingimustega ja teadlik enda isikuandmete töötlemisest kasutustingimustes sätestatud viisil.
 
 
-**EKI kontaktid** 	
-Eesti Keele Instituut, 
-Roosikrantsi 6, 10119 Tallinn, EESTI 	
-
+**EKI kontaktid**  
+Eesti Keele Instituut  
+Roosikrantsi 6, 10119 Tallinn, EESTI  
 E-post: tolkevarav@eki.ee  
