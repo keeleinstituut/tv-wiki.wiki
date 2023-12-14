@@ -20,7 +20,7 @@ Juhul, kui mõni kasutustingimuste säte on kehtetu vastuolu tõttu seadusega, s
 * EKIl on igal ajal õigus tingimusi ühepoolselt muuta. Tingimused loetakse kasutaja suhtes muudetud kujul kehtivaks alates muudatuste teavitamisest veebilehel ning edaspidisel MTee masintõlketeenuse kasutamisel.
 * EKIl on igal ajal omal äranägemisel õigus MTee masintõlketeenuse veebilehte, API-t ja masintõlkesüsteemi muuta ja arendada. Samuti on EKIl õigus teenuse pakkumine igal ajal lõpetada.
 
-## **Andmete kasutamine ja kasutustingimustega nõustumine**
+## Andmete kasutamine ja kasutustingimustega nõustumine
 * Kasutaja on teadlik veebilehel sisestatud andmete ning veebilehe kasutamisel tekkiva info töötlemisest ja ulatuses: andmete kasutamine on vastavuses Euroopa Liidu isikuandmete kaitse üldmääruse ja isikuandmete kaitse seaduse nõuetega.
 * MTee masintõlketeenuse veebileht ja masintõlkesüsteem ei kogu ega säilita mistahes isikuandmeid, välja arvatud punktides f), g) ja h) nimetatud tõlkimisprotsessi ajaks.
 * MTee masintõlketeenuse veebilehe külastamisel ei koguta isikustamata tehnilisi andmeid (kasutaja IP-aadress, geograafiline asukoht vmt).
@@ -30,7 +30,7 @@ Juhul, kui mõni kasutustingimuste säte on kehtetu vastuolu tõttu seadusega, s
 * Kasutaja poolt MTee masintõlketeenuse kasutamiseks üleslaaditud dokument ja selle tõlge salvestatakse failisüsteemi ajutiselt 20 minutiks, et süsteem jõuaks dokumendi tõlkida ja kasutaja tõlgitud dokumendi alla laadida. Pärast 20 minutit kustub salvestis süsteemist automaatselt. MTee masintõlketeenuse veebileht ja masintõlkesüsteem ei jaga neid ega neis sisalduvat informatsiooni kolmandate osapooltega.
 Kasutaja poolt MTee masintõlketeenuse kasutamiseks kõnetuvastuse kaudu loodud helifail salvestatakse failisüsteemi ajutiselt 20 minutiks, pärast seda kustub salvestis süsteemist automaatselt. MTee masintõlketeenuse veebileht ja masintõlkesüsteem ei jaga salvestist ega salvestises sisalduvat informatsiooni kolmandate osapooltega.
 
-## **Andmetöötluses osalejate vastutus**
+## Andmetöötluses osalejate vastutus
 * MTee masintõlkesüsteem on majutatud 2022. aastal Tartu Ülikooli HPC (high performance computing) serveris, seejärel EKI poolt hallatavas serveris. Serverid asuvad Euroopa Liidu territooriumil. Servereid ja masintõlketarkvara hooldatakse jooksvalt ajakohaste turvavärskendustega.
 * MTee masintõlketeenus ei kogu püsiandmeid, mistõttu ei tehta ega hoiustata varukoopiaid.
 * MTee masintõlge on automaatne tõlge, mis ei ole inimese poolt läbi vaadatud ega toimetatud ning seetõttu EKI ei garanteeri tõlke õigsust ega vastuta teiste tõlke kvaliteediga seotud aspektide eest.
@@ -44,7 +44,8 @@ Kasutades MTee masintõlketeenust, oled tutvunud ülaltoodud kasutustingimustega
 
 
 **EKI kontaktid**
-Eesti Keele Instituut 
-Roosikrantsi 6 
-10119 Tallinn, EESTI 
+
+Eesti Keele Instituut, 
+Roosikrantsi 6 10119 Tallinn, EESTI
+
 E-post: tolkevarav@eki.ee  
