@@ -68,6 +68,8 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 
 1. Siltide kuvamine Teostajate andmebaasi ja Teostajate lisamine vaadetes. Kuvada kõiki silte tabeli vaates ilma ära lõikamata
 
+1. Seadistatav bänner - hooldustööde bänner mida saaks kuvada kui hooldustööd on, peab olema ka muudetav, et saaks infot ajakohastada (lisatud 14.02.2024).
+
 
 
 
