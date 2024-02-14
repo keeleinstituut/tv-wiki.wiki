@@ -5,9 +5,9 @@ Peakasutajatele ja lõppkasutaja tootetoele meili ja tekstivestluse kaudu toe pa
 Klienditoe meiliaadress: [tolkevarav@eki.ee](mailto:tolkevarav@eki.ee)
 
 Intsidendi registreerimine:
-1. Probleemi kirjeldus 
+1. Probleemi detailne kirjeldus (asutus, kasutaja, aeg, vaade või lehekülg kus probleem ilmnes, kui on asjakohane siis lisada ka Tellimuse ID)
 2. Sammud probleemi taasesitamiseks (mida sooviti teha, mis oli saavutatud tulemus, mis oli oodatud tulemus)
-3. Kuvatõmmis või ekraanisalvestise probleemist.
+3. Kuvatõmmis või ekraanisalvestis probleemist.
 
 
 Intsidendi lahendamine:
