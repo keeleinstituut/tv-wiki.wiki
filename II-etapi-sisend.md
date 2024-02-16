@@ -643,5 +643,6 @@ Eesti keele grammatika kontrollija on teenus mis teostab automaatset grammatikav
 II või III etappi lisafunktsioonid
 - Suulise töövoo puhul võimalus teostajal ise töö maht sisesatada ja salvestada (tõlkekorraldaja asemel, hetkel saab neid andmeid muuta vaid korraldaja korraldaja).
 - 'Select all' ('Valik kõik') linnukese lisamine linnutatavatese loeteludesse, et suurema hulga andmete valimisel tööd kiirendada.
+- EITS konfidentsiaalsus ja terviklus tasemele 3 (PPA 15.02.2024)
 
 
