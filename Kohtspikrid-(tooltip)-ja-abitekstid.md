@@ -159,8 +159,6 @@ Soovitame Tõlkeväravasse luua järgmised rollid:
 
 Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada. Asutuse rollidele antud privileege saab muuta vaid asutuse peakasutaja. Rollide arv, nendega seotud privileegid ja rollide nimetused võivad erineda sõltuvalt asutuse vajadustest.
 
-Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
-
 [BREAK]
 
 Rollidele haldamisega seotud privileegid:  
@@ -170,6 +168,8 @@ Rollidele haldamisega seotud privileegid:
 * „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
+
+Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
 ## Tellimused
 
