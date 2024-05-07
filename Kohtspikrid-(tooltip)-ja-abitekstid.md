@@ -157,7 +157,7 @@ Soovitame Tõlkeväravasse luua järgmised rollid:
 * tõlkekorraldaja;  
 * asutuse peakasutaja.  
 
-Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada. Asutuse rollidele antud privileege saab muuta vaid asutuse peakasutaja. Asutuse rollide arv, nendega seotud privileegid ja rollide nimetused võivad erineda sõltuvalt asutuse vajadustest.
+Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada. Asutuse rollidele antud privileege saab muuta vaid asutuse peakasutaja. Rollide arv, nendega seotud privileegid ja rollide nimetused võivad erineda sõltuvalt asutuse vajadustest.
 
 Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
