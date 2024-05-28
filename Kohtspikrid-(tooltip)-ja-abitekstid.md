@@ -237,7 +237,7 @@ Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt 
 - Käsikirjaline tõlge, Ülevaatus – KT  
 - Käsikirjaline tõlge – KT  
 - Terminoloogia töö – TR  
-- Vandetõlge (CAT), ülevaatus – VT  
+- Vandetõlge (CAT), Ülevaatus – VT  
 - Vandetõlge (CAT) – VT  
 - Vandetõlge, Ülevaatus – VT  
 - Vandetõlge – VT
