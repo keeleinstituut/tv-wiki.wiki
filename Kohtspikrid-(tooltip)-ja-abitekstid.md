@@ -327,7 +327,7 @@ Nende tellimuse tüüpide kasutamisel saab tõlkimisel kasutada Tõlkeväravasse
 
 [BREAK]
 
-Pärast tellimuse loomist saab tõlkekorraldaja või samaväärse rolliga (privileegidega) kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 1) valida sobiv(ad) tõlkemälu(d); 2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitavad lähtefailid tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
+Pärast tellimuse loomist saab tõlkekorraldaja või samaväärse rolliga (privileegidega) kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 1) valida sobiv(ad) tõlkemälu(d); 2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitav(ad) lähtefail(id) tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
 
 ![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
 
