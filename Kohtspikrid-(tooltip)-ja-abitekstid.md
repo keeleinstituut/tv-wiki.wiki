@@ -2,6 +2,15 @@
 
 ## Tõlketööriist
 
+Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud teenusetüübist: 
+Tõlkimine(CAT), Ülevaatus, 
+Tõlkimine(CAT)
+Tõlkimine(CAT), Toimetamine, Ülevaatus;
+Tõlkimine(CAT), Toimetamine;
+Vandetõlge (CAT), Ülevaatus;
+Vandetõlge (CAT).
+Nende tellimuse tüüpide kasutamisel saab tõlkimiseks kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
+
 [BREAK]
 
 ### Töötamine tõlketööriistaga
