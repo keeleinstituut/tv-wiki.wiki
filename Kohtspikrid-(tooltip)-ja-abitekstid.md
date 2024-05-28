@@ -322,12 +322,15 @@ Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 ## Tõlketööriist
 
-Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud teenusetüübist: „Tõlkimine(CAT)“, „Tõlkimine(CAT), Ülevaatus“, „Tõlkimine(CAT), Toimetamine, Ülevaatus“, „Tõlkimine(CAT), Toimetamine“, „Vandetõlge (CAT)“ või „Vandetõlge (CAT), Ülevaatus“.
-Nende tellimuse tüüpide kasutamisel saab tõlkimiseks kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
+Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud tellimuse tüübist: „Tõlkimine(CAT)“, „Tõlkimine(CAT), Ülevaatus“, „Tõlkimine(CAT), Toimetamine, Ülevaatus“, „Tõlkimine(CAT), Toimetamine“, „Vandetõlge (CAT)“ või „Vandetõlge (CAT), Ülevaatus“.
+Nende tellimuse tüüpide kasutamisel saab tõlkimisel kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
+
+[BREAK]
 
 Pärast tellimuse loomist saab tõlkekorraldaja või samaväärse rolliga (privileegidega) kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 1) valida sobiv(ad) tõlkemälu(d); 2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitavad lähtefailid tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
 
-[BREAK]
+![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
+
 
 ### Töötamine tõlketööriistaga
 Tõlkimiseks ava kakskeelne XLIFF-fail nupust „Ava tõlketööriistas“. Vasakul pool on tõlkesse saadetud lähtetekst, mis on jaotatud segmentideks. Alusta tõlkimist sihtsegmenti, redigeerides tõlkemälust esitatud tõlkevasteid või masintõlke ettepanekuid.  
