@@ -5,6 +5,8 @@
 Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud teenusetüübist: „Tõlkimine(CAT)“, „Tõlkimine(CAT), Ülevaatus“, „Tõlkimine(CAT), Toimetamine, Ülevaatus“, „Tõlkimine(CAT), Toimetamine“, „Vandetõlge (CAT)“ või „Vandetõlge (CAT), Ülevaatus“.
 Nende tellimuse tüüpide kasutamisel saab tõlkimiseks kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
 
+Pärast tellimuse loomist saab tõlkekorraldaja või samaväärse rolliga (privileegidega) kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 1) valida sobiv(ad) tõlkemälu(d); 2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitavad lähtefailid tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
+
 [BREAK]
 
 ### Töötamine tõlketööriistaga
