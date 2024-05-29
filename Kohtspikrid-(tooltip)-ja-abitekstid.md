@@ -537,7 +537,7 @@ Allalaadimise lisavalikud:
 
 ## Tellimuste aruande eksport
 
-Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande tellimuste andmetest. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõiki tellimused olenemata sellest kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
+Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõik tellimused olenemata kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
 
 [BREAK]
 
