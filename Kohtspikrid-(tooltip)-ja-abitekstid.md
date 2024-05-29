@@ -389,14 +389,14 @@ Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile k
 
 ### Otsi ja asenda  
 
-Tõlketööriista paremas ülaosas on luubi ikoon, mis avab **otsingu- ja asenduse tööriista**.  
+Tõlketööriista paremas ülaosas on **luubi ikoon**, mis avab **otsingu- ja asenduse tööriista**.  
 See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
 
 Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
 * **Erista suur- ja väiketähti**: otsingutulemuses arvestatatakse otsitava teksti suur- ja väiketähti.  
 * **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
-Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: uus, mustand, tõlgitud, kinnitatud, tagasi lükatud. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
-Klõpsa nuppu „Segmendi staatus“ ja vali, millistele segmentidele soovid otsingut rakendada.  
+Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: **uus, mustand, tõlgitud ja kinnitatud**. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
+Klõpsa nuppu **„Segmendi staatus“** ja vali, millistele segmentidele soovid otsingut rakendada.  
  
 Lisaks saab luubi ikoonist avatud otsingupaneelist teha sihtsegmentides sõnade asendamist. Selleks saab kasutada nuppe „ASENDA“ ja „ASENDA KÕIK“.  
  
@@ -423,7 +423,7 @@ Parempoolne segmendi staatuse riba muudab oma värvi sõltuvalt segmendis tehtud
 
 **Segmendi staatuse järgi filtreerimine**  
 Mõnel juhul võib olla tõlkimise ajal vajalik töötada vaid teatud tüüpi segmendiga.  
-Tõlketööriista lehe ülemisel ribal on lehtriikoon, mis võimaldab segmente filtreerida. 
+Tõlketööriista lehe ülemisel ribal on **lehtri ikoon**, mis võimaldab segmente filtreerida. 
 Valikus on segmentide filtreerimine järgmiste staatuste järgi.
  
 **Uus**: puutumata segmendid, mida ei ole eeltõlgitud tõlkemälu vastete ega masintõlke ettepanekutega.  
