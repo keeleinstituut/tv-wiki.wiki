@@ -541,6 +541,8 @@ Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süste
 
 [BREAK]
 
+Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodikokkuvõtete koostamiseks, statistika tegemiseks jms.
+
 ## Sildid
 Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.  
 
