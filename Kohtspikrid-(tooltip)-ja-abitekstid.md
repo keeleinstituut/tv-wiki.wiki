@@ -562,6 +562,10 @@ Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamis
  
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
+## Tellimuste aruande eksport
+
+Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määratata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
+
 ## Asutuse andmete haldamine
 
 Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
