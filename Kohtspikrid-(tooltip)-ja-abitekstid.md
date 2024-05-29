@@ -438,9 +438,9 @@ Valikus on segmentide filtreerimine järgmiste staatuste järgi.
 * Kordused: näitab korduvaid segmente.  
 * MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
 * 100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
-* 75%–84% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
-* 85%–94% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
-* 95%–99% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
+* 75%–84% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
+* 85%–94% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
+* 95%–99% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
 * Teha: näitab veel tegemata/tõlkimata segmente. 
 
 ### Tõlkemälu otsingu vahekaart
