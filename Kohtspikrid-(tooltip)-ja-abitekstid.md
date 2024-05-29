@@ -462,9 +462,61 @@ Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis
 * kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
 * tee topeltklõps sobival ettepanekul.
 
+### Vormingu siltidega seotud probleemide lahendamine
+
+Tõlkevärava tõlketööriist kasutab vormingu silte kahel põhjusel.
+* Vormingu silt säilitab tõlgitava faili andmestruktuuri ja aitab vältida failiformaadi konverteerimise probleeme.
+* Vormingu silt tagab selle, et tõlgitud failis oleks teksti paigutus ja küljendus samasugune nagu lähtefailis.
+
+**Vormingu sildi vigadest lähemalt**
+
+Tõlketööriist hoiatab kolme tüüpi probleemidest.
+1. Vormingu sildi mittevastavus
+2. Vormingu sildi järjekorra mittevastavus
+3. Vormingu sildi tüübi mittevastavus
+
+**1. Vormingu sildi mittevastavus**
+Tõlketööriist hoiatab kasutajat, kui mõni vormingu silt on sihtkeele segmendist puudu. Puuduvast vormingu sildist annab süsteem märku veateatega. 
+ 
+Lähtekeele vormingu silt ... puudub sihtsegmendist.
+**Seda tüüpi viga tuleks parandada. Vastasel juhul võib tõlgitud faili jääda tõlkimata sisu.**
+
+**2. Vormingu sildi järjekorra mittevastavus**
+Tõlketööriist hoiatab kasutajat, kui lähtesegmendis ei ole vormingu sildid paigutatud sihtsegmendiga samasse kohta. Segmendi all kuvatakse selle kohta veateade.
+ 
+Vormingu silt ... on sihtsegmendis paigutatud teistsugusesse kohta kui lähtesegmendis.
+
+**Vormingu siltide järjekorra mittevastavus ei takista üldjuhul tõlkefaili allalaadimist ega tekita tõlgitud failis vorminguprobleeme.** 
+Sellegipoolest soovitame seda laadi vead tõlketööriistas ära parandada.
+
+Märkus. Mõnel juhul peab tõlkimisel vormingu siltide järjekorda muutma, sest sihtkeele grammatika nõuab seda. Sellisel juhul võib veateateid vormingu sildi järjekorra mittevastavuse kohta ignoreerida.
+
+
+**3. Vormingu sildi tüübi mittevastavus**
+Tõlketööriist hoiatab kasutajat, kui lähtekeelse segmendi vormingu sildi tüüp ei vasta sihtkeelse segmendi sildi omale.
+
+Veateade: „Vormingu sildi tüübi mittevastavus: vormingu siltide tüübid ei klapi.“
+See on vormingu sildi viga. Kui seda viga ignoreerida, siis võib tõlgitud faili jääda tõlkimata sisu.
+
+**Kuidas vormingu siltide probleeme lahendada?**
+Vormingu sildiga seotud probleemide lahendamiseks on neli viisi.
+1. Klõpsa kursor tekstis sinna, kus vormingu silt puudub ja sisesta seejärel sümbol „<“ või kasuta klahvikombinatsiooni „Alt+t“.
+Seejärel avaneb aken. Klõpsa vormingu sildile, mida soovid tõlkesse valikust lisada.
+2. Klõpsa lähtesegmendis oleval vormingu sildil ja lohista see sihtsegmenti.
+3. Klõpsa ikoonile: 
+![image](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/204e9511-3649-485b-8bb1-7b1f1a6cf09a)
+Seejärel saad kopeerida vormingu sildid lähtesegmendist sihtsegmenti (vormingu sildid lisatakse sihtsegmendi teksti lõppu ja need ilmuvad samas järjekorras nagu lähtesegmendis). 
+4. Kopeeri ja kleebi vormingu silt lähtesegmendist sihtsegmenti, paiguta see õigesse kohta ja kustuta vales kohas olev vormingu silt.
+
+### Vormingu siltidest lähemalt
+
+Vormingu sildid on märgised, mis tähistavad XLIFF-failis seda, kuidas teatud tekstiga seotud teavet tuleks töödelda. Tõlketööriistades kasutatakse üldiselt **vormingu silte** (nimetatakse ka tägideks), et tähistada teksti osi, millel on tavatekstist erinev vorming, st erinevad kirjatüübid, erinevad kirjasuurused või erinevad värvid. Mõnikord on need vaid väikesed (või isegi nähtamatud) muutused.
+Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja sihtteksti paigutuse ja vormingu vastavus.
+
+
 ### Tõlke allalaadimine tõlketööriistast
 
-Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust „Laadi alla valmis tõlge“.
+Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**.
 
 ![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
 
@@ -472,7 +524,7 @@ Lisaks saab ka tõlketööriista vaates tõlkimise ajal igal ajal tõlke alla la
 
 ![Tõlke allalaadimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/5ceb24e2-36e2-4490-991c-d1490d2d205c)
 
-Kui tõlge on valmis (edenemise riba jõuab 100%-ni), asendatakse menüüs „Allalaadimine“ nupp „Mustand“ nupuga „Laadi tõlge alla“. Klõpsa sellel, et laadida alla tõlgitud tekst samas formaadis nagu originaalfail (kui laaditi üles DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
+Kui tõlge on valmis (edenemise riba jõuab 100%-ni), asendatakse menüüs „Allalaadimine“ nupp „Mustand“ nupuga **„Laadi tõlge alla“**. Klõpsa sellel, et laadida alla tõlgitud tekst samas formaadis nagu originaalfail (kui laaditi üles DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
 Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana.
 
 Ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
@@ -480,8 +532,6 @@ Allalaadimise lisavalikud:
 * originaal (lähtefail);
 * ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
 * ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
-
-
 
 
 
