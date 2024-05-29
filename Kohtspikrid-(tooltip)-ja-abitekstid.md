@@ -355,32 +355,39 @@ Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt t
 **2. Nupp „T+>>“** (tõlgi ja liigu järgmisele tõlkimata segmendile) – klõpsa sellele või kasuta otseteed klahvidega „Crtl+Shift+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu ning liikuda järgmisele tõlkimata segmendile. Pane tähele, et see nupp ilmub kasutajaliidesesse ainult siis, kui tööfailis on juba tõlgitud segmente.  
 Mõlemat kinnitamise funktsooni kasutades muutub segmendi staatuse riba värv paremal siniseks.
 
-**Korraga mitme segmendi tõlkimine** – kui sul on vaja korraga mitu segmenti kinnitada, siis vali soovitud segmendid, tähistades need linnukesega. Üles ilmub nupp „MÄRGI TÕLGITUKS“. Klõpsa sellel, et kinnitada valitud segmendid. Segmentide staatus „MUSTAND“ salvestatakse üle staatusega „TÕLGITUD“.
+**Korraga mitme segmendi tõlkimine** – kui sul on vaja korraga mitu segmenti kinnitada, siis vali soovitud segmendid, tähistades need linnukesega. Üles ilmub nupp **„MÄRGI TÕLGITUKS“**. Klõpsa sellel, et kinnitada valitud segmendid. Segmentide staatus **„MUSTAND“** salvestatakse üle staatusega **„TÕLGITUD“**.
 Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe paremas ülanurgas nupule „Laadi alla“.
 
 
 ### Kiirklahvide otseteed  
 
 **Nipid kiiremini töötamiseks**  
-Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Allpool toodud otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida.  
-Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
+Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormndamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
 
 ### Korduste eeltõlkimine  
 
-Kui ühes töös on identsed/korduvad segmendid, tähistab tõlketööriist need kordusena.  
+Kui ühes töös on identsed ja korduvad segmendid, tähistab tõlketööriist need kordusena.  
 
-Pärast korduva/identse segmendi kinnitamist ja tõlkemällu salvestamist eeltõlgib ja kinnitab tõlketööriist automaatselt identsed/korduvad segmendid, nii et esimese korduva segmendi tõlget kasutatakse läbivalt eeltõlkena terve faili ulatuses.  
-Need segmendid tähistatakse valge ja sinise triibulise staatuse ribaga ja märgisega „Eeltõlgitud kordus“.  
+![korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/a9bfe3be-4892-4186-89b5-514a475c2e80)
+
+Pärast korduva segmendi kinnitamist ja tõlkemällu salvestamist eeltõlgib ja kinnitab tõlketööriist automaatselt korduvad segmendid, nii et esimese korduva segmendi tõlget kasutatakse läbivalt eeltõlkena terve faili ulatuses.  
+Need segmendid tähistatakse valge ja sinise triibulise staatuse ribaga ja märgisega **„Eeltõlgitud kordus“**.  
  
+![eeltõlgitud korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/9cb05072-558e-4c13-b6a4-36ebe55884c3)
+
 Need segmendid kinnitatakse ja salvestatakse automaatselt. See tähendab, et kasutaja ei pea korduseid ise ükshaaval tõlkima ja kinnitama.
 Sel viisil saab kasutaja otsustada, kas automaatselt eeltõlgitud segmente on vaja topelt kontrollida või mitte.  
 Kui klõpsata nuppu „Tõlgitud“, salvestatakse automaatselt eeltõlgitud segment ja märgis muutub taas korduseks.  
  
 Kui kasutaja muudab ühte tõlget, siis süsteem küsib, kas tõlkija soovib seda muudatust ka teistele tõlgetele rakendada.  
- 
-Need märgistatakse uuesti kui „Eeltõlgitud kordus“. Vt järgmist näidet:  
- 
+Need märgistatakse uuesti kui **„Eeltõlgitud kordus“**. Vt järgmist näidet:  
+
+![eeltõlgitud korduse ülekirjutamine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/12e3b339-9a46-47cf-823e-dd42a67c80f6)
+
 Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile hüpikakna sõnum.  
+
+![Screenshot 2024-05-29 121610](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/a75e24a5-73ec-49cd-8c6d-8b30da06247e)
+
 
 ### Otsi ja asenda  
 
