@@ -327,10 +327,19 @@ Nende tellimuse tüüpide kasutamisel saab tõlkimisel kasutada Tõlkeväravasse
 
 [BREAK]
 
-Pärast tellimuse loomist saab tõlkekorraldaja või samaväärse rolliga (privileegidega) kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 1) valida sobiv(ad) tõlkemälu(d); 2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitav(ad) lähtefail(id) tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
+Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegidega kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 
+1) valida sobiv(ad) tõlkemälu(d); 
+2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 
+3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitav(ad) lähtefail(id) tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
 
 ![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
 
+**Mida on tõlketööriistaga tõlkimiseks vaja?**  
+Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
+
+**Mis juhtub, kui internetiühendus katkeb?**  
+Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
+Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
 ### Töötamine tõlketööriistaga
 Tõlkimiseks ava kakskeelne XLIFF-fail nupust „Ava tõlketööriistas“. Vasakul pool on tõlkesse saadetud lähtetekst, mis on jaotatud segmentideks. Alusta tõlkimist sihtsegmenti, redigeerides tõlkemälust esitatud tõlkevasteid või masintõlke ettepanekuid.  
@@ -349,12 +358,6 @@ Mõlemat kinnitamise funktsooni kasutades muutub segmendi staatuse riba värv pa
 **Korraga mitme segmendi tõlkimine** – kui sul on vaja korraga mitu segmenti kinnitada, siis vali soovitud segmendid, tähistades need linnukesega. Üles ilmub nupp „MÄRGI TÕLGITUKS“. Klõpsa sellel, et kinnitada valitud segmendid. Segmentide staatus „MUSTAND“ salvestatakse üle staatusega „TÕLGITUD“.
 Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe paremas ülanurgas nupule „Laadi alla“.
 
-**Mida on tõlketööriistaga tõlkimiseks vaja?**  
-Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
-
-**Mis juhtub, kui internetiühendus katkeb?**  
-Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
-Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
 ### Kiirklahvide otseteed  
 
