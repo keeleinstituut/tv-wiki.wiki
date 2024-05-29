@@ -537,7 +537,7 @@ Allalaadimise lisavalikud:
 
 ## Tellimuste aruande eksport
 
-Tellimuste statistikat saab teha väljaspool Tõlkeväravat. Selleks saab süstemist alla laadida aruande. Valida saab perioodi, millal tellimused on Tõlkeväravasse sisestatud ja mis staatusega need valitud perioodi tellimused on. Jättes staatuse valimata, lisatakse aruandesse kõik tellimused olenemata kas need on tühistatud, vastuvõetud või mõnes muus staatuses.
+Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määratata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
 
 [BREAK]
 
@@ -563,10 +563,6 @@ Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamis
 * **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.
  
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
-
-## Tellimuste aruande eksport
-
-Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määratata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
 
 ## Asutuse andmete haldamine
 
