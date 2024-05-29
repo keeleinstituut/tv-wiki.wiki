@@ -432,16 +432,57 @@ Valikus on segmentide filtreerimine järgmiste staatuste järgi.
 **Kinnitatud**: tõlgitud ja salvestatud segmendid, mis on teist korda üle kinnitatud ja märgitud kinnitatuks.  
 
 **Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.**  
-101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
-Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
-Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
-Kordused: näitab korduvaid segmente.  
-MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
-100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
-75%–84% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
-85%–94% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
-95%–99% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
-Teha: näitab veel tegemata/tõlkimata segmente. 
+* 101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
+* Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
+* Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
+* Kordused: näitab korduvaid segmente.  
+* MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
+* 100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
+* 75%–84% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
+* 85%–94% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
+* 95%–99% kattuvad: näitab segmente, kus esimene tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
+* Teha: näitab veel tegemata/tõlkimata segmente. 
+
+### Tõlkemälu otsingu vahekaart
+
+Tõlkemälu otsingu vahekaardi „TM otsing“ kaudu saab teha käsitsi otsingut tõlkemälust.
+See võimaldab kasutajatel otsida konkreetset sõna, väljendit või fraasi ülesandele lisatud tõlkemälu(de)st.
+
+### Tõlkemälu vasted ja masintõlke ettepanekud
+
+Kui avada segment tõlkimiseks, täidab tõlketööriist selle automaatselt tõlkemälu (TM) vastega või masintõlke (MT) ettepanekuga.
+Kui masintõlge on sisse lülitatud, pakub tõlketööriist segmendile masintõlke ettepanekut. Kui tõlketööriist tuvastab tõlkemälu vaste, pakub see segmendile tõlkemälu vastet ettepanekuna. Kui MT on välja lülitatud ja tõlkemälust vastet ei ole, jätab süsteem sihtsegmendi tühjaks.
+ 
+Vahekaart **„Tõlkevasted“** – sellel vahekaardil kuvatakse kolm kõrgeima kattuvusprotsendiga olemasolevat vastet aktiivse segmendi jaoks, sealhulgas vaste kattuvusprotsent, selle allikas ja loomise kuupäev. Ühe pakutud vaste valimiseks ja muutmiseks saab kasutada otseteed klahvidega „Ctrl+1/2/3“.
+Tõlketööriist pakub tõlkemälu ettepanekuid, mis vastavad tõlkemälust leitud vastetele, samuti masintõlke ettepanekuid, kui MT on aktiveeritud.
+Ettepanekud on järjestatud vastavalt nende vastavusprotsendile, alates kõrgeimast kuni madalaimani. Nagu eelnevalt mainitud, kuvatakse kõrgemate tõlkemälu vastavusprotsentide puudumisel esmajärjekorras masintõlget.
+Iga TM-i ettepaneku puhul on selle kirje paremas allnurgas allikas järgmiste andmetega: tõlkemälu nimetus, vastavusprotsent ja loomise kuupäev.
+ 
+Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis on rohelisel või kollasnel taustal. Masintõlke ettepanek kuvatakse tähisega **MT**. **Soovitud tõlkemälu vaste või masintõlke ettepaneku valimiseks ja sisestamiseks sihtsegmenti on kaks võimalust**:
+* kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
+* tee topeltklõps sobival ettepanekul.
+
+### Tõlke allalaadimine tõlketööriistast
+
+Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust „Laadi alla valmis tõlge“.
+
+![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
+
+Lisaks saab ka tõlketööriista vaates tõlkimise ajal igal ajal tõlke alla laadida noole ikooniga nupule klõpsates. Kui tõlge ei ole veel valmis, saab alla laadida mustandi. Sellisel juhul asendatakse teksti redigeerimata osad masintõlkega või jäetakse need tühjaks.
+
+![Tõlke allalaadimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/5ceb24e2-36e2-4490-991c-d1490d2d205c)
+
+Kui tõlge on valmis (edenemise riba jõuab 100%-ni), asendatakse menüüs „Allalaadimine“ nupp „Mustand“ nupuga „Laadi tõlge alla“. Klõpsa sellel, et laadida alla tõlgitud tekst samas formaadis nagu originaalfail (kui laaditi üles DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
+Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana.
+
+Ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
+Allalaadimise lisavalikud:
+* originaal (lähtefail);
+* ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
+* ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
+
+
+
 
 
 ## Tellimuste aruande eksport
