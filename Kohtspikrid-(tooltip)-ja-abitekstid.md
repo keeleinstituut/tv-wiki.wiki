@@ -384,30 +384,24 @@ Need märgistatakse uuesti kui **„Eeltõlgitud kordus“**. Vt järgmist näid
 
 ![eeltõlgitud korduse ülekirjutamine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/12e3b339-9a46-47cf-823e-dd42a67c80f6)
 
-Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile hüpikakna sõnum.  
-
-![Screenshot 2024-05-29 121610](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/a75e24a5-73ec-49cd-8c6d-8b30da06247e)
+Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile kinnituseks hüpikakna sõnum. Ülevaatusrežiimis saab kasutada sama funktsiooni.
 
 
 ### Otsi ja asenda  
 
-Tõlketööriista paremas ülaosas on luubi ikoon, mis avab otsingu- ja asenduse tööriista.  
+Tõlketööriista paremas ülaosas on luubi ikoon, mis avab **otsingu- ja asenduse tööriista**.  
 See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
 
 Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
 * **Erista suur- ja väiketähti**: otsingutulemuses arvestatatakse otsitava teksti suur- ja väiketähti.  
 * **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
-Siin on mõned näited.
- 
-Sellisel juhul on üks tulemustest, mis on esitatud sõna ... kohta, ... .
- 
-Kui märgistada valik „Kogu sõna“, pakub otsing ainult sõna ... (kuid mitte children) esinemisi.
- 
 Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: uus, mustand, tõlgitud, kinnitatud, tagasi lükatud. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
 Klõpsa nuppu „Segmendi staatus“ ja vali, millistele segmentidele soovid otsingut rakendada.  
  
 Lisaks saab luubi ikoonist avatud otsingupaneelist teha sihtsegmentides sõnade asendamist. Selleks saab kasutada nuppe „ASENDA“ ja „ASENDA KÕIK“.  
  
+![otsing 1](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/aeca2594-7300-4b85-868d-e8ea69699fdd)
+
 Pane tähele, et asendamist rakendatakse kõikidele segmentidele. Lisaks teksti muutmisele muudab see ka segmendi staatust. Seega kui asendada termin mustandi staatusega segmendis, siis see muudetakse ja salvestatakse tõlgitud staatusega segmendina.  
  
 **Otsi ja asenda funktsioon jagatud tööfailis**  
