@@ -334,6 +334,8 @@ Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegi
 
 ![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
 
+Märkus. Lähtefai(le) saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
+
 **Mida on tõlketööriistaga tõlkimiseks vaja?**  
 Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
 
