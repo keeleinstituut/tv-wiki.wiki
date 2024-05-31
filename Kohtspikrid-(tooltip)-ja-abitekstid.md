@@ -540,7 +540,7 @@ Allalaadimise lisavalikud:
 
 ## Tellimuste aruande eksport
 
-Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määratata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
+Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määrata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
 
 [BREAK]
 
