@@ -396,7 +396,7 @@ Tõlketööriista paremas ülaosas on **luubi ikoon**, mis avab **otsingu- ja as
 See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
 
 Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
-* **Erista suur- ja väiketähti**: otsingutulemuses arvestatatakse otsitava teksti suur- ja väiketähti.  
+* **Erista suur- ja väiketähti**: otsingutulemuses arvestatakse otsitava teksti suur- ja väiketähti.  
 * **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
 Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: **uus, mustand, tõlgitud ja kinnitatud**. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
 Klõpsa nuppu **„Segmendi staatus“** ja vali, millistele segmentidele soovid otsingut rakendada.  
