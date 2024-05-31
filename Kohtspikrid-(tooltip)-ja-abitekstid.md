@@ -335,7 +335,7 @@ Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegi
 ![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
 
 **Märkus.** Lähtefaile saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
-**Märkus lähtefailide kohta.** Tõlketöörista jaoks peab .doc faili salvestama .docx vormingusse, .xls faili salvestama .xlsx vormingusse ning .csv faili salvestama .xlsx vormingusse. Turvakaalutlustel ühildub tõlketööristaga DOCX- ja XLSX-vorming.
+**Märkus lähtefailide kohta.** Turvakaalutlustel ühildub tõlketööristaga DOCX- ja XLSX-vorming. Tõlketöörista jaoks peab .doc faili salvestama .docx vormingusse, .xls faili salvestama .xlsx vormingusse ning .csv faili salvestama .xlsx vormingusse.
 
 **Mida on tõlketööriistaga tõlkimiseks vaja?**  
 Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
