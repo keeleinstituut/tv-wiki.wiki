@@ -461,7 +461,7 @@ Tõlketööriist pakub tõlkemälu ettepanekuid, mis vastavad tõlkemälust leit
 Ettepanekud on järjestatud vastavalt nende vastavusprotsendile, alates kõrgeimast kuni madalaimani. Nagu eelnevalt mainitud, kuvatakse kõrgemate tõlkemälu vastavusprotsentide puudumisel esmajärjekorras masintõlget.
 Iga TM-i ettepaneku puhul on selle kirje paremas allnurgas allikas järgmiste andmetega: tõlkemälu nimetus, vastavusprotsent ja loomise kuupäev.
  
-Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis on rohelisel või kollasnel taustal. Masintõlke ettepanek kuvatakse tähisega **MT**. **Soovitud tõlkemälu vaste või masintõlke ettepaneku valimiseks ja sisestamiseks sihtsegmenti on kaks võimalust**:
+Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis on rohelisel või kollasel taustal. Masintõlke ettepanek kuvatakse tähisega **MT**. **Soovitud tõlkemälu vaste või masintõlke ettepaneku valimiseks ja sisestamiseks sihtsegmenti on kaks võimalust**:
 * kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
 * tee topeltklõps sobival ettepanekul.
 
