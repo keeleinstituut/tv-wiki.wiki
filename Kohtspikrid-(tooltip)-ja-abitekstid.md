@@ -351,7 +351,7 @@ Tõlketööriist kuvab vasakul lähtesegmenti ja paremal sihtsegmenti. Klõpsa s
 
 ![lähte-ja sihtsegment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/fa51fccc-cbf0-4520-8a32-e00e44ef4698)
 
-Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt tõlgitud segmenti, **peab segmendi segmendi kinnitama**. **Kinnitatud segment salvestatakse tõlkemällu ja seejärel saab liikuda järgmise segmendi tõlkimise juurde.**  
+Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt tõlgitud segmenti, **peab segmendi kinnitama**. **Kinnitatud segment salvestatakse tõlkemällu ja seejärel saab liikuda järgmise segmendi tõlkimise juurde.**  
 
 **Tõlkesegmendi kinnitamise kaks viisi**  
 **1. Nupp „TÕLGITUD“** – klõpsa sellel nupul või kasuta otseteed klahvidega „Crtl+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu.   
