@@ -161,7 +161,7 @@ Valida saab ühe lähtekeele. Kui soovitakse tõlkida mitmest lähtekeelest, sii
 Valida saab ühe või mitu sihtkeelt. Iga keele kohta luuakse tellimuse alla eraldi keelepaaripõhine alamtellimus.
 
 **8. Lähtefailid**  
-Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt, .xls, .xlsx, .png, .rtf, .odt, .ods, .txt, .html, .xml ja .csv. Tõlkeväravas töötab automaatne tekstituvastus vaid masinloetavate failide peal (nt .docx, .rtf., .xlsx jms). Faililaiendiga .pdf, .jpg, .eml, .png vms dokumentide tõlkimiseks peab tõlkekorraldaja/tõlketeenuse osutaja tõlkimiseks tekstifail ise ette valmistama/vormistama. Neid ei saa otse tõlketööriista importida.
+Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt, .xls, .xlsx, .png, .rtf, .odt, .ods, .txt, .html, .xml ja .csv. Tõlkeväravas töötab automaatne tekstituvastus vaid teatud tüüpi masinloetavate failide peal (nt .docx, .xlsx jms). Faililaiendiga .pdf, .jpg, .eml, .png vms dokumentide tõlkimiseks peab tõlkekorraldaja/tõlketeenuse osutaja tõlkimiseks tekstifail ise ette valmistama/vormistama. Neid ei saa otse tõlketööriista importida.
 
 **9. Abifailid**  
 Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määrata soovi korral abifail tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
@@ -334,7 +334,8 @@ Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegi
 
 ![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
 
-Märkus. Lähtefaile saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
+**Märkus.** Lähtefaile saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
+**Märkus lähtefailide kohta.** Tõlketöörista jaoks peab .doc faili salvestama .docx vormingusse, .xls faili salvestama .xlsx vormingusse ning .csv faili salvestama .xlsx vormingusse. Turvakaalutlustel ühildub tõlketööristaga DOCX- ja XLSX-vorming.
 
 **Mida on tõlketööriistaga tõlkimiseks vaja?**  
 Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
