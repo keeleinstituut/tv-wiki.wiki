@@ -365,7 +365,7 @@ Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe par
 ### Kiirklahvide otseteed  
 
 **Nipid kiiremini töötamiseks**  
-Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormndamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
+Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormindamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
 
 ### Korduste eeltõlkimine  
 
