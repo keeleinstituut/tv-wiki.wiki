@@ -1,5 +1,6 @@
 # Kasutusjuhend
 
+[START]
 ## Kasutajate haldus
 
 **Kasutaja lisamine**
@@ -23,14 +24,17 @@ Konto deaktiveerimisel kasutaja juurdepääsuõigused peatatakse ja tema roll(id
 Kui kasutaja konto deaktiveeritakse ja kasutaja pole ise oma poolikuid töid kolleegidele suunanud, siis on vaid vastavate õigustega kasutajal juurdepääs tema poolikutele tellimustele, alamtellimustele ja ülesannetele. Dekativeeritud konto aktiveerimiseks tuleb klõpsata nupule „Aktiveeri konto“ ja kontole määrata rollid. Kasutaja juurdepääs taastatakse ja ta näeb endaga seotud tellimuste, alamtellimuste või ülesannete ajalugu, kui tema uus roll seda lubab.  
 Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuse luua. Arhiveeritud kasutajaga seotud isikukoodile saab uue konto luua: süsteemis luuakse uue unikaalse identifikaatoriga konto, mis on kasutaja isikukoodiga seotud ja sellega seotakse ka kõik uued tellimused (vana kontoga seotud tellimusi selle kontoga ei seota).
 
+[END]
 
+[START]
 ## Kasutajate lisamine
 
 Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit. Kasutaja(te) lisamine töötab vaid selle malliga.
 Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
-
+[END]
+[START]
 ## Rollihaldus
 
 Soovitame Tõlkeväravasse luua järgmised rollid:  
@@ -53,6 +57,9 @@ Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https:
 
 Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
+[END]
+[START]
+
 ## Tellimused
 
 Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimusi.
@@ -70,6 +77,9 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 - Parandatud – tellijale saadetud parandatud valmis tellimus  
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
+[END]
+[START]
+
 ## Tellimuse detailid
 
 Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse lähte-ja valmisfaile.
@@ -77,6 +87,9 @@ Tellimuse üldandmeid ja sellega seotud alamtellimusi saab muuta tõlkekorraldaj
 Tellija rolliga kasutaja (kellele on vastav privileeg) saab tellimuse üldandmetes muuta vaid tellimuse omaniku nime (isik, kelle nimele tellimus on tehtud).
 
 [BREAK]
+
+[END]
+[START]
 
 ## Tellimuse lisamine
 
@@ -167,6 +180,9 @@ Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf
 Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määrata soovi korral abifail tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
 Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua asutusesiseselt enda vajadusele sobiva tellimise süsteemi. 
 
+[END]
+[START]
+
 ## Alamtellimused
 
 Alamtellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimuste alamtellimusi.
@@ -188,11 +204,17 @@ Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksu
 - Parandatud – tellijale saadetud muudatustega valmis tellimus  
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
+[END]
+[START]
+
 ## Minu ülesanded
 
 Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid.
 Võimalik on vaadata aktiivseid ülesandeid ja ka tehtud ülesannete ajalugu.
 Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
+
+[END]
+[START]
 
 ## Tellimuse detailide muutmine
 
@@ -221,11 +243,17 @@ Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust
 * Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt).
 * Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
 * Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale.
- 
+
+[END]
+[START]
+
 ## Tellimuse tühistamine
 
 Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“.
 Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ära tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale. Tühistatud tellimust saab 3 kuud pärast tühistamist taastada. Kolme kuu möödumisel tuleb sama töö uuesti tellimiseks luua uus tellimus.
+
+[END]
+[START]
 
 ## Tellimuse vastuvõtmine (tellija)
 Kui tellimus on valmis, siis saab tellija selle kohta Tõlkeväravast teate pealkirjaga „Tellimus vastuvõtmiseks valmis“. Valmis tellimuse faili(d) saab alla laadida tellimusega seotud alamtellimuse sektsioonist „Valmisfailid teostajatelt“. Lisaks on vaja tellimus heaks kiita klõpsates nupule „Võta vastu“. Seejärel on tellimus lõplikult valmis ja sellega seotud alamtellimused ja ülesanded suletakse.
@@ -234,7 +262,8 @@ Kui tellija soovib tellimuse tõlkekorraldajale/tõlkijale/toimetajale tagasi sa
 
 Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab tõlkekorraldaja tellijaga eraldi ühendust. Kui tellimust on vastavalt tellija tagasisidele muudetud ja see on valmis, siis saadetakse tellijale uuesti teade pealkirjaga „Tellimus vastuvõtmiseks valmis“. Tellimus loetakse lõpetatuks ning sellega seotud alamtellimused ja ülesanded suletakse kui see vastu võetakse.
 
-
+[END]
+[START]
 
 ## Teostajate andmebaas
 
@@ -257,11 +286,20 @@ Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja 
 
 Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
 
+[END]
+[START]
+
 ## Koondhinnakiri
 Koondhinnakirja vaates saab filtreerida teostajaid keelte, oskuste, nimede ja nende hindade järgi.
 
+[END]
+[START]
+
 ## Ülesanded
 Siin kuvatakse selle kasutajaga seotud ülesandeid.
+
+[END]
+[START]
 
 ## Tõlkemälud
 Tõlkemälude nimekirjas kuvatakse kõiki asutuse siseseid, asutustega jagatud ja avalikke tõlkemälusid.
@@ -282,6 +320,9 @@ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlke
 **Märkus.** Avaliku ja jagatud kasutuspiiranguga tõlkemälu andmeid kuvatakse kõikidele Tõlkevärava kasutajatele, kelle roll lubab mälusid vaadata, hallata ja/või kasutada. St kuvatakse kasutajatele mälu ID, nimi, valdkond, keelesuund, segmentide arv, loomise aeg ja kommentaar.
 
 Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+
+[END]
+[START]
 
 ## Tõlketööriista mahuanalüüs
 
@@ -304,6 +345,9 @@ Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%
 **Tõlkimiskiirus**  
 Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest.
 
+[END]
+[START]
+
 ## Tõlkemälu loomine 
 
 Tõlkemälu tuleks nimetada võimalikult täpselt. Hea mälu nimetus viitab tõlkemälu sisule. Soovi korral saab mälule määrata ka valdkonna ja sildi(d), siis on kasutajatel lihtsam mälude nimekirjas otsingut teha ja tellimustele õige sisuga mälud leida ja lisada. Oluline on tõlkemälule määrata ka kasutuspiirang:  
@@ -319,6 +363,8 @@ Tõlkemällu saab importida olemasolevaid mälusid. Tõlkeväravasse importimise
 Tõlkemälusid saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Asutuse tõlkemälude vaatamine“, „Asutuse tõlkemälu andmete muutmine“, „Asutuse tõlkemälu eemaldamine“, „Asutuse tõlkemälu import“, „Asutuse tõlkemälu eksport“ ja/või „Asutuse tühja tõlkemälu loomine“. 
 Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
+[END]
+[START]
 
 ## Tõlketööriist
 
@@ -536,7 +582,8 @@ Allalaadimise lisavalikud:
 * ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
 * ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
 
-
+[END]
+[START]
 
 ## Tellimuste aruande eksport
 
@@ -545,6 +592,9 @@ Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. M
 [BREAK]
 
 Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodikokkuvõtete koostamiseks, statistika tegemiseks jms.
+
+[END]
+[START]
 
 ## Sildid
 Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.  
@@ -567,6 +617,9 @@ Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamis
  
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
+[END]
+[START]
+
 ## Asutuse andmete haldamine
 
 Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
@@ -579,6 +632,9 @@ Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid 
 
 [BREAK]
 
+[END]
+[START]
+
 ## Asutuse ülesed süsteemi sätted
 
 Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabelit. Analüüsipõhise soodustuse protsendid võetakse üle vaikeväärtusena teostajate hinnakirjadesse. Kui asutuse analüüsipõhine soodustuse tabel on kinnitatud, siis võib selle alusel luua teostajatele hinnakirjad.
@@ -589,7 +645,10 @@ Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabel
 
 Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid (% hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast). Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.  
 Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt 
- 
+
+[END]
+[START]
+
 ## Auditlogid
 
 Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille kohta andmeid otsitakse.  
@@ -602,7 +661,8 @@ Logidest saab vaadata järgmist:
 - süsteemiteadete saatmine;  
 - failide lisamine/kustutamine/eksportimine.  
 
-Logisid säilitatakse kuni 6 kuud.
-
 [BREAK]
 
+Logisid säilitatakse kuni 6 kuud.
+
+[END]
