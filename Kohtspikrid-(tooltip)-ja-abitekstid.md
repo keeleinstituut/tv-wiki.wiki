@@ -33,7 +33,9 @@ Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi
 Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
+
 [END]
+
 [START]
 
 ## Rollihaldus
@@ -59,6 +61,7 @@ Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https:
 Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
 [END]
+
 [START]
 
 ## Tellimused
@@ -79,6 +82,7 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 [END]
+
 [START]
 
 ## Tellimuse detailid
@@ -90,6 +94,7 @@ Tellija rolliga kasutaja (kellele on vastav privileeg) saab tellimuse üldandmet
 [BREAK]
 
 [END]
+
 [START]
 
 ## Tellimuse lisamine
@@ -182,6 +187,7 @@ Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määra
 Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua asutusesiseselt enda vajadusele sobiva tellimise süsteemi. 
 
 [END]
+
 [START]
 
 ## Alamtellimused
@@ -206,6 +212,7 @@ Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksu
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 [END]
+
 [START]
 
 ## Minu ülesanded
@@ -215,6 +222,7 @@ Võimalik on vaadata aktiivseid ülesandeid ja ka tehtud ülesannete ajalugu.
 Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
 
 [END]
+
 [START]
 
 ## Tellimuse detailide muutmine
@@ -246,6 +254,7 @@ Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust
 * Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale.
 
 [END]
+
 [START]
 
 ## Tellimuse tühistamine
@@ -288,18 +297,21 @@ Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja 
 Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
 
 [END]
+
 [START]
 
 ## Koondhinnakiri
 Koondhinnakirja vaates saab filtreerida teostajaid keelte, oskuste, nimede ja nende hindade järgi.
 
 [END]
+
 [START]
 
 ## Ülesanded
 Siin kuvatakse selle kasutajaga seotud ülesandeid.
 
 [END]
+
 [START]
 
 ## Tõlkemälud
@@ -323,6 +335,7 @@ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlke
 Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
 
 [END]
+
 [START]
 
 ## Tõlketööriista mahuanalüüs
@@ -347,6 +360,7 @@ Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%
 Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest.
 
 [END]
+
 [START]
 
 ## Tõlkemälu loomine 
@@ -365,6 +379,7 @@ Tõlkemälusid saab hallata kasutaja, kelle rollile on lisatud järgmised privil
 Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 [END]
+
 [START]
 
 ## Tõlketööriist
@@ -595,6 +610,7 @@ Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. M
 Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodikokkuvõtete koostamiseks, statistika tegemiseks jms.
 
 [END]
+
 [START]
 
 ## Sildid
@@ -619,6 +635,7 @@ Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamis
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 [END]
+
 [START]
 
 ## Asutuse andmete haldamine
@@ -634,6 +651,7 @@ Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid 
 [BREAK]
 
 [END]
+
 [START]
 
 ## Asutuse ülesed süsteemi sätted
@@ -648,6 +666,7 @@ Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi k
 Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt 
 
 [END]
+
 [START]
 
 ## Auditlogid
