@@ -85,18 +85,6 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 
 [START]
 
-## Tellimuse detailid
-
-Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse lähte-ja valmisfaile.
-Tellimuse üldandmeid ja sellega seotud alamtellimusi saab muuta tõlkekorraldaja rolliga kasutaja.
-Tellija rolliga kasutaja (kellele on vastav privileeg) saab tellimuse üldandmetes muuta vaid tellimuse omaniku nime (isik, kelle nimele tellimus on tehtud).
-
-[BREAK]
-
-[END]
-
-[START]
-
 ## Tellimuse lisamine
 
 Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
@@ -225,7 +213,15 @@ Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
 
 [START]
 
-## Tellimuse detailide muutmine
+## Tellimuse detailid
+
+Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse lähte-ja valmisfaile.
+Tellimuse üldandmeid ja sellega seotud alamtellimusi saab muuta tõlkekorraldaja rolliga kasutaja.
+Tellija rolliga kasutaja saab tellimuse üldandmetes muuta vaid tellimuse omaniku nime.
+
+[BREAK]
+
+**Tellimuse detailide muutmine**
 
 Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust ja sellega seotud alamtellimust muuta ja hallata.
 
