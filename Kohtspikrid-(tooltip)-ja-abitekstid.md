@@ -34,6 +34,8 @@ Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud an
 
 [BREAK]
 
+Soovitus: igal asutusel peaks olema vähemalt kaks peakasutajat.
+
 [END]
 
 [START]
