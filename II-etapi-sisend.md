@@ -644,6 +644,7 @@ II või III etappi lisafunktsioonid
 - Suulise töövoo puhul võimalus teostajal ise töö maht sisesatada ja salvestada (tõlkekorraldaja asemel, hetkel saab neid andmeid muuta vaid korraldaja korraldaja).
 - 'Select all' ('Valik kõik') linnukese lisamine linnutatavatese loeteludesse, et suurema hulga andmete valimisel tööd kiirendada.
 - EITS konfidentsiaalsus ja terviklus tasemele 3 (PPA 15.02.2024)
-- tõlkija ühtlasi tõlkekorraldaja rollis: peab saama mahtu (nt tähemärke) lisada jms mugavalt (Kadi PPAst täpsustab, arutelu garantiikoosolekul 5. september 2024).
+- tõlkija ühtlasi tõlkekorraldaja rollis: koosseisuline tõlkija peaks saama mahtu (nt tähemärke) lisada jms mugavalt, näiteks otse oma ülesande alt (Kadi PPAst täpsustab, arutelu garantiikoosolekul 5. september 2024).
+- Tellimusele või alam-tellimusele lisastaatus: võimalus sisseostetava tõlke puhul lisada teostatud töödele "arveldamisel" ja "arveldatud" staatused (PPA).
 
 
