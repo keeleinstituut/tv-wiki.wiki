@@ -646,5 +646,5 @@ II või III etappi lisafunktsioonid
 - EITS konfidentsiaalsus ja terviklus tasemele 3 (PPA 15.02.2024)
 - tõlkija ühtlasi tõlkekorraldaja rollis: koosseisuline tõlkija peaks saama mahtu (nt tähemärke) lisada jms mugavalt, näiteks otse oma ülesande alt (Kadi PPAst täpsustab, arutelu garantiikoosolekul 5. september 2024).
 - Tellimusele või alam-tellimusele lisastaatus: võimalus sisseostetava tõlke puhul lisada teostatud töödele "arveldamisel" ja "arveldatud" staatused (PPA).
-
+- Tellimuse esitamisel tõlkekorraldaja rippmenüüs või väljal ainult ühe nime kuvamise võimalus või tellija eest välja peitmise võimalus. Eesmärk oleks, et tellijale ei kuvata rippmenüüs kõiki teostajaid, kellel on antud ka tellimuse korraldamise õigus (PPA)
 
