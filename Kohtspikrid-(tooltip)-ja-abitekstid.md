@@ -258,7 +258,7 @@ Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust
 ## Tellimuse tühistamine
 
 Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“.
-Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ära tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale. Tühistatud tellimust saab 3 kuud pärast tühistamist taastada. Kolme kuu möödumisel tuleb sama töö uuesti tellimiseks luua uus tellimus.
+Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ära tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale. Sama töö uuesti tellimiseks tuleb luua uus tellimus.
 
 [END]
 [START]
