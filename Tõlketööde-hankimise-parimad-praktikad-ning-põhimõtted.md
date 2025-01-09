@@ -18,6 +18,7 @@ Kahjuks puudub täna asutustes tõlkemälu kasutamise võimalus, kuna hankepartn
 Antud juhend on loodud koostöös erinevate osapooltega ning sellesse saavad kõik huvipooled ka tulevikus panustada! Läbi selle tagame, et valdkonna arenedes saame omavahel uusi kogemusi ja teadmisi paremini jagada. Käesolevate põhimõtete ja soovituste osas on suure panuse andnud Haridus- ja Teadusministeerium, Eesti Tõlkemagistrite Liit, Luisa Tõlkebüroo, Tõlkebüroo Interlex, Avatar Tõlkebüroo ja Neuma Tõlkebüroo. Suur aitäh panuse eest Kadri Varele ja Kristiina Vilbastele.
 
 Ott Velsberg
+
 Riigi andmete juht
 
 # **Tõlkimisest üldiselt**
