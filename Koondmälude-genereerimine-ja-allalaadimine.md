@@ -18,9 +18,8 @@ Koondmälu genereerida ja alla laadida saab ainult kasutaja, kellel on järgmise
 
 #### 2. Nähtavuse reeglid
 
-* Kasutaja saab genereerida koondmälu ja seda alla laadida ainult "**Avalik**" staatusega tõlkemälusid.
-* Kui "Tõlkemälude listvaates" on lisaks "Avalik" staatusele aktiivne veel mõni teine staatuse nupp, siis see võimalus ei ole kasutajale kättesaadav.
 * Koondmälu genereeritakse ja laetakse alla kogu nähtava andmetabeli pealt ehk **allub kasutaja poolt valitud filtritele**.
+* Kui genereeritavate ja allalaetavate mälude hulka jääb 1 või rohkem mälu, mille staatus EI OLE "Avalik", siis kasutajat hoiatatakse ja küsitakse kinnitust enne protsessi alustamist.
 
 **Näide:** Kui kasutaja on aktiveerinud “Keelesuunad” filtri ja selle väärtuseks on “et_en”, siis Tõlkemälude listvaade kuvab ainult neid tõlkemälusid ning genereerimine/allalaadimine kehtib ainult neile tõlkemäludele.
 
