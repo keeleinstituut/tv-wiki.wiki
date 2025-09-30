@@ -326,6 +326,11 @@ Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlke
 1. Tõlkemälusse saab salvestada väljaspool Tõlkeväravat koostatud tõlkemälu. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx failina sellesse importida.
 2. Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna salvestatakse selle alamtellimuse tõlkesegmendid sellesse tõlkemällu. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
 
+**Tõlkemälude eksportimine haldamine** 
+Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laetakse alla .tmx failina.
+1. Ükshaaval eksportist saab teha tõlkemälu detailvaates, vajutades nupule "Ekspordi"
+2. Hulgi eksportimine on võimalik tõlkemälude listvaates. Eksportimiseks on vajalik filtrisse valida ainult üks keelesuund. Eksportimisel luuakse kõikidest valitud tõlkemäludest üks koondmälu ja salvestatakse arvutisse. **NB!** Süsteem hoiatab kasutajat kui eksportimiseks on valitud ka mitte-avalikud tõlkemälud, kuid kontrolli alati üle, et tundlikuid andmeid kogemata alla ei laeks.
+
 [BREAK]
 
 **Märkus.** Avaliku ja jagatud kasutuspiiranguga tõlkemälu andmeid kuvatakse kõikidele Tõlkevärava kasutajatele, kelle roll lubab mälusid vaadata, hallata ja/või kasutada. St kuvatakse kasutajatele mälu ID, nimi, valdkond, keelesuund, segmentide arv, loomise aeg ja kommentaar.
