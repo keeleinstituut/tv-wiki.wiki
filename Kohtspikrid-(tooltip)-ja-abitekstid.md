@@ -29,7 +29,7 @@ Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuses luua. Ar
 [START]
 ## Kasutajate lisamine
 
-Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit. Kasutaja(te) lisamine töötab vaid selle malliga.
+Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Kasutaja(te) lisamine töötab vaid selle malliga.
 Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
