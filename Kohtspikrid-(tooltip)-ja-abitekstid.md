@@ -92,12 +92,12 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
  - Määrata **tellija**. See on isik, kelle nimele tellimus vormsitatakse ja kellele valmis tellimus tagasi saadetakse.
  - Määrata tõlkekorraldaja, kellele tellimus suunatakse. Selle välja võib ka tühjaks jätta. Teatud juhtudel ei saa tõlkekorraldajat valida, sest see võimalus on tellija jaoks süsteemi poolt keelatud.
- - Määrata **tellimuse tüüp**. See on teenus, mida soovitakse tellida. Pärast tellimuse loomist, tellimuse tüüpi muuta ei saa.
+ - Määrata **tellimuse tüüp**. See on teenus, mida soovitakse tellida. Tellimuse tüüpi ei saa muuta pärast tellimuse loomist.
  - Määrata tellimuse sisule vastav **valdkond**.
- - Määrata tellimusele soovitud valmimise aeg.
+ - Määrata tellimusele soovitud **valmimise aeg**.
  - Kirjutada tõlkekorraldajale tellimuse erijuhised (näiteks info tõlke vormistamise ja kasutatava sõnavara kohta või muud vajalikud juhised).
  - Sisestada viitenumber (andmereale võib märkida tellimuse nimetuse, numbri, töö sisule viitava info vms).
- - Määrata lähtekeel ja sihtkeel(ed). Pärast tellimuse loomist, tellimuse keeli muuta ei saa.
+ - Määrata **lähtekeel ja sihtkeel(ed)**. Valitud keeli ei saa muuta pärast tellimuse loomist.
  - Lisada tõlgitav(ad) fail(id).
  - Lisada soovi korral abifail(id) ja määra nendele tüüp (abifail, stiilijuhis või terminibaas). Abifail on materjal, mis võib tellimuse teostamisel olla vajalik (nt varasemad tõlked, lähtefailiga seotud dokumendid või muu taustamaterjal).
  Osasid tellimuse parameetreid ja faile saab hiljem tõlkekorraldaja vajadusel muuta ja täiendada.
