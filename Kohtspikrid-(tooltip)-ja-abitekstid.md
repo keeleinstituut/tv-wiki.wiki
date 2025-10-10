@@ -236,16 +236,16 @@ Tellimusega seotud alamtellimusi saab töösse saata tõlkekorraldaja rolliga ka
 Tõlkekorraldaja rolliga (või privileegiga „Tõlketellimuse korraldamine“) kasutaja saab tellimust ja sellega seotud alamtellimust hallata.
 
 **Tellimuse üldandmete muutmine**
-* Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
+Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
 * Muuta tellimuse tellijat.
-* Muuta vastutavat tõlkekorraldajat.
+* Muuta tellimuse tõlkekorraldajat.
 * Kustutada/lisada lähtefaile.
 * Kustutada/lisada abifaile.
 * Muuta tellimuse tähtaega või algus-ja tähtaega.
-* Muuta tellimuse viitenumbrit (kokkulepitud viis tellimusi nimetada/nummerdada).
+* Muuta tellimuse viitenumbrit (so kokkulepitud viis tellimusi nimetada/nummerdada).
 * Lisada tellimusele asutusepõhiseid silte.
 * Muuta tellimuse valdkonda.
-* Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega).
+Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega). Tellimuse tüüpi ja keeli ei saa muuta pärast tellimuse loomist. Kui tellimus on loodud vale tellimuse tüübi või keelesuunaga, siis tuleks tellimus tühistada ja luua uus tellimus korrektse tellimuse tüübi ja keeltega.
 
 **Alamtellimuse üldandmete muutmine**
 * Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
