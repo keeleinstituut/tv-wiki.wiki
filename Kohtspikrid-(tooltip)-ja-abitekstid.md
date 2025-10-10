@@ -70,7 +70,7 @@ Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukor
 
 Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimusi.
 Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki tellimusi.
-Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, staatuse ja maksumuse järgi.
+Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi, siltide, staatuse, maksumuse, tähtaja, loomisaja, algusaja ja tellija järgi.
 
 [BREAK]
 
@@ -132,6 +132,9 @@ Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt 
 - Vandetõlge (CAT) – VT  
 - Vandetõlge, Ülevaatus – VT  
 - Vandetõlge – VT
+
+Märkus. Lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge).
+
 
 **2. Valdkond**  
 Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
