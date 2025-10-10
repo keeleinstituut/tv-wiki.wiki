@@ -265,14 +265,15 @@ Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi jä
 
 ## Tellimuse tühistamine
 
-Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“.
+Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“. 
 Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ka tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale ja tellijale, kes on tellimuse all määratud tellijaks/tõlkekorraldajaks. Sama töö uuesti tellimiseks tuleb luua uus tellimus.
 
 [END]
 [START]
 
 ## Tellimuse vastuvõtmine (tellija)
-Kui tellimus on valmis, siis saab tellija selle kohta Tõlkeväravast teate pealkirjaga „Tellimus vastuvõtmiseks valmis“. Valmis tellimuse faili(d) saab alla laadida tellimusega seotud alamtellimuse sektsioonist „Valmisfailid teostajatelt“. Lisaks on vaja tellimus heaks kiita klõpsates nupule „Võta vastu“. Seejärel on tellimus lõplikult valmis ja sellega seotud alamtellimused ja ülesanded suletakse.
+
+Kui tellimus on valmis (st tellimuse saatus on tellijale „Edastatud“ ja alamtellimuse staatus on „Teostatud“), siis saab tellija selle kohta Tõlkeväravast teate pealkirjaga „Tellimus vastuvõtmiseks valmis“. Valmisfaili(d) saab alla laadida tellimusega seotud alamtellimuse all „Valmisfailid teostajatelt“ tulbast. Lisaks on vaja tellimus heaks kiita klõpsates nupule „Võta vastu“. Seejärel on tellimus lõplikult valmis ja sellega seotud alamtellimused ja ülesanded suletakse. Tellimus saab staatuse „Vastuvõetud“ ja alamtellimusele jääb staatus „Teostatud“.
 
 Kui tellija soovib tellimuse tõlkekorraldajale/tõlkijale/toimetajale tagasi saata, siis saab tellimuse tagasi lükata klõpsates nupule „Lükka tagasi“. Seejärel tuleb valida alamtellimus(ed), mida soovitakse tagasi lükata. Hea oleks juurde lisada ka lühike tagasilükkamise põhjendus ja kirjeldus, mida on vaja teisiti teha. Juhul kui tellijal on kaasa panna alamtellimusega seotud tagasisidefail, siis saab ka selle juurde lisada.
 
