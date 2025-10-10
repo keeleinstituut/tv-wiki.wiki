@@ -257,7 +257,7 @@ Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi jä
 * CAT-liidestusega tellimuse tüübiga tellimuste puhul lisada alamtellimusele tõlkemälud, saata tõlgitav teksti tõlkimiseks tõlketööriista ja teha nende põhjal tõlkemahuanalüüs.
 * Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
 * Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt) ja saata tööpäring teostajatele.
-* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelne kontroll teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab vaid sobilikke valmisfaile tellijaga jagada.
+* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelse kontrolli teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab vaid sobilikke valmisfaile tellijaga jagada.
 
 [END]
 
