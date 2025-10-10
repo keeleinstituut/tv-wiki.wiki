@@ -236,6 +236,7 @@ Tellimusega seotud alamtellimusi saab töösse saata tõlkekorraldaja rolliga ka
 Tõlkekorraldaja rolliga (või privileegiga „Tõlketellimuse korraldamine“) kasutaja saab tellimust ja sellega seotud alamtellimust hallata.
 
 **Tellimuse üldandmete muutmine**
+
 Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
 * Muuta tellimuse tellijat.
 * Muuta tellimuse tõlkekorraldajat.
@@ -248,14 +249,15 @@ Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi 
 Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega). Tellimuse tüüpi ja keeli ei saa muuta pärast tellimuse loomist. Kui tellimus on loodud vale tellimuse tüübi või keelesuunaga, siis tuleks tellimus tühistada ja luua uus tellimus korrektse tellimuse tüübi ja keeltega.
 
 **Alamtellimuse üldandmete muutmine**
-* Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
+
+Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
 * Määrata ja muuta alamtellimuse all olevate ülesannete tähtaegasid või algus-ja tähtaegasid.
 * Kustutada/lisada lähtefaile ja valmisfaile.
 * Lisada teostajate ülesannetele erijuhiseid.
 * CAT-liidestusega tellimuse tüübiga tellimuste puhul lisada alamtellimusele tõlkemälud, saata tõlgitav teksti tõlkimiseks tõlketööriista ja teha nende põhjal tõlkemahuanalüüs.
 * Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
 * Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt) ja saata tööpäring teostajatele.
-* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid tõlkekorraldaja sammus üle vaadata ja väljastuseelne kontroll teha. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab valitud faile tellijaga jagada.
+* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelne kontroll teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab vaid sobilikke valmisfaile tellijaga jagada.
 
 [END]
 
@@ -264,7 +266,7 @@ Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasut
 ## Tellimuse tühistamine
 
 Tellimust saab tühistada tellimuse vaates klõpsates nuppu „Tühista tellimus“.
-Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ära tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale. Sama töö uuesti tellimiseks tuleb luua uus tellimus.
+Kui tellimus on tühistamise hetkel juba teostamisel, siis võib tekkida vajadus pooliku töö eest teostaja(te)le tasuda. Tühistamisel tuleks märkida ka tühistamise põhjus ja klõpsata „Jah, tühista“. Tühistatud tellimus tähistatakse staatusega „Tühistatud“. Teade tühistamise kohta koos tühistamise põhjendusega saadetakse tõlkekorraldajale ja tellijale, kes on tellimuse all määratud tellijaks/tõlkekorraldajaks. Sama töö uuesti tellimiseks tuleb luua uus tellimus.
 
 [END]
 [START]
