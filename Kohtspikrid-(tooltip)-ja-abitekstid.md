@@ -133,7 +133,7 @@ Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt 
 - Vandetõlge, Ülevaatus – VT  
 - Vandetõlge – VT
 
-Märkus. Sulgudes **lühend CAT** tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge). Ilma CAT lühendita tellimuse tüübid on tõlketööriistata tellimused. Valides need ei saa kirjalikku tõlketellimust tõlketööriistas tõlkida sest CAT-ita tellimuse tüüpide puhul ei ole tõlketööriist tellimusele külge liidetud. 
+Märkus. Sulgudes **lühend CAT** tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge). Ilma CAT lühendita tellimuse tüübid on tõlketööriistata tellimused ja nende puhul ei saa kirjalikku tõlketellimust tõlketööriistas tõlkida, sest CAT lühendita tellimuse tüüpidele ei ole tõlketööriista liidestatud. 
 
 
 **2. Valdkond**  
