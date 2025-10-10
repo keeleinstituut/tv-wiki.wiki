@@ -133,11 +133,11 @@ Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt 
 - Vandetõlge, Ülevaatus – VT  
 - Vandetõlge – VT
 
-Märkus. Lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge).
+Märkus. Sulgudes **lühend CAT** tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge). Ilma CAT lühendita tellimuse tüübid on tõlketööriistata tellimused. Valides need ei saa kirjalikku tõlketellimust tõlketööriistas tõlkida sest CAT-ita tellimuse tüüpide puhul ei ole tõlketööriist tellimusele külge liidetud. 
 
 
 **2. Valdkond**  
-Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Valdkonna saab määrata üksikutele tellimustele ja ka tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
+Valdkondi kasutatakse Tõlkeväravas nii tellimuste all kui ka tõlkemälude all. Valdkonda saab määrata tellimustele ja tõlkemäludele. Loetelu valdkondadest ja nende lühenditest:  
 - Arhiivindus – ARH  
 - Avalik kord ja sisejulgeolek – ASP  
 - Eelarvepoliitika – EAP  
@@ -158,26 +158,29 @@ Valdkondi kasutatakse Tõlkeväravas tellimuste all kui ka tõlkemälude all. Va
 - Seadusetõlked – SET  
 - Teadus – TEA  
 
+
 **3. Tähtaeg**  
 Tähtaeg viitab tellimusele määratud valmimise ajale.
+Suulise tõlke puhul saab tellimusele määrata algusaja ja tähtaja.
 
 **4. Erijuhised tellimuse kohta**  
-Iga tellimusega võib kaasa panna ka juhiseid. Need on mõeldud tõlkekorraldajale, tõlkijale/tõlgile ja/või toimetajatele. 
+Igale tellimusele võib kaasa panna ka juhiseid. Need on mõeldud tõlkekorraldajale, tõlkijale/tõlgile ja/või toimetajatele. 
 
 **5. Viitenumber**  
-Tellimuse viitenumbri reale saab sisestada tellimuse nimetuse või muu numbri, mille järgi saab tellimust hiljem süsteemist otsida. Sõltuvalt asutusest võib viitenumbri lisamise süsteem ja kord erineda.
+Tellimuse viitenumbri reale saab sisestada tellimuse nimetuse või numbri, mille järgi saab tellimust hiljem süsteemis sortida. Sõltuvalt asutusest võib viitenumbri lisamise süsteem ja kord erineda.
 
 **6. Lähtekeel**  
-Valida saab ühe lähtekeele. Kui soovitakse tõlkida mitmest lähtekeelest, siis tuleks luua eraldi tellimused.
+Valida saab ühe lähtekeele. Kui soovitakse tõlkida mitmest lähtekeelest, siis tuleks luua eraldi tellimused. Pärast tellimuse loomist ei saa lähtekeelt muuta.
 
 **7. Sihtkeel**  
-Valida saab ühe või mitu sihtkeelt. Iga keele kohta luuakse tellimuse alla eraldi keelepaaripõhine alamtellimus.
+Valida saab ühe või mitu sihtkeelt. Iga keele kohta luuakse tellimuse alla eraldi keelepaaripõhine alamtellimus. Pärast tellimuse loomist ei saa keelevalikut muuta.
 
 **8. Lähtefailid**  
-Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt, .xls, .xlsx, .png, .rtf, .odt, .ods, .txt, .html, .xml ja .csv. Tõlkeväravas töötab automaatne tekstituvastus vaid teatud tüüpi masinloetavate failide peal (nt .docx, .xlsx jms). Faililaiendiga .pdf, .jpg, .eml, .png vms dokumentide tõlkimiseks peab tõlkekorraldaja/tõlketeenuse osutaja tõlkimiseks tekstifail ise ette valmistama/vormistama. Neid ei saa otse tõlketööriista importida.
+Kirjaliku tellimuse puhul saab lisada järgmisi faililaienditega dokumente: .pdf, .doc, .docx, .odt.xls, .xlsx (all formats).png, .rtf, .odt, .ods, .txt, .html, .xml, .csv, .asice, ja .bdoc. Tõlkeväravas töötab tekstituvastus vaid teatud tüüpi masinloetavate failide peal (nt .docx, .xlsx, .txt jms).
+Dokumentide tõlkimiseks, mille faililaiend on .pdf, .jpg, .eml, .png vms, peab tõlkekorraldaja/tõlketeenuse osutaja tekstifail tõlkimiseks ise ette valmistama ja vormistama. Neid ei saa otse tõlketööriista importida.
 
 **9. Abifailid**  
-Tellimusega saab kaasa panna mistahes abimaterjale. Lisatud failile saab määrata soovi korral abifail tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
+Tellimusega saab kaasa panna mistahes abimaterjale. Abifailile saab määrata soovi korral ka tüübi: abifail, stiilijuhis või terminibaas. Sõltuvalt asutusest võib abifailide kaasa lisamise kord ja vajadus erineda.
 Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua asutusesiseselt enda vajadusele sobiva tellimise süsteemi. 
 
 [END]
@@ -188,21 +191,21 @@ Igal asutusel võib olla kasutusel erinev tööde tellimise kord. Soovitame luua
 
 Alamtellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimuste alamtellimusi.
 Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi alamtellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki alamtellimusi.
-Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksumuse järgi.
+Lisaks saab alamtellimusi filtreerida ID, viitenumbri, keelesuuna, tüübi, siltide, staatuse, maksumuse, tähtaja, loomisaja, algusaja ja tellija järgi.
 
 [BREAK]
 
 **Alamtellimuste staatused**  
 - Uus – tellija loodud uus tellimus  
 - Registreeritud – tõlkekorraldajale töösse registreeritud tellimus  
-- Teostajale edastatud (ülesanne) – alamtellimuse ülesanne on saadetud teostajale  
+- Teostajale edastatud (ülesanne) – alamtellimuse ülesanne on saadetud teostajale ootel ülesannete alla 
 - Teostamisel (ülesanne) – alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud  
 - Teostatud (ülesanne) – alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud  
 - Teostatud – kõik alamtellimuse ülesanded on lõpetatuks märgitud  
-- Tühistatud – tühistatud tellimus  
+- Tühistatud – tellija või tõlkekorraldaja poolt tühistatud tellimus  
 - Tellijale edastatud – tellijale saadetud valmis tellimus  
 - Tagasi lükatud – tellija poolt tagasi lükatud valmis tellimus  
-- Parandatud – tellijale saadetud muudatustega valmis tellimus  
+- Parandatud – tellijale uuesti saadetud muudatustega valmis tellimus  
 - Vastu võetud – tellija poolt vastu võetud valmis tellimus
 
 [END]
@@ -212,8 +215,9 @@ Lisaks saab alamtellimusi filtreerida ID, keelesuuna, tüübi, staatuse ja maksu
 ## Minu ülesanded
 
 Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid.
-Võimalik on vaadata aktiivseid ülesandeid ja ka tehtud ülesannete ajalugu.
-Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
+Võimalik on vaadata aktiivseid ja ootel ülesandeid ning teostatud ülesannete ajalugu.
+Lisaks saab ülesandeid filtreerida ID, viitenumbri, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
+
 
 [END]
 
@@ -222,38 +226,36 @@ Lisaks saab ülesandeid filtreerida keelesuuna ja tüübi järgi.
 ## Tellimuse detailid
 
 Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse lähte-ja valmisfaile.
-Tellimuse üldandmeid ja sellega seotud alamtellimusi saab muuta tõlkekorraldaja rolliga kasutaja.
-Tellija rolliga kasutaja saab tellimuse üldandmetes muuta vaid tellimuse omaniku nime.
+Pärast tellimuse loomist, ei saa tellimuse detailandmetes muuta tellimuse tüüpi, lähtekeelt ja sihtkeelt. Pärast tellimuse loomist saab tellimuse detailandmete all teha muudatusi viitenumbri ja erijuhiste väljal ning muuta tellimuse valdkonda, tähtaega, silte ja failide loendit.
+Tellimusega seotud alamtellimusi saab töösse saata tõlkekorraldaja rolliga kasutaja või kasutaja, kellele on antud privileeg „Tõlketellimuse korraldamine“.
 
 [BREAK]
 
 **Tellimuse detailide muutmine**
 
-Tõlkekorraldaja rolliga (või vastavate privileegidega) kasutaja saab tellimust ja sellega seotud alamtellimust muuta ja hallata.
+Tõlkekorraldaja rolliga (või privileegiga „Tõlketellimuse korraldamine“) kasutaja saab tellimust ja sellega seotud alamtellimust hallata.
 
 **Tellimuse üldandmete muutmine**
 * Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
 * Muuta tellimuse tellijat.
 * Muuta vastutavat tõlkekorraldajat.
-* Muuta tellimuse tüüpi (teenust).
 * Kustutada/lisada lähtefaile.
 * Kustutada/lisada abifaile.
-* Muuta tellimuse tähtaega.
+* Muuta tellimuse tähtaega või algus-ja tähtaega.
 * Muuta tellimuse viitenumbrit (kokkulepitud viis tellimusi nimetada/nummerdada).
-* Muuta tellimuse lähtekeelt ja sihtkeeli.
 * Lisada tellimusele asutusepõhiseid silte.
 * Muuta tellimuse valdkonda.
-* Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega). Lisaks saab tellimuse lähtekeelt ja sihtkeeli muuta samuti vaid tellimuse üldandmete all.
+* Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega).
 
 **Alamtellimuse üldandmete muutmine**
 * Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
-* Määrata ja muuta töövoo ülesannete tähtaegasid.
-* Kustutada/lisada lähtefaile.
+* Määrata ja muuta alamtellimuse all olevate ülesannete tähtaegasid või algus-ja tähtaegasid.
+* Kustutada/lisada lähtefaile ja valmisfaile.
 * Lisada teostajate ülesannetele erijuhiseid.
-* Valida teksti tõlkimiseks tõlketööriista. Määrata kasutatavad tõlkemälud ja teha nende põhjal tõlkemahuanalüüse.
-* Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt).
+* CAT-liidestusega tellimuse tüübiga tellimuste puhul lisada alamtellimusele tõlkemälud, saata tõlgitav teksti tõlkimiseks tõlketööriista ja teha nende põhjal tõlkemahuanalüüs.
 * Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
-* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale.
+* Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt) ja saata tööpäring teostajatele.
+* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid tõlkekorraldaja sammus üle vaadata ja väljastuseelne kontroll teha. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab valitud faile tellijaga jagada.
 
 [END]
 
