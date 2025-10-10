@@ -60,7 +60,7 @@ Rollidele haldamisega seotud privileegid:
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/keeleinstituut/tv-tolkevarav/files/12485432/_privileegide.tabel-310823-110333.pdf.
 
-Märkus. Igale kasutajale soovitame määrata ainult ühe rolli. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
+Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
 [END]
 
@@ -90,17 +90,17 @@ Lisaks saab tellimusi filtreerida tellimuse ID, keelesuuna, tüübi, siltide, st
 ## Tellimuse lisamine
 
 Tellimuse lisamisel on oluline määrata tellimusele järgmised parameetrid.
- - Määrata tellija (isik, kelle nimele tellimus vormsitatakse ja/või kellele valmis tellimus tagasi saadetakse).
- - Määrata tõlkekorraldaja, kellele tellimus suunatakse. Selle välja võib ka tühjaks jätta.
- - Määrata tellimuse tüüp. See on teenus, mida soovitakse tellida.
- - Määrata tellimuse valdkond.
+ - Määrata **tellija**. See on isik, kelle nimele tellimus vormsitatakse ja kellele valmis tellimus tagasi saadetakse.
+ - Määrata tõlkekorraldaja, kellele tellimus suunatakse. Selle välja võib ka tühjaks jätta. Teatud juhtudel ei saa tõlkekorraldajat valida, sest see võimalus on tellija jaoks süsteemi poolt keelatud.
+ - Määrata **tellimuse tüüp**. See on teenus, mida soovitakse tellida. Pärast tellimuse loomist, tellimuse tüüpi muuta ei saa.
+ - Määrata tellimuse sisule vastav **valdkond**.
  - Määrata tellimusele soovitud valmimise aeg.
- - Kirjutada tõlkekorraldajale tellimuse erijuhised (näiteks tõlke vormistamise soov, kasutatava terminoloogia erisoovid või muud vajalikud juhised).
- - Kirjutada viitenumber (olenevalt asutusest võib siia märkida asutusesiseselt kokkulepitud viis tellimusi nimetada/nummerdada). Selle välja võib ka tühjaks jätta.
- - Määrata lähtekeel ja sihtkeel(ed).
+ - Kirjutada tõlkekorraldajale tellimuse erijuhised (näiteks info tõlke vormistamise ja kasutatava sõnavara kohta või muud vajalikud juhised).
+ - Sisestada viitenumber (andmereale võib märkida tellimuse nimetuse, numbri, töö sisule viitava info vms).
+ - Määrata lähtekeel ja sihtkeel(ed). Pärast tellimuse loomist, tellimuse keeli muuta ei saa.
  - Lisada tõlgitav(ad) fail(id).
  - Lisada soovi korral abifail(id) ja määra nendele tüüp (abifail, stiilijuhis või terminibaas). Abifail on materjal, mis võib tellimuse teostamisel olla vajalik (nt varasemad tõlked, lähtefailiga seotud dokumendid või muu taustamaterjal).
- Kõiki tellimuse parameetreid ja faile saab hiljem tõlkekorraldaja vajadusel muuta ja täiendada.
+ Osasid tellimuse parameetreid ja faile saab hiljem tõlkekorraldaja vajadusel muuta ja täiendada.
 
 [BREAK]
 
