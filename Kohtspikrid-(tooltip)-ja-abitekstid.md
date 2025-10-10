@@ -595,20 +595,14 @@ Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja
 
 ### Tõlke allalaadimine tõlketööriistast
 
-Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**.
+Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
 
 ![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
 
-Lisaks saab ka tõlketööriista vaates tõlkimise ajal igal ajal tõlke alla laadida noole ikooniga nupule klõpsates. Kui tõlge ei ole veel valmis, saab alla laadida mustandi. Sellisel juhul asendatakse teksti redigeerimata osad masintõlkega või jäetakse need tühjaks.
+Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
+Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
 
-![Tõlke allalaadimine]
-(https://github.com/user-attachments/assets/f16c6933-6008-4e3e-9c74-0a858eec223f)
-
-Kui tõlge on valmis (edenemise riba jõuab 100%-ni), asendatakse menüüs „Allalaadimine“ nupp „Mustand“ nupuga **„Laadi tõlge alla“**. Klõpsa sellel, et laadida alla tõlgitud tekst samas formaadis nagu originaalfail (kui laaditi üles DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
-Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana.
-
-Ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
-Allalaadimise lisavalikud:
+Lisaks saab ka tõlketööriista vaates noole ikooniga nupule klõpsates alla laadida ka järgmised failid:
 * originaal (lähtefail);
 * ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
 * ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
