@@ -601,7 +601,7 @@ Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast
 
 Lisaks saab ka tõlketööriista vaates tõlkimise ajal igal ajal tõlke alla laadida noole ikooniga nupule klõpsates. Kui tõlge ei ole veel valmis, saab alla laadida mustandi. Sellisel juhul asendatakse teksti redigeerimata osad masintõlkega või jäetakse need tühjaks.
 
-![Tõlke allalaadimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/5ceb24e2-36e2-4490-991c-d1490d2d205c)
+![Tõlke allalaadimine](<img width="322" height="162" alt="laadi alla" src="https://github.com/user-attachments/assets/f16c6933-6008-4e3e-9c74-0a858eec223f" />)
 
 Kui tõlge on valmis (edenemise riba jõuab 100%-ni), asendatakse menüüs „Allalaadimine“ nupp „Mustand“ nupuga **„Laadi tõlge alla“**. Klõpsa sellel, et laadida alla tõlgitud tekst samas formaadis nagu originaalfail (kui laaditi üles DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
 Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana.
