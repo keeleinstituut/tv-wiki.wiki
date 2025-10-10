@@ -602,7 +602,7 @@ Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast
 Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
 Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
 
-Lisaks saab ka tõlketööriista vaates noole ikooniga nupule klõpsates alla laadida ka järgmised failid:
+Lisaks saab ka tõlketööriista vaates noole ikooniga nupule klõpsates alla laadida järgmised failid:
 * originaal (lähtefail);
 * ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
 * ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
