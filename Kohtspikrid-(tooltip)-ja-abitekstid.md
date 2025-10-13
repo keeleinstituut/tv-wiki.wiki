@@ -597,7 +597,7 @@ Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja
 
 ### Tõlke allalaadimine tõlketööriistast
 
-Tõlketeksti saab alla laadida tellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
+Tõlketeksti saab alla laadida alamtellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
 
 ![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
 
