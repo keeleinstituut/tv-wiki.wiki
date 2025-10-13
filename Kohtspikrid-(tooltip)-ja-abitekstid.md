@@ -329,21 +329,24 @@ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
 - „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
 - „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
 
+
 **Tõlkemälu haldamine**  
 
-Tõlkemälu täpsemate andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Muuta saab tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
-1. Tõlkemälusse saab salvestada väljaspool Tõlkeväravat koostatud tõlkemälu. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx failina sellesse importida.
+Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Vastava privileegiga kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
+1. Tõlkemälusse saab salvestada väljaspool Tõlkeväravat koostatud tõlkemälu. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx failina sellesse importida (nuppust „Impordi .tmx“).
 2. Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna salvestatakse selle alamtellimuse tõlkesegmendid sellesse tõlkemällu. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
+
 
 **Tõlkemälude eksportimine**
  
 Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laetakse alla .tmx failina.
-1. Ükshaaval eksportimist saab teha tõlkemälu detailvaates, vajutades nupule "Ekspordi"
-2. Hulgi eksportimine on võimalik tõlkemälude listvaates. Eksportimiseks on vajalik filtrisse valida ainult üks keelesuund. Eksportimisel luuakse kõikidest valitud tõlkemäludest üks koondmälu ja salvestatakse arvutisse. **NB!** Süsteem hoiatab kasutajat kui eksportimiseks on valitud ka mitte-avalikud tõlkemälud, kuid kontrolli alati üle, et tundlikuid andmeid kogemata alla ei laeks.
+1. Ükshaaval eksportimist saab teha tõlkemälu detailvaates, vajutades nupule „Ekspordi“.
+2. Hulgi eksportimine on võimalik tõlkemälude koondvaates. Alla saab laadida ühe kindla keelesuuna koondmälu. Eksportimiseks on vajalik keelesuuna filtris valida ainult üks keelesuund (nt „et_en“). Eksportimisel luuakse kõikidest valitud tõlkemäludest üks koondmälu ja see salvestatakse kasutaja arvutisse. **NB!** Süsteem hoiatab kasutajat, kui eksportimiseks on valitud ka mitte-avalikud tõlkemälud. Kasutaja peab kontrollima, et ta tundlikuid andmeid kogemata alla ei laadiks.
 
 [BREAK]
 
-**Märkus.** Avaliku ja jagatud kasutuspiiranguga tõlkemälu andmeid kuvatakse kõikidele Tõlkevärava kasutajatele, kelle roll lubab mälusid vaadata, hallata ja/või kasutada. St kuvatakse kasutajatele mälu ID, nimi, valdkond, keelesuund, segmentide arv, loomise aeg ja kommentaar.
+
+**Märkus.** Avaliku ja jagatud kasutuspiiranguga tõlkemälu andmeid kuvatakse kõikidele Tõlkevärava kasutajatele, kelle roll lubab mälusid vaadata, hallata ja/või kasutada. St kasutajatele kuvatakse mälu ID, nimi, valdkond, keelesuund, segmentide arv, loomise aeg ja kommentaar.
 
 Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-tolkevarav/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
 
@@ -353,10 +356,10 @@ Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „T�
 
 ## Tõlketööriista mahuanalüüs
 
-Tõlketööriistas saab lähteteksti mahtu sõnapõhiselt analüüsida. Analüüsitakse lähteteksti tekstisisest kattuvust ja ka kattuvusi tõlkemäludega. Analüüsi põhjal saab tõlkimise tasu arvestada ja hinnata tõlkimiseks planeeritavat töökiirust.
+Tõlketööriistas saab lähteteksti **mahtu sõnapõhiselt analüüsida**. Analüüsitakse lähteteksti tekstisisest kattuvust ja ka kattuvusi tõlkemäludega. Analüüsi põhjal saab tõlkimise tasu arvestada ja hinnata tõlkimiseks planeeritavat töökiirust.
 
 **Mahuanalüüs**  
-Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit.
+Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit. Selle analüüsipõhise soodustuse saab seadistada iga teostaja all eraldi.
 
 **Näidis analüüsipõhisest soodustusest**  
 Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%  
@@ -370,7 +373,7 @@ Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%
 101% ja 100% kattuvad vasted peaksid olema tasustatud, sest tõlkija peab need siiski üle kontrollima ja tõlkesse lisama. Tõlkemällu võib kõigest hoolimata vigu jääda ja terminoloogia võib aja jooksul muutuda. Sama sõna, fraas või lause võib nõuda sõltuvalt kontekstist eri kohtades erinevat tõlget. Kui tellija ei soovi 100% kattuvate vastetega teksti eest maksta, ei vastuta tõlkija 100% kattuvate vastetega tõlke õigsuse eest.
 
 **Tõlkimiskiirus**  
-Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest.
+Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest ning sellest kas tõlkimisel saab lisaks tõlkemälule kasutada ka masintõlget. Keskmine tõlkimiskiirus masintõlke kasutamise puhul on umbes 400 kuni 700 sõna tunnis ja 5000 sõna päevas.
 
 [END]
 
