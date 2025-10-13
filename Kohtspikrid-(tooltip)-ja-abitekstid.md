@@ -559,7 +559,7 @@ Tõlketööriist hoiatab kolme tüüpi probleemidest.
 **1. Vormingu sildi mittevastavus**
 Tõlketööriist hoiatab kasutajat, kui mõni vormingu silt on sihtkeele segmendist puudu. Puuduvast vormingu sildist annab süsteem märku veateatega. 
  
-Lähtekeele vormingu silt ... puudub sihtsegmendist.
+Lähtekeele vormingu silt „XY“ puudub sihtsegmendist.
 **Seda tüüpi viga tuleks parandada. Vastasel juhul võib tõlgitud faili jääda tõlkimata sisu.**
 
 **2. Vormingu sildi järjekorra mittevastavus**
