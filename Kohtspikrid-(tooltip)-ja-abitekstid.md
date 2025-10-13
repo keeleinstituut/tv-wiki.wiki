@@ -309,7 +309,7 @@ Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetes
 [START]
 
 ## Koondhinnakiri
-Koondhinnakirja vaates saab filtreerida teostajaid keelte, oskuste, nimede ja nende hindade järgi.
+Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, otsida teostajaid nime järgi ning sortida neid ühikuhinna järgi.
 
 [END]
 
