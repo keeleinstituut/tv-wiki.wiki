@@ -215,9 +215,7 @@ Lisaks saab alamtellimusi filtreerida ID, viitenumbri, keelesuuna, tüübi, silt
 
 ## Minu ülesanded
 
-Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid.
-Võimalik on vaadata aktiivseid ja ootel ülesandeid ning teostatud ülesannete ajalugu.
-Lisaks saab ülesandeid filtreerida ID, viitenumbri, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
+Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid. Võimalik on vaadata aktiivseid ja ootel ülesandeid ülesandeid ning teostatud ülesannete ajalugu. Lisaks saab ülesandeid filtreerida ID, viite, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
 
 
 [END]
