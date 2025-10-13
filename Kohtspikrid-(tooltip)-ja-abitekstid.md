@@ -692,6 +692,6 @@ Logidest saab vaadata järgmist:
 
 [BREAK]
 
-Logisid säilitatakse kuni 6 kuud.
+Logisid säilitatakse 731 päeva.
 
 [END]
