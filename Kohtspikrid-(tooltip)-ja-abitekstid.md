@@ -314,7 +314,7 @@ Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, ots
 [START]
 
 ## Ülesanded
-Ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid.
+Ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud aktiivseid ülesandeid.
 
 [END]
 
