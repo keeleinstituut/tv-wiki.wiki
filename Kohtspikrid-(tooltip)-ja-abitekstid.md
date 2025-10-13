@@ -641,7 +641,7 @@ Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamis
 * **Oskuste** all on loetelu teenustest, mida teostajad osutavad. Oskuseid saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel külge lisada. Oskuste põhjal saav teostajatele hinnakirju luua. Oskuseid ei saa juurde luua, muuta ega kustutada.
 * **Tellimusega** seotud siltide funktsionaalsus lubab tellimustele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva märkide süsteemi.
 * **Teostajatega** seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva märkide süsteemi.
-* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.
+* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.  
  
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
