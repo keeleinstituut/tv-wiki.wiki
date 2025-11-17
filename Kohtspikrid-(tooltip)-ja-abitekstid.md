@@ -58,8 +58,7 @@ Rollidele haldamisega seotud privileegid:
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
 * „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
 
-Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/user-attachments/files/22882365/Rollide-privileegide-tabel_10.10.2025.xlsx
-
+Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/user-attachments/files/23580853/Rollide-privileegide-tabel_13.10.2025.xlsx
 
 Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
 
