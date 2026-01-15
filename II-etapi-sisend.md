@@ -1,6 +1,6 @@
 # 1. II etapi sisend
 
-Tõlkevärava II etapi arendustööd on jätk I etapis tehtud töödele, I etapi analüüsi dokumentatsioon on leitav: [Tõlkevärava Github'i](https://github.com/keeleinstituut/tv-tolkevarav) Wiki alamlehtedel 1 kuni B24. 
+Tõlkevärava II etapi arendustööd on jätk I etapis tehtud töödele, I etapi analüüsi dokumentatsioon on leitav: [Tõlkevärava Github'i](https://github.com/keeleinstituut/tv-wiki/wiki) Wiki alamlehtedel 1 kuni B24. 
 
 Iga II etapi teema juurde (1.1-1.14) on lisatud ka täpsemad viited Wiki alamlehtedele kus on teemaga seonduv I etapi dokumentatsioon.
 
@@ -12,7 +12,7 @@ I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dy
 1. Kasutajate ja rollide haldus (edasiarendused: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
 1. Tellimuste loomine, korraldamine, tõlkimine (edasiarendused)
 1. Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
-1. Statistika vaatamine ja eksportimine (Sh piiratud üld-otsing)
+1. Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
 1. Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
 1. Tõlketööriista lisafunktsionaalsused (edasiarendused)
 1. Tõlkemälu haldamise funktsionaalsuse loomine
@@ -396,7 +396,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
    1. avatud – tõlkemälu on kasutamiseks kättesaadav kõikidele kasutajatele;
    1. osaliselt avatud – tõlkemälu on jagatud teatud kasutajatega (või asutustega).
 
-1. Peab olema võimalik möörata kas mäu jagatakse "loe" või "kirjuta" mäluna.
+1. Peab olema võimalik määrata kas mälu jagatakse "loe" või "kirjuta" mäluna.
 
 1. Tõlkemälu peab olema võimalik tagasi võtta.
 
@@ -491,7 +491,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 ## 1.9 Teavituste haldus kasutajaliidese kaudu
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Teavitused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-20.-Teavitusmoodul,--S%C3%B5numiteenus-(emailid))
+   1. [Teavitused](https://github.com/keeleinstituut/tv-wiki/wiki/B-20.-Teavitusmoodul,--S%C3%B5numiteenus-(emailid))
 
 1. Süsteemi teavitused peavad olema seadistatavad:
    1. konkreetsete kasutajate juures;
@@ -521,19 +521,19 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 ## 1.10 Avaandmete defineerimine ja eksportimise võimalused s.h anonüümimise võimalused mis arendadakse III etapis (analüüs II etapp)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
-   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
-   1. [Asutuse andmed](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#6-managing-institutions-data)
-   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
+   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-wiki/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-wiki/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Asutuse andmed](https://github.com/keeleinstituut/tv-wiki/wiki/6.-Asutuse-peakasutaja-vaade#6-managing-institutions-data)
+   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-wiki/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
 
 Keskse tõlkekeskkonna avaandmete avalikustamise protsess, mille raames tuleb valitud objekti avaandmetele lisada metaandmed ja edastada avaandmete koosseis avaandmete portaalile
 
 1. Avaandmete avaldamiseks luua tõlkekeskkonnas avaandmete moodul, mille eesmärgiks on perioodiliselt värskendada avaandmeteks kategoriseeritud andmeid ning teha need kättesaadavaks laiemale publikule avaandmete portaali kaudu
-   * Detailsemalt on avaandmete avaldamise viis kirjeldatud [eelanalüüsi dokumendis](https://wiki.rik.ee/pages/viewpage.action?pageId=82484285) peatükis 3.3.9. Avaandmete eksportimise moodul.
+   * Detailsemalt on avaandmete avaldamise viis kirjeldatud [Avaandmete loomise ja avaldamise juhend](https://www.ria.ee/sites/default/files/documents/2022-11/Avaandmete-loomise-ja-avaldamise-juhend.pdf) peatükis 4.2 Avaandmete avaldamise viis.
 
 1. Avaandmete avalikustamisel peab olema võimalik:
    1. valida objekt, mille andmeid soovitakse avaandmete portaalis avaldada;
-   1. lisada valitud objektile metaandmeid. Kohustuslikud ja võimalikud metaandmed on kirjeldatud siin: [Teabevärav (eesti.ee)](https://avaandmed.eesti.ee/instructions/andmestiku-lisamine-muutmine-ja-kustutamine).
+   1. lisada valitud objektile metaandmeid. Kohustuslikud ja võimalikud metaandmed on kirjeldatud siin: [Bürokrat (kratid.ee)](https://www.kratid.ee/_files/ugd/7df26f_aa72d2833b514f20a07531d3b5bf3d9c.pdf).
 
 1. Avalikustada tuleb vähemalt järgmised andmed:
    1. Õigustõlkide nimistu
@@ -558,7 +558,7 @@ Statistika | Kord kvartalis
 
 ### 1.10.1 Märkused
 
-1. Tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://avaandmed.eesti.ee/instructions/dcat-rakendusprofiil)
+1. Tõlkemälude metaandmete kirjeldamise puhul tuleb arvestada andmekirjelduse standardiga (https://f98cc689-5814-47ec-86b3-db505a7c3978.filesusr.com/ugd/0ed962_1be0fca15b73453d8f23363cb6760cc8.pdf)
 1. Tõlkemälude avaldamine ja avalikkusega jagamise plaanid Avaandmete portaalis (4. mai 2023). 
     1. Avaandmete portaal lähtub avaliku teabe seadusest. Seal on andmeid kahte tüüpi: piiratud andmed ja avalikustatud andmed. Sellest lähtuvalt on vaja lahendust ka edaspidi TV tõlkemälude avaldamiseks. Otsustasime, et I etapi TV lahenduses mälude jagamine avaandmetesse ei toimu automaatselt, vaid asutused peaksid ise oma mälusid Avaandmete portaali avalikuks kasutamiseks andma. Tõlkevärava II etapi jaoks analüüsime täpsemalt tehnilist lahendust, et seda automaatseks teha (sh et tulevikus mitte duubeldada mälusid Avaandmete portaalis ja Tõlkeväravas, mõlemaid hoitakse Riigipilves). 
     1. I etapi jaoks teeb Mari Peetris nö pilootprojektina katsetused seaduste mäludega. Infoks: Avaandmete portaal jagab Eesti avaandmeid ka teiste ELi riikidega (EU open data portal, seal võib olla teiste ELi riikide mälusid, millest võib ka meile kasu olla).
@@ -582,7 +582,7 @@ Veebilehtede tõlkimise koodibaas Githubis: [GitHub - tilde-nlp/website-translat
 ## 1.12 Teise masintõlkemootori integreerimine
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Masintõlge](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
+   1. [Masintõlge](https://github.com/keeleinstituut/tv-wiki/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
 
 Masintõlkemootori valik toimub vastavalt analüüsile. Valiku kriteeriumiteks on pakutav tõlkekvaliteet, toetatud keeled, töökiirus, kättesaadavus ja kasutamisele seatud limiidid
 
@@ -609,9 +609,9 @@ Valdkondade täpsem sisu defineeritakse detailanalüüsi käigus ja masintõlkem
 ## 1.13 "Ametnik ise tõlgib" funktsionaalsus
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Tellija vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Töövood](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
-   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellija vaade](https://github.com/keeleinstituut/tv-wiki/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Töövood](https://github.com/keeleinstituut/tv-wiki/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-wiki/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
 
 Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaalne ja lihtne, sisaldades vähimat võimaliku tegevuste arvu tõlketöö tegemiseks
 
@@ -624,7 +624,7 @@ Ametnikule endale tõlkimiseks loodud töövoog (ülesanne) peab olema minimaaln
 ## 1.14 Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
+   1. [CAT tööriist](https://github.com/keeleinstituut/tv-wiki/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
 
 EKT - Eesti keeletehnoloogia projekt
 
