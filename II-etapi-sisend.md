@@ -24,20 +24,20 @@ I etapi arenduse disain on leitav [Figmast](https://www.figma.com/file/VqCwED3Dy
 1. Eesti keele grammatika kontrollija integratisoon tõlketööriistaga (EKT projektist)
 1. Veebiliikluse analüütika tööriistade analüüs
 
-* Nõuded, mis on planeeritud III etappi on leitavad siit: [III etapi nõuded](https://github.com/keeleinstituut/tv-tolkevarav/wiki/III--etapi-n%C3%B5uded)
+* Nõuded, mis on planeeritud III etappi on leitavad siit: [III etapi nõuded](https://github.com/keeleinstituut/tv-wiki/wiki/III--etapi-n%C3%B5uded)
 
 ## 1.1 Tehnilised arendustööd 2024 aastaks (I etapi kasutamise tagasiside baasilt parendused)
 
 Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad arendused mis võiksid antud teema alla kategoriseeruda.
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Tellimused vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#41-tellimused-projects-list-view)
-   1. [Klassifikaatorid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/2.-Klassifikaatorid,-baasfunktsionaalsus-(Klassifikaatorite-haldus-ja-k%C3%B5ige-vajalikumaid-klassifikaatorid))
-   1. [Töövood, Camunda](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
-   1. [Asutuste loomine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus)#8-script-for-the-institution-and-user)
-   1. [Abitekstid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-24.-Kasutajaliidese-abitekstid)
-   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
-   1. [Auditlogid](https://github.com/keeleinstituut/tv-tolkevarav/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus))
+   1. [Tellimused vaade](https://github.com/keeleinstituut/tv-wiki/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#41-tellimused-projects-list-view)
+   1. [Klassifikaatorid](https://github.com/keeleinstituut/tv-wiki/wiki/2.-Klassifikaatorid,-baasfunktsionaalsus-(Klassifikaatorite-haldus-ja-k%C3%B5ige-vajalikumaid-klassifikaatorid))
+   1. [Töövood, Camunda](https://github.com/keeleinstituut/tv-wiki/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Asutuste loomine](https://github.com/keeleinstituut/tv-wiki/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus)#8-script-for-the-institution-and-user)
+   1. [Abitekstid](https://github.com/keeleinstituut/tv-wiki/wiki/B-24.-Kasutajaliidese-abitekstid)
+   1. [Teostajate andmebaas](https://github.com/keeleinstituut/tv-wiki/wiki/6.-Asutuse-peakasutaja-vaade#2-general-requirements-for-managing-translators-and-editors-vendors)
+   1. [Auditlogid](https://github.com/keeleinstituut/tv-wiki/wiki/B-21.-Auditlogid-(Tegevuste-logimine-ja-logide-vaatamise-v%C3%B5imalus))
    
 
 1. Avalehe seadistamine
@@ -76,9 +76,9 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 ## 1.2 Kasutajate ja rollide haldus (edasi arendus: liidetused ja alternatiivsed sisselogimisviisid, B2B lahendus välistele tõlkebüroodele)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Sisselogimine ja autentimine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/1.-Sisselogimine--&--autentimine-(Kasutajate-ja-rollide-haldus))
-   1. [Rollihaldus](https://github.com/keeleinstituut/tv-tolkevarav/wiki/4.-Rollihalduse-moodul-(Kasutajate-ja-rollide-haldus))
-   1. [Autoriseerimine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus))
+   1. [Sisselogimine ja autentimine](https://github.com/keeleinstituut/tv-wiki/wiki/1.-Sisselogimine--&--autentimine-(Kasutajate-ja-rollide-haldus))
+   1. [Rollihaldus](https://github.com/keeleinstituut/tv-wiki/wiki/4.-Rollihalduse-moodul-(Kasutajate-ja-rollide-haldus))
+   1. [Autoriseerimine](https://github.com/keeleinstituut/tv-wiki/wiki/5.-Autoriseerimine,--kasutajate-lisamine-s%C3%BCsteemi-(Kasutajate-ja-rollide-haldus))
 
 1. B2B lahendus - süsteem peab võimaldama büroo tõlkekorraldajal asutustelt tulnud tellimusi oma tõlkidele edasi suunata (I etapis koordineerivad tõlketellimusi ainult asutuste tõlkekorraldajad)
 
@@ -101,14 +101,14 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 ## 1.3 Tellimuste loomine, korraldamine, tõlkimine (edasiarendused)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Tellija vaade, Tellimused, Alamtellimused](https://github.com/keeleinstituut/tv-tolkevarav/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [CAT tööriista liidestus](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
-   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
-   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Tellimuse tagastamine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-15.-Tellimuse-tagastamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Masintõlge](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
+   1. [Tellija vaade, Tellimused, Alamtellimused](https://github.com/keeleinstituut/tv-wiki/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [CAT tööriista liidestus](https://github.com/keeleinstituut/tv-wiki/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-wiki/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-wiki/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-wiki/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse tagastamine](https://github.com/keeleinstituut/tv-wiki/wiki/A-15.-Tellimuse-tagastamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-wiki/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Masintõlge](https://github.com/keeleinstituut/tv-wiki/wiki/A-17.-Masint%C3%B5lge,-Automaatt%C3%B5lke-moodul-(V%C3%A4hemalt-%C3%BChe-integreeritud-masint%C3%B5lkemootori-kasutamine))
 
 
 1. Liidestus välise tõlketööriistaga ja tellimuste edastamine 
@@ -181,10 +181,10 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 ## 1.4 Töövoogude seadistamise täiendavad võimalused (haldus kasutajaliidese kaudu)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Töövood](https://github.com/keeleinstituut/tv-tolkevarav/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
-   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
-   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Töövood](https://github.com/keeleinstituut/tv-wiki/wiki/9.-T%C3%B6%C3%B6voogude-teostusmoodul-(Vajalike-t%C3%B6%C3%B6voogude-seadistamine.-T%C3%B6%C3%B6voogude-haldus-kasutajaliidese-kaudu-v%C3%B5ib--puududa))
+   1. [Tõlkekorraldaja vaade](https://github.com/keeleinstituut/tv-wiki/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Teostaja vaade](https://github.com/keeleinstituut/tv-wiki/wiki/A-13.-Teostaja:-T%C3%B5lkimise-vaade---CAT-tool-seadistamine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
+   1. [Tellimuse vastuvõtmine](https://github.com/keeleinstituut/tv-wiki/wiki/A-16.-Tellimuse-vastuv%C3%B5tmine-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-))
 
 
 1. Peab olema võimalik seadistada tõlketeenuse tellimise töövoogu:
@@ -214,7 +214,7 @@ Tööd saab kokku leppida II etapi alguses. All pool on välja toodud mõningad 
 ## 1.5 Statistika vaatamine ja eksportimine (sh piiratud üld-otsing)
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-tolkevarav/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
+   1. [Tõlketellimuste koondaruanne](https://github.com/keeleinstituut/tv-wiki/wiki/6.-Asutuse-peakasutaja-vaade#5-exporting-translation-order-reports)
 
 1. Peab olema võimalik teha kiirotsingut üle kogu infosüsteemi märksõna, isikute ja tõlketellimuse numbri põhjal.
    * Analüüsida asutuste ülese otsingu vajadust ning vajadusel viia see III etappi
@@ -278,8 +278,8 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 ## 1.6 Kalendri edasiarendus (Tellimuste kalender). Suulised tõlgid, broneerimine
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Kalender](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-19.-Kalender)
-   1. [Teostajate lisamine alamtellimuse ülesandele](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#82-flow-adding-vendors-from-database)
+   1. [Kalender](https://github.com/keeleinstituut/tv-wiki/wiki/A-19.-Kalender)
+   1. [Teostajate lisamine alamtellimuse ülesandele](https://github.com/keeleinstituut/tv-wiki/wiki/A-11.-T%C3%B5lkekorraldaja-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#82-flow-adding-vendors-from-database)
 
 1. Peab olema võimalik näha teostajate tellimustega hõivatuse astet
 
@@ -300,7 +300,7 @@ Näide: tekstiväljadel võib olla sama isiku nimi mitut moodi kirjutatud või t
 All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketööriista MateCat'i koodibaasi muuta / edasiarendada.
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [CAT tööriist](https://github.com/keeleinstituut/tv-tolkevarav/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
+   1. [CAT tööriist](https://github.com/keeleinstituut/tv-wiki/wiki/A-10.-CAT-t%C3%B6%C3%B6riista-liidestus)
 
 1. Peab olema võimalik MateCat'i olemasolevasse projekti XLIFFi üles laadida
 
@@ -328,7 +328,7 @@ All pool toodud funktsionaalsuste arendamiseks on vaja vabavaralise tõlketöör
 ## 1.8 Tõlkemälu haldamise funktsionaalsuse loomine
 
 * Teemaga seonduv dokumentatsioon I etapist:
-   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-tolkevarav/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
+   1. [Tõlkemälud](https://github.com/keeleinstituut/tv-wiki/wiki/7.-T%C3%B5lkem%C3%A4lude-haldusmoodul-(T%C3%B5lkem%C3%A4lude-genereerimine-ja-t%C3%B5lkem%C3%A4lude-allalaadimise-v%C3%B5imalus))
 
 
 ### 1.8.1 Tõlkemälu haldamine 
