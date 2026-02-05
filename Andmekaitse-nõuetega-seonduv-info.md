@@ -1,4 +1,19 @@
+Saavutamaks Tõlkevärava nõutavat turbetaset peavad kasutajaasutused nõudma, et Tõlkevärava kasutajad (nii koosseisulised töötajad kui välised tõlkijad) rakendaksid järgmiseid EITS meetmeid:
 
+Moodul	Kaitsetarve	Mooduli pealkiri	Viide	Meetodi kirjeldus
+* 1. INF.8	Põhi	Kodutöökoht	INF.8.M1	Dokumentide ja andmekandjate turve kodutöökohas
+* 1. INF.8	Põhi	Kodutöökoht	INF.8.M2	Dokumentide ja andmekandjate turvaline transportimine kodutöökohta			
+* 1. INF.8	Põhi	Kodutöökoht	INF.8.M3	Kaitse lubamatu sissepääsu eest kodutöökohta		
+* 1. INF.8	Stand	Kodutöökoht	INF.8.M4	Kodutöökoha õige korraldus		
+* 1. INF.9	Põhi	Mobiiltöökoht	INF.9.M1	Mobiiltöökoha sobivuse kriteeriumid [IT-talitus]		
+* 1. INF.9	Põhi	Mobiiltöökoht	INF.9.M3	Kaitse lubamatu juurdepääsu eest [haldusosakond, töötaja]		
+* 1. INF.9	Põhi	Mobiiltöökoht	INF.9.M4	Organisatsioonivälise IT-süsteemiga töötamise kord [IT-talitus, töötaja]			
+* 1. INF.9	Stand	Mobiiltöökoht	INF.9.M6	Konfidentsiaalse teabe turvaline kõrvaldamine [töötaja]
+* 1. INF.9	Stand	Mobiiltöökoht	INF.9.M7	Mobiiltöö õiguslikud raamtingimused [personaliosakond]		
+* 1. INF.9	Stand	Mobiiltöökoht	INF.9.M8	Mobiiltöökoha turvanõuete kehtestamine [IT-talitus]		
+* 1. INF.9	Stand	Mobiiltöökoht	INF.9.M12	Ekraanifiltri kasutamine [töötaja]
+
+Täpsema info meetmete sisu kohta leiab https://eits.ria.ee/
 
 * Failide ja meta-andmete säilitamise ajad on toodud [Tellimused wiki lehel](https://github.com/keeleinstituut/tv-wiki/wiki/8.-Tellija-vaade-(Tellimuste-loomine,-korraldamine-ja-t%C3%B5lkimine-)#23-preserv[%E2%80%A6]elated-data). 
 
