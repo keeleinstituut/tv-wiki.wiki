@@ -331,9 +331,9 @@ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
 
 **Tõlkemälu haldamine**  
 
-Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Vastava privileegiga kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
-- Tõlkemälusse saab salvestada väljaspool Tõlkeväravat koostatud tõlkemälu. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“).
-- Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse selle alamtellimuse tõlkesegmendid sellesse tõlkemällu automaatselt. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
+Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. **Vastava privileegiga kasutaja** saab muuta tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
+- Tõlkemälusse saab salvestada **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“).
+- Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse selle **alamtellimuse tõlkesegmendid sellesse tõlkemällu** automaatselt. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
 
 Asutuse tõlkemälusse salvestatud tõlgetes saab muudatusi teha kasutaja, kellel on privileeg „Asutuse tõlkemälude haldur“. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. 
 
