@@ -69,11 +69,11 @@ Precondition: Order is created
                         * Reaction time counter starts as soon as the request for orders are sent out.
                         * Reaction time counter stops as soon as the parter has sent the offer
                         * Reaction time counter restarts when the order request is declined or is overdue. In this case, the order request is sent to the next partner in the list.
-            * TPM can select whether the translation files are included in the offer request or not. (checkbox or toggle - By default not enabled)
+            * TPM can select whether the translation files are included in the offer request or not. (checkbox or toggle - By default not enabled).
             * TPM can select if the files are crypted or not
             * TPM can add Information about the order request: "Tellimuse detailid" (Order details): must be textbox field where TPM can describe the order, number of characters, pages, etc
             * TPM can define "Maht" - same option as we have in "Tõlkimine" page but without "Teostaja" row
-            * Once all details are defined, TPM can send out the order to everyone by clicking: "Saada tellimus partneritele"  (Similar button
+            * Once all details are defined, TPM can send out the order to everyone by clicking: "Saada tellimus partneritele"  (Button under each sub-order)
 
 
  
