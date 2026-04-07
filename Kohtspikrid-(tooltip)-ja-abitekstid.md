@@ -280,6 +280,45 @@ Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab
 [END]
 [START]
 
+##Kalender
+**Kalender**
+
+Kalender on mõeldud suuliste tõlketööde tellimiseks ja asutuse suuliste tõlkide tööaja korraldamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tõlketellimuste ning tõlkide tööaja haldamine on ajamahukas. 
+
+Kalendris saab vastavate privileegidega kasutaja teha järgmist.
+* Tellija saab sisestada tellimusi ja vaadata endaga seotud tellimusi.
+* Tõlkekorraldaja saab sisestada tellimusi, vaadata sisestatud tellimusi ja tellimusi korraldada.
+* Teostaja saab tellimusi vastu võtta, vaadata endaga seotud tellimusi ning oma töökalendrit koos hõivatud ja vabade aegadega süsteemi importida.
+
+Kalendri mooduli seadistamine ei ole vajalik asutustes, kus suulist tõlketeenust ostetakse harva. Muud suulist tõlketeenust (nt järeltõlget ja sünkroontõlget) saab tellida tavalise tellimusvormi kaudu kalendriväliselt („Tellimused“ -> „Lisa tellimus“). 
+
+[BREAK]
+
+**Kalendri seadistamine**
+
+Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asutuse vajadustele. Kalendrit ei saa seadistamiseta kasutada.
+
+* Kalendri sätete all tuleb määrata asutuses tellitavad suulise tõlketeenuse keeled („Asutuse sätted“ -> **„Kalendri sätted“** -> „Muuda“ -> „Kalendri keeled“). Asutuse kalendri jaoks seadistatud keeled on need keeled, mida kuvatakse kalendris ja neid keeli saab tellida otse kalendrist. Keeli, mida ei ole lisatud kalendri keelte loetelusse, ei saa kalendrist otse tellida. Puuduv keel tuleks kalendri keelte alla lisada või teha tellimuse Kalendri lehelt, valides "Veel" -> "Lisa Tellimus" ning valides keelte valikust soovitava lähtekeele. 
+* Teostajate andmebaasi lisatud teostajate kontode sätted tuleb seadistada selliselt, et nad saaksid lisaks tavalistele tellimustele ka kalendri kaudu suulise tõlke tellimusi. Kõik teostajad, kellele on määratud hinnakirjas **oskusena** suuline tõlge ja kalendri keeled, ilmuvad kalendri vaatesse ja neile saab kalendrist suulise tõlketellimuse töösse määrata. **Oluline märkus!** Teostaja, kellele on tema sätete alla sisestatud ka „Lepingupartneri ärinimi“, loetakse asutuse väliseks teostajateks ja teda **ei kuvata** kalendris. See andmeväli võimaldab eristada kahte tüüpi teostajat: majasiseseid teostajad (väli „Lepingupartneri ärinimi“ on tühi) ja välised teostajad (väli „Lepingupartneri ärinimi“ on täidetud). Vt lisainfot kasutusjuhendi peatükist „Teostajate andmebaas“.
+* Kalendri broneeringutesüsteemi täpse toimimise jaoks on äärmiselt oluline, et iga teostaja imordiks oma isikliku töökalendri Tõlkeväravasse („Minu roll “ -> „Minu andmed“ -> „Impordi kalender“). Kui kalender on imporditud, siis oskab kalender arvestada aegadega, millal teostaja **pole kättesaadav** ja ei paku talle tööd **hõivatud aegadel**. Kui kõik teostajad oma kalendrit pidevalt ajakohasena hoiavad, siis suudab Tõlkevärav **välistada tõlkide topelt broneerimise** ohu, leida kiirelt esimese vaba tõlgi ja aitab tõlkide tööaegu vajaduspõhiselt ümber korraldada. 
+* 
+**Kalendrist suulise tõlketöö tellimine**
+
+* Tellimuse saab esitada lehelt „Kalender“, valides kalendris kuvatava võõrkeele ja vaba aja. 
+* Kui kalendris ei ole ühtegi vaba aega, saab kasutaja otsida järgmist vaba aega otsinguribalt. 
+* Kui kalender ei kuvata sobivat vaba aega, siis saab kasutaja lisada tellimuse menüüst „Veel“ > „Lisa Tellimus“. Sellest vormist tellimuse lisamisel saab kasutaja valida endale sobiva aja käsitsi. Sellisel juhul tegeleb tõlgi otsimisega tõlkekorraldaja.
+* Tellja näeb kõiki oma tellimusi kalendris. Lisainfo saamiseks klõpsata tellimusele ja seejärel kuvatakse tellimuse detailid. 
+
+**Kalendritellimuste korraldamine**
+
+* Tõlkekorraldajale kuvatakse kalendris keeled ja vastavate keelte tõlgid. 
+* Tõlkekorraldaja saab muuta tellimuse detaile.
+* Kõiki kalendri kaudu tellitud suulise tõlke tellimusi on võimalik vaadata ka tellimuste vaates („Tellimused“ -> „Suulise tõlke tellimused“).
+
+
+[END]
+[START]
+
 ## Teostajate andmebaas
 
 Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kes on teostajate andmebaasi lisatud. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsa menüüst „Teostajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
