@@ -16,7 +16,7 @@ Kasutajate andmete haldamiseks tuleb klõpsata valitud kasutaja kasutajakonto ID
 * muuta tema konto rolli (juurdepääsuõiguseid) ning
 * kontot deaktiveerida/arhiveerida.
 
-[BREAK]
+
 
 **Aktiveerimine/arhiveerimine**
 
@@ -48,6 +48,8 @@ Soovitame Tõlkeväravasse luua järgmised rollid:
 * tõlkekorraldaja;  
 * asutuse peakasutaja.  
 
+[BREAK]
+
 Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada. Asutuse rollidele antud privileege saab muuta vaid asutuse peakasutaja. Rollide arv, nendega seotud privileegid ja rollide nimetused võivad erineda sõltuvalt asutuse vajadustest.
 
 [BREAK]
@@ -57,6 +59,8 @@ Rollidele haldamisega seotud privileegid:
 * „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
 * „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
+
+[BREAK]
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: https://github.com/user-attachments/files/23580853/Rollide-privileegide-tabel_13.10.2025.xlsx
 
@@ -133,6 +137,8 @@ Tellimuse tüüpide loetelus on valik teenustest, mida saab tellida. Sõltuvalt 
 - Vandetõlge, Ülevaatus – VT  
 - Vandetõlge – VT
 
+[BREAK]
+
 Märkus. Sulgudes **lühend CAT** tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine kasutades tõlketööriista (mh tõlkemälud, terminibaasid ja masintõlge). Ilma CAT lühendita tellimuse tüübid on tõlketööriistata tellimused ja nende puhul ei saa kirjalikku tõlketellimust tõlketööriistas tõlkida, sest CAT lühendita tellimuse tüüpidele ei ole tõlketööriista liidestatud. 
 
 
@@ -158,7 +164,7 @@ Valdkondi kasutatakse Tõlkeväravas nii tellimuste all kui ka tõlkemälude all
 - Seadusetõlked – SET  
 - Teadus – TEA  
 
-
+[BREAK]
 **3. Tähtaeg**  
 Tähtaeg viitab tellimusele määratud valmimise ajale.
 Suulise tõlke puhul saab tellimusele määrata algusaja ja tähtaja.
@@ -245,6 +251,8 @@ Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi 
 * Lisada tellimusele asutusepõhiseid silte.
 * Muuta tellimuse valdkonda.
 Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate sätetega). Tellimuse tüüpi ja keeli ei saa muuta pärast tellimuse loomist. Kui tellimus on loodud vale tellimuse tüübi või keelesuunaga, siis tuleks tellimus tühistada ja luua uus tellimus korrektse tellimuse tüübi ja keeltega.
+
+[BREAK]
 
 **Alamtellimuse üldandmete muutmine**
 
@@ -335,6 +343,8 @@ Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja 
 2. Järgmiseks saab valitud keelepaari(de)le määrata oskused.
 3. Viimaseks saab oskus(t)ele määrata ühikupõhised tasud. Juhul, kui mõnda arvestusühikut selle teostaja puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
 
+[BREAK]
+
 **Analüüsipõhine soodustus**  
 Ühiku tasud ja tasustamise kord võib asutustes erineda. Kui teie asutus soovib enamuse enda tellimustest tõlkida kasutades tõlketööriista (sh kasutades tõlkemälusid ja tõlkemahuanalüüsi soodustusi), siis soovitame kõikide teostajatega kokku leppida ja hinnakirjades seadistada sõnapõhise ühikuarvestuse. Tõlkevärava tõlkemälupõhine tõlkemahuanalüüs ei kalkuleeri ega kuva lähteteksti(de) mahtu tähemärgi ja lehekülje põhiselt.
 
@@ -368,6 +378,8 @@ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
 - „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
 
 
+[BREAK]
+
 **Tõlkemälu haldamine**  
 
 Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. **Vastava privileegiga kasutaja** saab muuta tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
@@ -376,6 +388,7 @@ Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi t
 
 Asutuse tõlkemälusse salvestatud tõlgetes saab muudatusi teha kasutaja, kellel on privileeg „Asutuse tõlkemälude haldur“. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. 
 
+[BREAK]
 
 **Tõlkemälude eksportimine**
  
@@ -566,6 +579,8 @@ Valikus on segmentide filtreerimine järgmiste staatuste järgi.
 * 95%–99% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
 * Teha: näitab veel tegemata/tõlkimata segmente. 
 
+[BREAK]
+
 ### Tõlkemälu otsingu vahekaart
 
 Tõlkemälu otsingu vahekaardi „TM otsing“ kaudu saab teha käsitsi otsingut tõlkemälust.
@@ -585,11 +600,15 @@ Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis
 * kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
 * tee topeltklõps sobival ettepanekul.
 
+[BREAK]
+
 ### Vormingu siltidega seotud probleemide lahendamine
 
 Tõlkevärava tõlketööriist kasutab vormingu silte kahel põhjusel.
 * Vormingu silt säilitab tõlgitava faili andmestruktuuri ja aitab vältida failiformaadi konverteerimise probleeme.
 * Vormingu silt tagab selle, et tõlgitud failis oleks teksti paigutus ja küljendus samasugune nagu lähtefailis.
+
+[BREAK]
 
 **Vormingu sildi vigadest lähemalt**
 
@@ -597,6 +616,8 @@ Tõlketööriist hoiatab kolme tüüpi probleemidest.
 1. Vormingu sildi mittevastavus
 2. Vormingu sildi järjekorra mittevastavus
 3. Vormingu sildi tüübi mittevastavus
+
+[BREAK]
 
 **1. Vormingu sildi mittevastavus**
 Tõlketööriist hoiatab kasutajat, kui mõni vormingu silt on sihtkeele segmendist puudu. Puuduvast vormingu sildist annab süsteem märku veateatega. 
@@ -630,6 +651,8 @@ Seejärel avaneb aken. Klõpsa vormingu sildile, mida soovid tõlkesse valikust 
 ![image](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/204e9511-3649-485b-8bb1-7b1f1a6cf09a)
 Seejärel saad kopeerida vormingu sildid lähtesegmendist sihtsegmenti (vormingu sildid lisatakse sihtsegmendi teksti lõppu ja need ilmuvad samas järjekorras nagu lähtesegmendis). 
 4. Kopeeri ja kleebi vormingu silt lähtesegmendist sihtsegmenti, paiguta see õigesse kohta ja kustuta vales kohas olev vormingu silt.
+
+[BREAK]
 
 ### Vormingu siltidest lähemalt
 
