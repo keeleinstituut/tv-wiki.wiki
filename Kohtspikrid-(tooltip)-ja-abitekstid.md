@@ -693,15 +693,15 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on viis: oskused, valdkonnad, teostajad, tõlkemälud ja tellimused.  
 
 **Oskused**  
-Need on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.
+Need on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.  
 **Valdkond**  
-Need on seotud töövoogudega ja tõlkemäludega. Igal tellimusel ja tõlkemälul on küljes valdkonna silt.
+Need on seotud töövoogudega ja tõlkemäludega. Igal tellimusel ja tõlkemälul on küljes valdkonna silt.  
 **Tellimus**  
 Tellimustele saab lisada silte, mis aitavad tellimusi hallata ning siltide järgi tellimusi otsida ja filtreerida.  
 **Teostaja**  
 Teostajatele saab lisada silte, mis aitavad teostajate andmebaasist teostajaid siltide järgi otsida ja filtreerida.  
 **Tõlkemälud**  
-Tõlkemäludele saab lisada silte, mis aitavad tõlkemälusid hallata ning siltide järgi tõlkemälusid otsida ja filtreerida.
+Tõlkemäludele saab lisada silte, mis aitavad tõlkemälusid hallata ning siltide järgi tõlkemälusid otsida ja filtreerida.  
 
 [BREAK]
 
