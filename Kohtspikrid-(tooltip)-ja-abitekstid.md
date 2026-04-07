@@ -723,13 +723,19 @@ Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: �
 
 ## Asutuse andmete haldamine
 
-Asutuse sätetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
+Asutuse andmetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
 
 **Tööajad ja puhkepäevad**  
-Asutuse üldandmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevasid. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajate. Soovi korral saab kasutaja andmete all neid muuta.
+Asutuse andmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevasid. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajate. Soovi korral saab kasutaja andmete all neid muuta kui need erinevad asutuse omadest.
 
 **Üksused**  
-Asutuse üldandmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid saab kasutada asutuse kasutajate kontaktandmetes.
+Asutuse andmete all saab luua ja muuta asutuse üksuseid. Asutuse üksuseid saab kasutada asutuse kasutajate kontaktandmetes, et eristada/filtreerida ja grupeerida erinevate üksuste kasutajaid.   
+
+**Auditlogi sätted**  
+Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva. Asutus saab seda perioodi soovi korral pikendada.  
+
+**Kalendri sätted**  
+Kalendris saab valida peamised tellitavad suulise tõlketeenuse keeled, mida kalendri peavaates kasutajatele kuvatakse. Asutus saab kalendri keelte loetelusse lisada kõik võõrkeeled, mida tellitakse. Keelesuunda kalendris valida ei saa. Süsteem lähtub sellest, et üks keeltest on alati eesti keel ja kasutaja valib võõrkeele, millest või millesse tõlgitakse.
 
 [BREAK]
 
