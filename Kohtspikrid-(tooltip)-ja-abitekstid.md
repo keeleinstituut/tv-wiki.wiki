@@ -291,7 +291,7 @@ Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab
 ##Kalender
 **Kalender**
 
-Kalender on mõeldud suuliste tõlketööde tellimiseks ja asutuse suuliste tõlkide tööaja korraldamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tõlketellimuste ning tõlkide tööaja haldamine on ajamahukas. 
+Kalender on mõeldud suuliste tõlketööde tellimiseks ja asutuse suuliste tõlkide tööaja korraldamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tellimuste ning tõlkide tööaja haldamine on ajamahukas. 
 
 Kalendris saab vastavate privileegidega kasutaja teha järgmist.
 * Tellija saab sisestada tellimusi ja vaadata endaga seotud tellimusi.
@@ -306,7 +306,7 @@ Kalendri mooduli seadistamine ei ole vajalik asutustes, kus suulist tõlketeenus
 
 Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asutuse vajadustele. Kalendrit ei saa seadistamiseta kasutada.
 
-* Kalendri sätete all tuleb määrata asutuses tellitavad suulise tõlketeenuse keeled („Asutuse sätted“ -> **„Kalendri sätted“** -> „Muuda“ -> „Kalendri keeled“). Asutuse kalendri jaoks seadistatud keeled on need keeled, mida kuvatakse kalendris ja neid keeli saab tellida otse kalendrist. Keeli, mida ei ole lisatud kalendri keelte loetelusse, ei saa kalendrist otse tellida. Puuduv keel tuleks kalendri keelte alla lisada või teha tellimuse Kalendri lehelt, valides "Veel" -> "Lisa Tellimus" ning valides keelte valikust soovitava lähtekeele. 
+* Kalendri sätete all tuleb määrata asutuses tellitavad suulise tõlketeenuse keeled („Asutuse sätted“ -> **„Kalendri sätted“** -> „Muuda“ -> „Kalendri keeled“). Asutuse kalendri jaoks seadistatud keeled on need keeled, mida kuvatakse kalendri põhivaates ja neid keeli saab tellida otse kalendrist. Keeli, mida ei ole lisatud kalendri peamiste keelte loetelusse, saab tellida kalendri menüüst „Veel“ > „Lisa Tellimus“. Tellimusvormil saab valida kõiki süsteemi keeli. Puuduva keele saab vajadusel lisada ka kalendri peamiste keelte alla.
 * Teostajate andmebaasi lisatud teostajate kontode sätted tuleb seadistada selliselt, et nad saaksid lisaks tavalistele tellimustele ka kalendri kaudu suulise tõlke tellimusi. Kõik teostajad, kellele on määratud hinnakirjas **oskusena** suuline tõlge ja kalendri keeled, ilmuvad kalendri vaatesse ja neile saab kalendrist suulise tõlketellimuse töösse määrata. **Oluline märkus!** Teostaja, kellele on tema sätete alla sisestatud ka „Lepingupartneri ärinimi“, loetakse asutuse väliseks teostajateks ja teda **ei kuvata** kalendris. See andmeväli võimaldab eristada kahte tüüpi teostajat: majasiseseid teostajad (väli „Lepingupartneri ärinimi“ on tühi) ja välised teostajad (väli „Lepingupartneri ärinimi“ on täidetud). Vt lisainfot kasutusjuhendi peatükist „Teostajate andmebaas“.
 * Kalendri broneeringutesüsteemi täpse toimimise jaoks on äärmiselt oluline, et iga teostaja imordiks oma isikliku töökalendri Tõlkeväravasse („Minu roll “ -> „Minu andmed“ -> „Impordi kalender“). Kui kalender on imporditud, siis oskab kalender arvestada aegadega, millal teostaja **pole kättesaadav** ja ei paku talle tööd **hõivatud aegadel**. Kui kõik teostajad oma kalendrit pidevalt ajakohasena hoiavad, siis suudab Tõlkevärav **välistada tõlkide topelt broneerimise** ohu, leida kiirelt esimese vaba tõlgi ja aitab tõlkide tööaegu vajaduspõhiselt ümber korraldada. 
 * 
@@ -690,24 +690,28 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 [START]
 
 ## Sildid
-Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on neli: oskused, teostajad, tõlkemälud ja tellimused.  
+Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on viis: oskused, valdkonnad, teostajad, tõlkemälud ja tellimused.  
 
 **Oskused**  
-Need sildid on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.  
+Need on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.
+**Valdkond**  
+Need on seotud töövoogudega ja tõlkemäludega. Igal tellimusel ja tõlkemälul on küljes valdkonna silt.
 **Tellimus**  
-Tellimustele saab lisada silte, mis aitavad kasutajaid tõlketellimuste haldamisel ja siltide järgi tellimusi otsida ja filtreerida.  
+Tellimustele saab lisada silte, mis aitavad tellimusi hallata ning siltide järgi tellimusi otsida ja filtreerida.  
 **Teostaja**  
-Teostajatele saab lisada silte, mis aitavad kasutajaid teostajate andmebaasis siltide järgi teostajaid otsida ja filtreerida.  
+Teostajatele saab lisada silte, mis aitavad teostajate andmebaasist teostajaid siltide järgi otsida ja filtreerida.  
 **Tõlkemälud**  
-Tõlkemäludele saab lisada silte, mis aitavad kasutajaid tõlkemälude haldamisel ja siltide järgi tõlkemälusid otsida ja filtreerida.
+Tõlkemäludele saab lisada silte, mis aitavad tõlkemälusid hallata ning siltide järgi tõlkemälusid otsida ja filtreerida.
 
 [BREAK]
 
-* **Oskuste** all on loetelu teenustest, mida teostajad osutavad. Oskuseid saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel külge lisada. Oskuste põhjal saav teostajatele hinnakirju luua. Oskuseid ei saa juurde luua, muuta ega kustutada.
-* **Tellimusega** seotud siltide funktsionaalsus lubab tellimustele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva märkide süsteemi.
-* **Teostajatega** seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva märkide süsteemi.
-* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva märkide süsteemi.  
+* **Oskuste** all on loetelu teenustest, mida teostajad osutavad. Oskusi saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel lisada. Oskuste põhjal saab teostajatele hinnakirju luua. Oskusi ei saa ise muuta, kustutada ega juurde lisada. Uute lisamiseks tuleb kirjutada Tõlkevärava klienditoele.
+* **Valdkonna** siltide all on loetelu Tõlkevärava peamistest valdkondadest. Igat tellimust sisestades ja igat tõlkemälu luues tuleks sellele määrata valdkond. Need sildid aitavad eri sisuga tellimusi/mälusid eristada, filtreerida ja otsida. Valdkondi ei saa ise muuta, kustutada ega juurde lisada. Uute lisamiseks tuleb kirjutada Tõlkevärava klienditoele.
+* **Tellimusega** seotud siltide funktsionaalsus lubab tellimustele lisada asutusepõhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva tellimuste tähistamise süsteemi. 
+* **Teostajatega** seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutusepõhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva teostajate tähistamise süsteemi.  
+* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva tõlkemälude tähistamise süsteemi.  
  
+
 Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 [END]
