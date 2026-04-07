@@ -332,26 +332,28 @@ Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asut
 
 ## Teostajate andmebaas
 
-Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kes on teostajate andmebaasi lisatud. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsa menüüst „Teostajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
+Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kes on teostajate andmebaasi lisatud. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks klõpsata menüüst „Teostajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
 
-Iga teostaja konto andmete vaates saab hallata temaga seotud hinnakirja ja temaga kokkulepitud analüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja  kommentaare. Teostaja ise enda kontole lisatud silte ja kommentaare ei näe. Need on mõeldud asutusesiseseks kasutamiseks (eelkõige tõlkekorraldajale). Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid.
+Teostaja konto andmete vaates saab hallata temaga kokkulepitud hinnakirja ja tõlkemäluanalüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja  kommentaare. Teostaja ise enda kontole lisatud silte ja kommentaare ei näe. Need on mõeldud asutusesiseseks kasutamiseks (eelkõige tõlkekorraldajale). Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid (nupust „Vaata teostaja teostamisel ülesandeid“). Kui asutus kasutab suuliste tõlketellimuste jaoks Tõlkevärava kalendrit, siis võib teostajale määrata ka „EMO tööajad“. Need on vajalikud tõlkekorraldajatele kiirtellimuste haldamiseks.
 
-Tõlkevärava kasutajate kontod on seotud kasutaja pärisnimega ja tema isikukoodiga. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab asutuse väline partner (nt FIE, OÜ, vms) mitte eraisik või põhikohaga töötaja, siis soovitame teostajale lisada ka ärinime või viite koostöövormile. Kui asutus kasutab hankepartnerist tõlkebürood, siis soovitame hankepartneri töötajatele (tõlkebüroo tõlkekorraldajatele või projektijuhtidele) Tõlkeväravasse eraldi kontod luua ja nad kasutajate ja ka teostajate andmebaasi lisada.
+Tõlkevärava kasutajate kontod on seotud kasutaja isikukoodiga ja tema nimega. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab asutuseväline partner (nt FIE, OÜ, vms) ja mitte eraisik või põhikohaga töötaja, siis soovitame teostajale lisada ka ärinime või viite koostöövormile. Kui asutus kasutab hankepartnerist tõlkebürood, siis soovitame hankepartneri töötajatele (tõlkebüroo tõlkekorraldajatele või ka tema tõlkijatele jt) Tõlkeväravasse eraldi kontod luua ja nad teostajate andmebaasi lisada.
 
 [BREAK]
 
 **Teostaja hinnakirja seadistamine**  
 Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja menüüst „Hinnakiri“ klõpsata nupule „+ lisa keelesuund“.
-1. Esmalt tuleb valida keelepaar, millele soovitakse oskust(teenust) lisada. Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi.
-2. Järgmiseks saab valitud keelepaari(de)le määrata oskused.
-3. Viimaseks saab oskus(t)ele määrata ühikupõhised tasud. Juhul, kui mõnda arvestusühikut selle teostaja puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
+1. Esmalt tuleb valida keelepaar, millele soovitakse oskust(teenust) lisada. Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele, tuleb arvestada, et valitud keeltele saab sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühikuhinnad, siis tuleb iga keelepaar sisestada eraldi.
+2. Järgmiseks saab valitud keelepaarile määrata oskused.
+3. Viimaseks saab oskustele määrata ühikupõhised tasud. Juhul, kui mõnda arvestusühikut selle teostaja puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli. See ei mõjuta süsteemi kasutamist. 
 
-[BREAK]
 
 **Analüüsipõhine soodustus**  
-Ühiku tasud ja tasustamise kord võib asutustes erineda. Kui teie asutus soovib enamuse enda tellimustest tõlkida kasutades tõlketööriista (sh kasutades tõlkemälusid ja tõlkemahuanalüüsi soodustusi), siis soovitame kõikide teostajatega kokku leppida ja hinnakirjades seadistada sõnapõhise ühikuarvestuse. Tõlkevärava tõlkemälupõhine tõlkemahuanalüüs ei kalkuleeri ega kuva lähteteksti(de) mahtu tähemärgi ja lehekülje põhiselt.
+Peamine arvestusühik ja tasuarvestuse kord võib asutustes erineda. Kui teie asutus soovib kirjalike tõlketellimuste jaoks kasutada tõlketööriista (sh kasutada tõlkemälusid ja tõlkemahuanalüüsipõhist soodustust), siis soovitame kõikide teostajatega kokku leppida sõnapõhine ühikuarvestus. Tõlkevärava tõlkemälupõhine tõlkemahuanalüüs ei kalkuleeri ega kuva lähteteksti(de) mahtu ähemärgi- ja leheküljepõhiselt. Tõlkemäluanalüüs arvutab teksti mahtu ja tõlkemälukattuvusi sõnades.
 
-Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+Tõlkemälu kasutamisest ja sellelt hinnasoodustuse arvutamise kohta saab juurde lugeda Tõlkevärava artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt  
+
+**EMO tööajad**  
+Need tööajad võib teostajale määrata ainult siis, kui teostaja pakub suulist kiirtõlget ja asutus kasutab tellimuste haldamiseks Tõlkevärava kalendrit. Selleks, et kalendrisüsteem tuvastaks, kes teostajatest on valmis kiirtellimusi vastu võtma, peab esmalt teostajale määrama EMO tööajad (need on kuupäevad, mil ta on valmis kiirtöödeks). EMO tööaegadele ei määra süsteem tellimusi automaatselt, vaid neid tellimusi määrab tõlkekorraldaja käsitsi. Vt lisainfot kasutusjuhendi peatükist „Kalender“.
 
 [END]
 
