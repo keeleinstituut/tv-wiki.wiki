@@ -286,30 +286,32 @@ Kui tellija soovib tellimuse tõlkekorraldajale/tõlkijale/toimetajale tagasi sa
 Tellimuse tagasilükkamise teade saadetakse tõlkekorraldajale. Vajadusel võtab tõlkekorraldaja tellijaga eraldi ühendust. Kui tellimust on vastavalt tellija tagasisidele muudetud ja see on valmis, siis saadetakse tellijale uuesti teade pealkirjaga „Tellimus vastuvõtmiseks valmis“. Tellimus loetakse lõpetatuks ning sellega seotud alamtellimused ja ülesanded suletakse kui see vastu võetakse.
 
 [END]
+
 [START]
 
 ##Kalender
+
 **Kalender**
 
-Kalender on mõeldud suuliste tõlketööde tellimiseks ja asutuse suuliste tõlkide tööaja korraldamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tellimuste ning tõlkide tööaja haldamine on ajamahukas. 
+Kalender on mõeldud suuliste tõlketööde tellimiseks ja asutuse suuliste tõlkide tööaja korraldamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tellimuste ning tõlkide tööaja haldamine on ajamahukas.  
 
 Kalendris saab vastavate privileegidega kasutaja teha järgmist.
 * Tellija saab sisestada tellimusi ja vaadata endaga seotud tellimusi.
 * Tõlkekorraldaja saab sisestada tellimusi, vaadata sisestatud tellimusi ja tellimusi korraldada.
-* Teostaja saab tellimusi vastu võtta, vaadata endaga seotud tellimusi ning oma töökalendrit koos hõivatud ja vabade aegadega süsteemi importida.
-
+* Teostaja saab tellimusi vastu võtta, vaadata endaga seotud tellimusi ning oma töökalendrit koos hõivatud ja vabade aegadega süsteemi importida.  
+  
 Kalendri mooduli seadistamine ei ole vajalik asutustes, kus suulist tõlketeenust ostetakse harva. Muud suulist tõlketeenust (nt järeltõlget ja sünkroontõlget) saab tellida tavalise tellimusvormi kaudu kalendriväliselt („Tellimused“ -> „Lisa tellimus“). 
 
 [BREAK]
 
-**Kalendri seadistamine**
+**Kalendri seadistamine**  
 
 Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asutuse vajadustele. Kalendrit ei saa seadistamiseta kasutada.
 
 * Kalendri sätete all tuleb määrata asutuses tellitavad suulise tõlketeenuse keeled („Asutuse sätted“ -> **„Kalendri sätted“** -> „Muuda“ -> „Kalendri keeled“). Asutuse kalendri jaoks seadistatud keeled on need keeled, mida kuvatakse kalendri põhivaates ja neid keeli saab tellida otse kalendrist. Keeli, mida ei ole lisatud kalendri peamiste keelte loetelusse, saab tellida kalendri menüüst „Veel“ > „Lisa Tellimus“. Tellimusvormil saab valida kõiki süsteemi keeli. Puuduva keele saab vajadusel lisada ka kalendri peamiste keelte alla.
 * Teostajate andmebaasi lisatud teostajate kontode sätted tuleb seadistada selliselt, et nad saaksid lisaks tavalistele tellimustele ka kalendri kaudu suulise tõlke tellimusi. Kõik teostajad, kellele on määratud hinnakirjas **oskusena** suuline tõlge ja kalendri keeled, ilmuvad kalendri vaatesse ja neile saab kalendrist suulise tõlketellimuse töösse määrata. **Oluline märkus!** Teostaja, kellele on tema sätete alla sisestatud ka „Lepingupartneri ärinimi“, loetakse asutuse väliseks teostajateks ja teda **ei kuvata** kalendris. See andmeväli võimaldab eristada kahte tüüpi teostajat: majasiseseid teostajad (väli „Lepingupartneri ärinimi“ on tühi) ja välised teostajad (väli „Lepingupartneri ärinimi“ on täidetud). Vt lisainfot kasutusjuhendi peatükist „Teostajate andmebaas“.
-* Kalendri broneeringutesüsteemi täpse toimimise jaoks on äärmiselt oluline, et iga teostaja imordiks oma isikliku töökalendri Tõlkeväravasse („Minu roll “ -> „Minu andmed“ -> „Impordi kalender“). Kui kalender on imporditud, siis oskab kalender arvestada aegadega, millal teostaja **pole kättesaadav** ja ei paku talle tööd **hõivatud aegadel**. Kui kõik teostajad oma kalendrit pidevalt ajakohasena hoiavad, siis suudab Tõlkevärav **välistada tõlkide topelt broneerimise** ohu, leida kiirelt esimese vaba tõlgi ja aitab tõlkide tööaegu vajaduspõhiselt ümber korraldada. 
-* 
+* Kalendri broneeringutesüsteemi täpse toimimise jaoks on äärmiselt oluline, et iga teostaja imordiks oma isikliku töökalendri Tõlkeväravasse („Minu roll “ -> „Minu andmed“ -> „Impordi kalender“). Kui kalender on imporditud, siis oskab kalender arvestada aegadega, millal teostaja **pole kättesaadav** ja ei paku talle tööd **hõivatud aegadel**. Kui kõik teostajad oma kalendrit pidevalt ajakohasena hoiavad, siis suudab Tõlkevärav **välistada tõlkide topelt broneerimise** ohu, leida kiirelt esimese vaba tõlgi ja aitab tõlkide tööaegu vajaduspõhiselt ümber korraldada.  
+  
 **Kalendrist suulise tõlketöö tellimine**
 
 * Tellimuse saab esitada lehelt „Kalender“, valides kalendris kuvatava võõrkeele ja vaba aja. 
@@ -325,6 +327,7 @@ Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asut
 
 
 [END]
+
 [START]
 
 ## Teostajate andmebaas
