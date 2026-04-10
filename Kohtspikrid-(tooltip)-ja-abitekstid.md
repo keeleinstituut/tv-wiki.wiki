@@ -62,8 +62,10 @@ Rollidele haldamisega seotud privileegid:
 
 [BREAK]
 
-Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: Rollide-privileegide-tabel_10.04.2026
+Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: [Rollide-privileegide-tabel_10.04.2026.xlsx](https://github.com/user-attachments/files/26626699/Rollide-privileegide-tabel_10.04.2026.xlsx)
 Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
+
+
 
 [END]
 
