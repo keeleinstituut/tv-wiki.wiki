@@ -39,8 +39,8 @@ Kätlin: Move inter-agency communication between translation managers—which cu
 
 Precondition: Order is created
 * TPM opens up the order and navigates to sub-order
-* TPM navigates to Pakkumised (Quotes)
-    * Pakkumised will be a new sub-page, next to "Tõlkimine" page
+* TPM navigates to Päringud (Requests)
+    * Päringud will be a new sub-page, next to "Tõlkimine" page
     * Permissions for the page:
         * "Pakkumiste manageermine" - Full permissions to modify everything on the page
         * "Pakkumistele reageerimine" - External vendor who can make an offer for the vendor, decline the offer, comment
