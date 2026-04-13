@@ -62,6 +62,37 @@ Public institutions TV provides a functionality to send translation order reques
 * Once all details are defined, TPM can send out the order by clicking: "Saada tellimus partneritele" (Button under each sub-order)
  
 
+### User flow - Receiving request (Päring)
+* Precondition: Translation order request is created and sent out to institutions
+* External institution logs in and has permissions to see and respond the requests (permission: Päringutele vastamine is enabled)
+* User navigates to Tellimused page and opens an order where Päring is added to. 
+    * User is presented the same Tellimuse detailid page:
+        * Tellija andmed are all hidden and never revealed. Can we add Institution details there instead of tellija details?
+        * Tõlkekorraldaja andmed are visible (replaced with internal TPM?)
+        * Tellimuse andmed are visible but not editable
+        * User is not able to modify the order, also user cannot cancel the order or forward the order to another TPM.
+* User navigates to sub-order:
+    * User is lands on Päringud page, other pages (such as Üldinfo, Tõlkimine, Toimetamine, Ülevaatus, etc) are all hidden.
+    * Päringud page will display the following:
+        * List of activities required to be done for the order: Tõlkimine, Toimetamine. (Ülevaatus is not added to the list because Ülevaatus will be done by the client)
+        * Tähtaeg - date and time
+            * In case of Verbal translation, Tähtaeg is not shown. Instead, Algusaeg and Kestus are shown
+            * In case of Verbal translation, Asukoht and address/Link are shown.
+        * Erijuhised päringu kohta - Request special instructions (textbox)
+        * Lähtefailid - Only included if included in initial request.
+        * No option to add institutions
+        * Reaction deadline - date/time when request is expected to be responded
+            * In case of cascade mode, same reaction time is presented
+        * User cannot see any other partners the request was sent to
+        * User is able to define Maht
+        * User is able to add a comment/notes in textbox
+        * User can decline the request. Status is set to declined(Keeldutud) after selecting this option. Here stops the flow for the institution.
+            * Confirmation window is presented to user where user must add a comment before they can decline the request.
+        * If user fails to react to request within the reaction time then the request is automatically set to outdated(Aegunud)
+        * If user accepts the request then corresponding trigger is sent to requestor. 
+            * Additionally, informative message is shown to user: "Päring vastu võetud ja edastatud kliendile."
+
+
 
 
 
