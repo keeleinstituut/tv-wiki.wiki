@@ -70,6 +70,11 @@ Public institutions TV provides a functionality to send translation order reques
 
 ### User flow - Receiving request (Päring)
 * Precondition: Translation order request is created and sent out to institutions
+* Email notification is sent to external Partners email:
+    * 1. New request is received: 
+           * Message reference: 18
+           * Title: "Uus tõlketellimuse päring"
+           * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
 * External institution logs in and has permissions to see and respond the requests (permission: Päringutele vastamine is enabled)
 * User navigates to Tellimused page and opens an order where Päring is added to. 
     * User is presented the same Order details page:
@@ -94,20 +99,77 @@ Public institutions TV provides a functionality to send translation order reques
         * User is able to add a comment/notes in textbox
         * User can decline the request. Status is set to declined(Keeldutud) after selecting this option. Here stops the flow for the institution.
             * Confirmation window is presented to user where user must add a comment before they can decline the request.
+            * Once this happens, External Partner no longer can edit/react/respond to the Request. Additionally, any of the shared files are no longer available for the External Partner. Basically, Request is now closed for the external Partner.
+            * Respective notification email is sent to Requestor(see email example below) 
         * If user fails to react to request within the reaction time then the request is automatically set to expired(Aegunud)
+            * Once this happens, External Partner no longer can edit/react/respond to the order. Additionally, any of the shared files are no longer available for the External Partner. Basically, Request is now closed for the external Partner.
+            * Respective notification email is sent to Requestor(see email example below) 
         * If user accepts the request then corresponding trigger is sent to requestor. 
             * Additionally, informative message is shown to user: "Päring vastu võetud ja edastatud tellijale ülevaatamiseks."
+            * Respective notification email is sent to Requestor(see email example below) 
 
 ### User flow - Managing request responses
 * Precondition: Request is created, sent out to external partners and there are multiple responses from the external partners.
+* Respective email messages are sent to TPM who owns the Request:
+    * 1. Request accepted: 
+           * Message reference: 19
+           * Title: "Tõlketellimuse päring vastu võetus"
+           * Message: "Tõlketellimuse päring ${projectID} vastu võetud”
+
+       1. Request declined: 
+           * Message reference: 20
+           * Title: "Tõlketellimuse päringust keelduti"
+           * Message: "Tõlketellimuse päringust ${projectID} keelduti”
+
+       1. Request expired: 
+           * Message reference: 21
+           * Title: "Tõlketellimuse päring aegus"
+           * Message: "Tõlketellimuse päring ${projectID} aegus”
 
 * TPM logs in to the institution and navigates to Tellimused>Specific order>Sub-order>Päring page
 * Päring page displays the following:
     * Each Partner is listed with respective statuses, based on their response.
+    * Each Partner have an audit log button next to them, which reveals the following options:
+        * Audit logs from the Partner system that are related to this specific project order:
+            * Information must be logged the similar manner as for regular audit logs.
+        * Similar functionality must be supported for filtering and downloading the logs
     * TPM can click on the partner name to expand the additional details:
         * Comments/notes from the external partner (Also comment added in case of the partner declined the request)
         * Maht defined by the external partner
-    * User can now select 
+    * User can now select which partner will work on the order by selecting one of the partners. User can select only that partner who accepted the order.
+        * Once the selection is made and the order is sent out, Päring flow will stop here.
+        * Notification email is sent to External Partner PM:
+            * 1. PM registers the project:
+                * Message reference: 11
+                * Title: "Tellimus registreeritud"
+                * Message:  "Tellimus nr ${projectID} on registreeritud.”
+
+### User flow - External partner order management
+* Preconditions: Request was accepted by external partner and Requestor has assigned the order to external partner
+* External partner TPM receives the notification email:"Tellimus registreeritud"
+* Important is that the system does not assign any vendors automatically to any of the orders. **DO WE WANT THIS OR NOT?**
+* External partner TPM logs to TV instance and navigates to Tellimused>Specific order
+    * External Partner TPM can see the same Order details pages as previously when in Request(Päring) flow.
+    * External Partner TPM can now assign the order to specific TPM within the institution.
+* External partner TPM expands the sub-order and lands on the Üldinfo page.
+    * System displays the same information as for regular orders:
+        * Tähtaeg(deadline) - Date and time
+            * In case of Verbal translation order: Algusaeg, Kestus, translation type: Kontakttõlge/Kaugtõlge and respectively Asukoht/Link.
+        * Lähtefailid (files) but no option to add additional input files.
+        * Option to add translated files
+* External partner TPM can navigate to Päring page but nothing can be changed there. Important is that External partner TPM can see only their own information in Päring page. No information about other external partners can be shared there. 
+* External partner TPM can navigate to Tõlkimine, Toimetamine and other pages (except Ülevaatus, because this is only available for the Requestor)
+    * External partner can now manage the translation order activities by assigning Vendors to specific tasks. The system must behave the same way as for the regular orders within the public institution.
+* Once order is translated and all required steps are finished (Tõlkimine marked as Done, Toimetamine marked as Done) then respective notification is sent also to Requestor TPM:
+    * 1. Project is ready to be reviewed by the client (all the sub-projects of a project have been completed OR the project has been corrected): 
+           * Message reference: 12
+           * Title: "Tellimus ülevaatamiseks valmis"
+           * Message: "Tellimus nr ${projectID} on ülevaatamiseks valmis.” 
+* Once the Ülevaatus is done by Client has accepted the order, the flow stops here for the External Partner TPM and no changes can be made to the order. Additionally, files included to the project cannot be accessed anymore.
+* All activities done with the order are logged in audit log and shared with the Requestor instance!
+
+
+### User flow - Audit
 
 
 
