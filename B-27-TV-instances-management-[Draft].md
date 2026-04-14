@@ -20,3 +20,4 @@ Private Vendors and translation companies can request TV instance from EKI. EKI 
 Functionality that is not available for Private TV Institution:
 * Tellimuse lisamine
 * Tellija vahetamine
+* Päringute manageerimine
