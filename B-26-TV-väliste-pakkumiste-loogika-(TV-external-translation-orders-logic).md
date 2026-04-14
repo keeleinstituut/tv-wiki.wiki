@@ -24,7 +24,7 @@ Public institutions TV provides a functionality to send translation order reques
 ### User flow - Sending out new Request(päring)
 * Precondition: Both public institution and private translation company have their own TV institution
 
-* Create new translation order that contains multiple activities (tõlkimine, toimetamine, ülevaatus)
+* Create new translation order that contains multiple activities (e.g. tõlkimine, toimetamine, ülevaatus)
 * As a TPM, navigate to translation order page and under the sub-order
 * System displays the translation order sub-page containing the following sub-pages: Üldinfo, Päring, Tõlkimine, Toimetamine, Ülevaatus
 * Navigate to Päring
@@ -39,15 +39,15 @@ Public institutions TV provides a functionality to send translation order reques
             * In case of Verbal translation, Asukoht and address/Link are shown.
         * Erijuhised päringu kohta - Request special instructions (textbox)
         * Lähtefailid - Same files that are included in the order. 
-            * Additionally, option exclude the fails from the Päring. Must be possible to select one by one which ones are included and which ones are not. By default, all files are excluded.
+            * Additionally, option to exclude/hide the fails from the Päring. Must be possible to select one by one which ones are included and which ones are not. By default, all files are excluded/hidden.
             * Option to add more files
         * Option to add institutions that are going to receive the request(Päring)
-            * It shall be similar list as we have for vendors selection (from database). Columns: Name, Institution name
-            * The list contains representatives from other institutions (how to define it?)
+            * It shall be similar list as we have for vendors selection (from database). Columns: Asutuse nimi (Institution name),Meil (Email address)
+            * The list contains representatives from other institutions
             * Informative text: "Vali partnerid, kellele tahad saata päringu"
-            * TPM can select multiple partners
+            * TPM can select one or multiple partners
         * After selecting the desired partners:
-            * Numbered list of selected partners is displayed with the following columns: Nimi, Institutsiooni nimi, Staatus (possible statuses: Päring saadetud, Aegunud, Keeldutud, Ootel)
+            * Numbered list of selected partners is displayed with the following columns: Institutsiooni nimi, Mail, Staatus (possible statuses: Päring saadetud (Request sent), Aegunud (Expired), Keeldutud (Declined), Ootel (Pending))
             * TPM can delete selected partners from the Päring list
             * TPM can re-order the selected partners (drag and drop)
         * TPM is able to select whether to send out the request to all Institutions at the same time or using cascade mode: (introduce toggle or something like this to choose between 2 options.)
@@ -60,19 +60,25 @@ Public institutions TV provides a functionality to send translation order reques
                     * Reaction time counter restarts when the order request is declined or is overdue. In this case, the order request is sent to the next partner in the list.
         * TPM can define "Maht" - same option as we have in "Tõlkimine" page but without "Teostaja" row.
 * Once all details are defined, TPM can send out the order by clicking: "Saada tellimus partneritele" (Button under each sub-order)
+    * Following notification email is sent out all the partners:
+       1. New request is received: 
+           * Message reference: 18
+           * Title: "Uus tõlketellimuse päring"
+           * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
+
  
 
 ### User flow - Receiving request (Päring)
 * Precondition: Translation order request is created and sent out to institutions
 * External institution logs in and has permissions to see and respond the requests (permission: Päringutele vastamine is enabled)
 * User navigates to Tellimused page and opens an order where Päring is added to. 
-    * User is presented the same Tellimuse detailid page:
-        * Tellija andmed are all hidden and never revealed. Can we add Institution details there instead of tellija details?
+    * User is presented the same Order details page:
+        * Initial "Tellija andmed (Client data)" are all hidden and never revealed. Can we add Institution TPM details there instead of tellija details?
         * Tõlkekorraldaja andmed are visible (replaced with internal TPM?)
         * Tellimuse andmed are visible but not editable
         * User is not able to modify the order, also user cannot cancel the order or forward the order to another TPM.
-* User navigates to sub-order:
-    * User is lands on Päringud page, other pages (such as Üldinfo, Tõlkimine, Toimetamine, Ülevaatus, etc) are all hidden.
+* User navigates to sub-order (expands the sub-order for more details):
+    * User lands on Päringud page, other pages (such as Üldinfo, Tõlkimine, Toimetamine, Ülevaatus, etc) are all hidden.
     * Päringud page will display the following:
         * List of activities required to be done for the order: Tõlkimine, Toimetamine. (Ülevaatus is not added to the list because Ülevaatus will be done by the client)
         * Tähtaeg - date and time
@@ -82,15 +88,26 @@ Public institutions TV provides a functionality to send translation order reques
         * Lähtefailid - Only included if included in initial request.
         * No option to add institutions
         * Reaction deadline - date/time when request is expected to be responded
-            * In case of cascade mode, same reaction time is presented
+            * In case of cascade mode, reaction time is presented
         * User cannot see any other partners the request was sent to
         * User is able to define Maht
         * User is able to add a comment/notes in textbox
         * User can decline the request. Status is set to declined(Keeldutud) after selecting this option. Here stops the flow for the institution.
             * Confirmation window is presented to user where user must add a comment before they can decline the request.
-        * If user fails to react to request within the reaction time then the request is automatically set to outdated(Aegunud)
+        * If user fails to react to request within the reaction time then the request is automatically set to expired(Aegunud)
         * If user accepts the request then corresponding trigger is sent to requestor. 
-            * Additionally, informative message is shown to user: "Päring vastu võetud ja edastatud kliendile."
+            * Additionally, informative message is shown to user: "Päring vastu võetud ja edastatud tellijale ülevaatamiseks."
+
+### User flow - Managing request responses
+* Precondition: Request is created, sent out to external partners and there are multiple responses from the external partners.
+
+* TPM logs in to the institution and navigates to Tellimused>Specific order>Sub-order>Päring page
+* Päring page displays the following:
+    * Each Partner is listed with respective statuses, based on their response.
+    * TPM can click on the partner name to expand the additional details:
+        * Comments/notes from the external partner (Also comment added in case of the partner declined the request)
+        * Maht defined by the external partner
+    * User can now select 
 
 
 
