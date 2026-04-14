@@ -15,4 +15,8 @@ Each public instance will request TV instance from EKI. EKI will provide the ful
 
 ### Private sector instance
 
-Private translators and translation companies can request TV instance from EKI. EKI will provide TV instance upon a request but with limited functionality. 
+Private Vendors and translation companies can request TV instance from EKI. EKI will provide TV instance upon a request but with limited functionality. 
+
+Functionality that is not available for Private TV Institution:
+* Tellimuse lisamine
+* Tellija vahetamine
