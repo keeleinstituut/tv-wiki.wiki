@@ -22,7 +22,7 @@ Public institutions TV provides a functionality to send translation order reques
         * Päringutele vastamine - Users who can see the request with limitations (see the new permission description below), can accept/decline the request. 
 * Päring page contains the following functionality
     * In case of Written translation order:
-        * List of activities required to be done for the order: Tõlkimine, Toimetamine. (Ülevaatus is not added to the list because Ülevaatus will be done by the client)
+        * List of activities required to be done for the order: Tõlkimine, Toimetamine. (Ülevaatus is not added to the list because Ülevaatus will be done by the Public institution TPM)
         * Tähtaeg - date and time
             * In case of Verbal translation, Tähtaeg is not shown. Instead, Algusaeg and Kestus are shown
             * In case of Verbal translation, Asukoht and address/Link are shown.
