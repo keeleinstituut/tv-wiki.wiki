@@ -21,3 +21,6 @@ Functionality that is not available for Private TV Institution:
 * Tellimuse lisamine
 * Tellija vahetamine
 * Päringute manageerimine
+
+ToDo: Create a list of privileges that are required for this institution.
+FYI - privileges are coming from the project (created by the public institution)
