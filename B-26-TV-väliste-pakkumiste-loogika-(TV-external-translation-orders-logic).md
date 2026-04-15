@@ -158,9 +158,24 @@ Public institutions TV provides a functionality to send translation order reques
 * All activities done with the order are logged in audit log and shared with the Requestor instance!
 
 
-### User flow - Audit
+## Audit
 
+### Introduction:
 
+Requirement is that all activities done with requests and orders by external partner, must be logged to the system and must be accessible by public institution users, who need to access such logs any point of time. Therefore the goal is to make such audit logs available in public institution.
+
+### General behaviour
+* Public institution creates a request or an order, and shares is with external institutions
+* As soon as any user opens the requests or does any activities with the request, it must be logged in audit log and shared with the institution who owns the request. Audit logs must be shared only with the institution who owns the request.
+* Only user with the following permissions can access and manage the audit logs:
+    * Audit logide vaatamine
+    * Audit logide exportimine
+
+### External audit logs page
+* External Partner Audit logs shall be available in Logid page. 
+* Audit logs page shall provide an option to search by using Project ID
+* It must be possible to distinguish whether external partner user did any activities in Request(Päring) or in Tellimus(Order). All project related external activities must be logged. (Same way as the activities are logged for internal users)
+* If user navigates to Tellimused page then next to Tellimus ID, system displays a button to Audit logs. If user clicks on it then user is navigated to Logid page, system pre-fills the search with Project ID and executes search automatically. So that user is presented the audit logs from that particular project.
 
 
 
