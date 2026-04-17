@@ -17,12 +17,12 @@ Public institutions TV provides a functionality to send translation order reques
 * As a TPM, navigate to translation order page and open sub-order
 * System displays the translation order sub-page containing the following sub-pages: Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
 * Navigate to assignment page - Tõlkimine or Toimetamine
-    * Assignment page contains the exact functionality as it was but additionally, there is a button "Koosta päring"
+    * Assignment page contains the exact functionality as it was but additionally, there is a button "Koosta päring" , next to "Lisa andmebaasist" button.
         * "Koosta päring" button is available for clicking only if there are no Vendors assigned to this assignment. 
         * "Koosta päring" button is available for clicking only if user has "Päringute manageerimine" privilege.
         * Clicking on the "Koosta päring" button will display the following functionality:
             * Informative text: "Vali partnerid, kellele tahad saata päringu"
-            * List of Partners user can select to share the request with.
+            * List of Partners user can select from:
                 * The list contains the list of institutions that are marked as partners in External Partners(Välised Partnerid) page.
                 * TPM can select one or multiple partners
                 * Following columns are displayed for the Partners list: Asutuse nimi (Name of the institution, Mail(Institution email)
@@ -35,20 +35,17 @@ Public institutions TV provides a functionality to send translation order reques
                         * Reaction time counter restarts when the order request is declined or is overdue. In this case, the order request is sent to the next partner in the list.
                     * If Cascade mode is not selected then user can define the deadline (Päringu tähtaeg) for the request in date/time format.
             * Erijuhised päringu kohta - Option to describe Request special instructions (textbox)
-            * Option to choose whether Order files are included with the request or not
+            * Option to choose whether Order files are included with the request or not.
             
 
-        * After selecting the desired partners system displays the following
-            * New section appears in corresponding assignment page: Päring välistele partneritele (Request to External Partners)
-            * Selected partners are displayed on the corresponding assignment page (e.g. Tõlkimine) with the following columns: Institutsiooni nimi, Mail, either Reageerimise aeg(reaction time) or Päringu tähtaeg (Request deadline) Staatus (possible statuses: Päringule vastatud (Responded to request), Aegunud (Expired), Keeldutud (Declined), Ootel (Pending), Aksepteeritud(accepted))
-            * TPM can delete selected partners from the Päring list before sending out the request
-            * TPM can re-order the selected partners (drag and drop) before sending out the request
-* Once all details are defined, TPM can send out the order by clicking: "Saada tellimus partneritele" (Newly created button, which will be visible only when External Partners are selected
-    * Following notification email is sent out all the partners:
-       1. New request is received: 
-           * Message reference: 18
-           * Title: "Uus tõlketellimuse päring"
-           * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
+        * After selecting the desired partners and defined all other options, system sends out the requests and navigates use to the previous page where the system displays the following:
+            * New section appears in corresponding assignment page, below the "Teostajad" list: Päringud välistele partneritele (Requests to External Partners)
+            * Selected partners are displayed on the corresponding assignment page (e.g. Tõlkimine) with the following columns: Institutsiooni nimi, either Reageerimise aeg(reaction time) or Päringu tähtaeg (Request deadline) Staatus (possible statuses: Päringule vastatud (Responded to request), Aegunud (Expired), Keeldutud (Declined), Ootel (Pending), Aksepteeritud(accepted))
+            * Following notification email is sent out all the partners:
+               1. New request is received: 
+                   * Message reference: 18
+                   * Title: "Uus tõlketellimuse päring"
+                   * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
 
  
 
@@ -134,12 +131,11 @@ Public institutions TV provides a functionality to send translation order reques
     * Each Partner is listed with respective statuses, based on their response.
     * TPM can click on the partner name to expand the additional details:
         * Comments/notes from the external partner (Also comment added in case of the partner declined the request)
-        * Maht defined by the external partner
+        * Contact details, etc
     * User can now select which partner will work on the order by selecting one of the partners. User can select only that partner who accepted the order.
-        * TPM will do the selection and click new button: Edasta tellimus.
+        * TPM will click on the partner name, in modal where comments from the partners are displayed, is also a button: "Aksepteeri päring ja jaga tellimust" (Accept the response and share the order). 
         * Once the selection is made and the order is sent out, Päring flow will stop here.
-            * The section where the list of partners are displayed, is minimized (can be expanded to see the previous details)
-            * Teostajad section is displayed and who ever was the Vendor proposed by the Partner, will be listed on this section.
+            * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor,
         * Notification email is sent to External Partner PM:
             * 1. PM registers the project:
                 * Message reference: 11
@@ -159,8 +155,9 @@ Public institutions TV provides a functionality to send translation order reques
             * Option to add translated files
             * TPM now can assign the order to Vendor 
 
-* External partner TPM can navigate to Tõlkimine, Toimetamine and other pages (except Ülevaatus, because this is only available for the Requestor)
+* External partner TPM can navigate to Tõlkimine, Toimetamine and other pages if accepted and shared within the Request.(except Ülevaatus, because this is only available for the Requestor)
 * Only the Vendor who was assigned to the Order can access the Order and see the details. Other Vendors cannot do that.
+* The institution who is not the owner of the initial order but is the external partner, must not see the list of External partners within the Order. Additionally, External partners must not be able to create their own requests within the project that was shared with them.
 * Once order is translated and all required steps are finished (e.g.Tõlkimine marked as Done, Toimetamine marked as Done) then respective notification is sent also to Requestor TPM:
     * 1. Project is ready to be reviewed by the client (all the sub-projects of a project have been completed OR the project has been corrected): 
            * Message reference: 12
