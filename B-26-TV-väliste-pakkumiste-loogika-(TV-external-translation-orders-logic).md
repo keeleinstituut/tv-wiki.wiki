@@ -23,7 +23,7 @@ Public institutions TV provides a functionality to send translation order reques
         * Clicking on the "Koosta päring" button will display the following functionality:
             * Informative text: "Vali partnerid, kellele tahad saata päringu"
             * List of Partners user can select to share the request with.
-                * The list contains representatives from other institutions
+                * The list contains the list of institutions that are marked as partners in External Partners(Välised Partnerid) page.
                 * TPM can select one or multiple partners
                 * Following columns are displayed for the Partners list: Asutuse nimi (Name of the institution, Mail(Institution email)
                 * TPM can reorder selected partners
