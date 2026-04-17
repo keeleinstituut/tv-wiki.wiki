@@ -70,7 +70,7 @@ Public institutions TV provides a functionality to send translation order reques
             * Tellija (Requestor name (institution name))
             * Mail (Requestor contact email (TPM email))
             * Tüüp (Order type (Tõlkimine, suuline tõlkimine, Toimetamine, etc))
-            * Keelesuunad (Language pair)
+            * Keelesuunad (Language pair or language in case of verbal translation)
             * Staatus (Request status)
             * Päringu tähtaeg (request deadline or reaction time)
 
@@ -94,7 +94,6 @@ Public institutions TV provides a functionality to send translation order reques
                     * Lähtefailid (if shared)
                     * Maht
                 * Päringule vastamine (Responding to the request)
-                    * Vendor dropdown (Mandatory for accepting the order)
                     * Maht (If not filled in, requestor will automatically use the proposed maht)
                     * Comments
                     * From this page user can do the following:
@@ -132,13 +131,12 @@ Public institutions TV provides a functionality to send translation order reques
 * Assignment(e.g. Tõlkimine) page displays the following:
     * Each Partner is listed with respective statuses, based on their response.
     * TPM can click on the partner name to expand the additional details:
-        * Vendor name is listed
         * Comments/notes from the external partner (Also comment added in case of the partner declined the request)
         * Maht defined by the external partner
     * User can now select which partner will work on the order by selecting one of the partners. User can select only that partner who accepted the order.
         * TPM will do the selection and click new button: Edasta tellimus.
         * Once the selection is made and the order is sent out, Päring flow will stop here.
-            * The section where the list of partners are displayed, is minimised (can be expanded to see the previous details)
+            * The section where the list of partners are displayed, is minimized (can be expanded to see the previous details)
             * Teostajad section is displayed and who ever was the Vendor proposed by the Partner, will be listed on this section.
         * Notification email is sent to External Partner PM:
             * 1. PM registers the project:
@@ -149,7 +147,6 @@ Public institutions TV provides a functionality to send translation order reques
 ### User flow - External partner order management
 * Preconditions: Request was accepted by external partner and Requestor has assigned the order to external partner
 * External partner TPM receives the notification email:"Tellimus registreeritud"
-* Important is that the system will now automatically assign the proposed Vendor to the sub-order assignment in External Partner institution.
 * External partner TPM logs to TV instance and navigates to Tellimused>Specific order
     * External Partner TPM can now see the order there
     * External partner TPM expands the sub-order and lands on the Üldinfo page.
@@ -158,6 +155,7 @@ Public institutions TV provides a functionality to send translation order reques
                 * In case of Verbal translation order: Algusaeg, Kestus, translation type: Kontakttõlge/Kaugtõlge and respectively Asukoht/Link.
             * Lähtefailid (files) but no option to add additional input files.
             * Option to add translated files
+            * TPM now can assign the order to Vendor 
 
 * External partner TPM can navigate to Tõlkimine, Toimetamine and other pages (except Ülevaatus, because this is only available for the Requestor)
 * Only the Vendor who was assigned to the Order can access the Order and see the details. Other Vendors cannot do that.
