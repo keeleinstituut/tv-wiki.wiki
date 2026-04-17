@@ -32,8 +32,8 @@ Each public institution can define which other institution is their partner. In 
 * When clicking on the menu item, system will display the following page:
     * Title: Välised Partnerid
         * "?" 
-    * List of already selected partners. Similar to the list of Teostajate andmebaas but with the following columns: Asutuse nimi, Meil, Telefoninumber, button "Vaata hinnakirja"
-    * Button "Vaata hinnakirja" will lead the user to external partner detail page where they are presented the following functionality:
+    * List of already selected partners. Similar to the list of Teostajate andmebaas but with the following columns: Asutuse nimi, Meil, Telefoninumber, button "Vaata"
+    * Button "Vaata" will lead the user to external partner detail page where they are presented the following functionality:
         * External partner details: Asutuse nimi, Meil, Telefoninumber. Taken from the external partner institution, cannot be modified. 
         * Analüüsipõhine soodustus (for CAT analysis)
         * Hinnakiri (price list) - similar price list as we have for Vendors at the moment.
