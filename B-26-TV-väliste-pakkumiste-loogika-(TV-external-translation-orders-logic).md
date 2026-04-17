@@ -73,6 +73,8 @@ Public institutions TV provides a functionality to send translation order reques
             * Keelesuunad (Language pair or language in case of verbal translation)
             * Staatus (Request status)
             * Päringu tähtaeg (request deadline or reaction time)
+                * If tähtaeg is set then we we just show the date and time
+                * If reaction time is set then the system calculates the date and time based on the time when the request was sent out and what is the reaction time set. (e.g. Request was sent out 15.04.2026 13.00 and reaction time is set to 60 min then Tähtaeg= 15.04.2026 14.00)
 
         * User opens newly created request and system navigates user to selected Päring page:
             * Päringu detailid (Request details)
