@@ -25,7 +25,7 @@ Public institutions TV provides a functionality to send translation order reques
             * List of Partners user can select from:
                 * The list contains the list of institutions that are marked as partners in External Partners(Välised Partnerid) page.
                 * TPM can select one or multiple partners
-                * Following columns are displayed for the Partners list: Asutuse nimi (Name of the institution, Mail(Institution email)
+                * Following columns are displayed for the Partners list: Asutuse nimi (Name of the institution, Mail(Institution email, Maksumus (price))
                 * TPM can reorder selected partners
                 * TPM can remove selected partners
                 * TPM can select sending out the order in cascade mode. If not selected then request will be sent out to every partner selected.
@@ -36,6 +36,9 @@ Public institutions TV provides a functionality to send translation order reques
                     * If Cascade mode is not selected then user can define the deadline (Päringu tähtaeg) for the request in date/time format.
             * Erijuhised päringu kohta - Option to describe Request special instructions (textbox)
             * Option to choose whether Order files are included with the request or not.
+            * Option to upload files to include with the request. Uploaded files will be listed on the same page. 
+            * Option to set if the Price is included or not within the request. If price is included in Request then it is calculated automatically based on the external partner prices. If not included then non of the partners will be sent the price. By default, price included.(This is because sometimes the requestor wants to just ask for the price)
+            * Option to set Maht/Price for everyone. Same "Maht" as we have for Orders. If defined then overrides the price/maht for every partner. 
             
 
         * After selecting the desired partners and defined all other options, system sends out the requests and navigates use to the previous page where the system displays the following:
