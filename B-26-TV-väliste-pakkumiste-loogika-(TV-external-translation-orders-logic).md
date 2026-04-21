@@ -61,7 +61,7 @@ task tab(s):  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
            * Message reference: 18
            * Title: "Uus tõlketellimuse päring"
            * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
-* External vendor institution logs in to their instance and has permissions to see and respond the requests (permission: "Päringutele vastamine" is enabled)
+* External vendor institution logs in to their instance and has permissions to see and respond the requests (privileges: "Päringute vaatamine" and "Päringutele vastamine" are enabled)
 * User navigates to Tellimused sub page called "Päringud" (requests)
     * User is presented Päringud page containing the following:
         * Title: Päringud with tooltip "?" enabling user to learn about the page
