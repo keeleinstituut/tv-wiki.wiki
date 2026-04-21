@@ -39,8 +39,8 @@ task tab(s):  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
             * "Erijuhised päringu kohta" - Option to describe Request special instructions (textbox)
             * Option to choose whether Order files are included with the request or not.
             * Option to upload files to include with the request. Uploaded files will be listed on the same page. 
-            * Option to set if the Price is included or not within the request. If price is included in request then it is calculated automatically based on the external vendors prices. If not included then non of the vendors will be sent the price. By default, price included.(This is because sometimes the requestor wants to just ask for the price)
-            * Option to set Maht/Price for everyone. Same "Maht" as we have for Orders. If defined then overrides the price/maht for every vendor. 
+            * Option to set if the Price and volume are included or not within the request. If price and volume are included in request then it is calculated automatically based on the external vendors prices. If not included then non of the vendors will be sent the price. By default, price included.
+            * Option to set Maht or Price for everyone. Same "Maht" as we have for Orders. If defined then overrides the price/maht for every vendor. 
             
 
         * After selecting the desired vendor institutions and defining all other details, system sends out the requests and navigates the TPM user to the previous page where the system displays the following:
@@ -98,7 +98,7 @@ task tab(s):  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
                     * Lähtefailid (if shared)
                     * Maht
                 * Päringule vastamine (Responding to the request)
-                    * Maht (If not filled in, requestor will automatically use the proposed maht)
+                    * Price - optional field to provide price for the order
                     * Comments (text field)
                     * From this page vendor user can do the following:
                         * User can decline the request. Status is set to declined(Keeldutud) after selecting this option. Here stops the flow for the institution.
