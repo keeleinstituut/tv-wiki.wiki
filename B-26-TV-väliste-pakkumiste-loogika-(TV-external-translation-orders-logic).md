@@ -19,6 +19,7 @@ https://github.com/keeleinstituut/tv-wiki/wiki/2.-Klassifikaatorid,-baasfunktsio
 * System displays the order sub-page containing the following sub-pages:"Üldinfo" and its "Assignment(s) " (ülesanne) a sub-project's
 task tab(s):  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
 * Navigate to assignment page - Tõlkimine or Toimetamine etc
+* If TPM wants to ask quote for the whole project then they must send request(päring) for each assignment separately.
     * Assignment page contains the exact functionality as is but additionally, there is a new button "Koosta päring" , next to existing "Lisa andmebaasist" button.
         * "Koosta päring" button is available for clicking only if there are no Vendors assigned to this assignment. 
         * "Koosta päring" button is available for clicking only if user has "Päringute haldamine" privilege.
@@ -160,7 +161,7 @@ task tab(s):  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
             * Option to upload translated files
             * TPM now can assign the order to Vendor 
 
-* External vendor TPM can navigate to Ülesanded, Tõlkimine, Toimetamine and other pages if accepted and shared within the Request.(except Ülevaatus, because this is only available for the Requestor OR depending on the workflow type settings used to create the order)
+* External vendor TPM can navigate to Ülesanded, Tõlkimine, Toimetamine and other assignment pages, depending on which assignments were shared by the public institution.(except Ülevaatus, because this is only available for the Requestor OR depending on the workflow type settings used to create the order).
 * Only the Vendor who was assigned to the Order can access the Order and see the details. Other Vendors cannot do that.
 * The institution who is not the owner of the initial order but is the external vendor, must not see the list of External vendors within the Order. Additionally, External vendors must not be able to create their own requests within the project that was shared with them.
 * Once order is completed and all required steps/assignments (ülesanded) are finished (e.g.Tõlkimine marked as Teostatud (done), Toimetamine marked as Teostatud (done)) then respective notification is sent also to Requestor TPM:
