@@ -61,6 +61,6 @@ Each public institution can define which other institution is their partner. In 
 
 ## Privileges
 * Väliste partnerite vaatamine - allows to access the page but not modify anything
-* Väliste partnerite manageerimine - allows to add/remove partners, allows to define the price list, allows to define "Analüüsipõhine soodustsus)
+* Väliste partnerite haldamine - allows to add/remove partners, allows to define the price list, allows to define "Analüüsipõhine soodustsus)
 
 
