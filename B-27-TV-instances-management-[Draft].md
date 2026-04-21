@@ -56,6 +56,12 @@ Functionality that is available in Private sector instance
 * Tõlketellimuse vastuvõtmine
 * Vabade tõlketellimuste vaatamine
 
+New privileges that will be also available in private instance:
+* Asutuse hinnakirja vaatamine - allows to see Tehnilised sätted page, therefore also the pricing list
+* Asutuse hinnakirja muutmine - allows to modify Tehnilised sätted page, therefore also the pricing list
+* Päringute vaatamine - allows user to see requests
+* Päringutele vastamine - allows user to respond the requests
+
 
 Now available:
 * Asutuse audit logi sätete muutmine
@@ -66,3 +72,9 @@ Now available:
 * Asutuse üksuste lisamine
 * Tellija vahetamine
 * Tellimuse lisamine
+
+New privileges that will not be available in private instance:
+* Päringute haldamine - allows Public instance user to create and manage requests
+* Väliste teostajate vaatamine - allows Public instance user to see the list of external vendors
+* Väliste teostajate haldamine - allows Public instance user to add, remove, modify external partners and their languages, skills prices.
+
