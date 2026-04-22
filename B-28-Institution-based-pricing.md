@@ -1,66 +1,69 @@
 # Introduction
-Previously all pricing was vendor based. Meaning that each vendor defined what are the language pairs and skills they support and what is the price per language pair and skill. It is no longer needed to define price per vendor. Vendor still needs to define the language pairs and skills but no pricing. Pricing will be defined on the institution level the same way - per language pair and skill. 
 
-In addition to institution level pricing, each Public institution can define the pricing for their partner institutions. This is needed in case the public institution wants to outsource orders to external partners. In this case, the pricing is taken from the Partner Institution pricing list table. More about it below. 
 
-# Institution level pricing
-In order to introduce institution level pricing, we need new chapter under the Tehnilised Sätted page. New chapter will be called Hinnakiri with the following functionality:
+Previously all pricing was managed under the vendor's database (Teostajate andmebaas) under each vendor's main data. Meaning that each vendor has defined skills, language pairs and unit prices attached to them. It is no longer needed to define unit price per vendor inside vendor database. With the system change, each vendor still has to have skills and language pairs defined but not the pricelist(hinnakiri) and the CAT discount (Analüüsipõhine soodustus). Pricelist and CAT-discounts will be defined on the public institution instance level the same way: per language pair and skill. 
+
+In addition to public institution level pricing, each public institution can define the pricing for their external vendor institutions (Välised teostajad). This is needed in case the public institution wants to outsource orders to external vendors (to other public institutions or to vendor institutions). In this case, the pricing for automatic price calculation purposes is taken from the external vendor institution price list table. More about it below. 
+
+# Public institution level pricing
+In order to introduce public institution level pricing, we need new subsection under the main menu "Tehnilised Sätted" page. New subsection will be called "Hinnakirjad" with the following functionalities:
 * Button "+ Lisa keelesuund" which will open an overlay:
     * Title: Asutusele keelepaaride valimine
     * Description: Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi.
-    * Dropdowns: Lähtekeel and Sihtkeel (both mandatory to select)
-    * Filling in the languages, user can click next, which leads the user to the page where they can select skills:
-        * Title: "Asutusele oskuste valimine"
+    * Dropdowns: "Lähtekeel" and "Sihtkeel" (both mandatory to select)
+    * Filling in the languages (use the same language list order, as is under Lisa tellimus; where most popular languages are on top of the list), user can click "Edasi" (Next), which leads the user to the page where they can select skills:
+        * Title: "Asutusele oskuste määramine"
         * Description: "Määra asutusele oskused, millele soovid ühikuhinnad lisada."
-        * Lähtekeel (source langugage) and sihtkeel(ed) (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
-        * After selecting the desired skills, user can go next and system displays the page where they can define the prices per skills. 
+        * Lähtekeel (source language) and sihtkeel(ed) (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
+        * After selecting the desired skills, user can go next and system displays the page where they can define the unit prices for each skill selected. 
             * Title: Hinnakirja muutmine
-            * Description: Määra oskusele ühikupõhised hinnad. Juhul, kui mõnda arvestusühikut asutuse puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
-            * System displays table listing skills and units. (e.g. Tõlkimine: Tähemärk, Sõne, Lehekülg, Minut, Tund, Min task)
-            * Once user fills in the desired prices, they can save the pricing list, which will bring user back to Tehnilised sätted page, where they can see the language pairs, skills and prices listed.
+            * Description: "Määra oskusele ühikupõhised hinnad. Juhul, kui mõnda arvestusühikut asutuses ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
+            * System displays table listing skills and units. (e.g. Tõlkimine: Tähemärk, Sõna, Lehekülg, Minut, Tund, Min tasu)
+            * Once user fills in the unit prices, they can save the pricing list, which will bring user back to "Tehnilised sätted" language pairs, skills and prices listed under "Koondhinnakiri". 
 
 ## Privileges
-Prices can be added and modified only by user with the following privileges:
-* Asutuse hinnakirja vaatamine - allows to see Tehnilised sätted page, therefore also the pricing list
-* Asutuse hinnakirja muutmine - allows to modify Tehnilised sätted page, therefore also the pricing list
+Prices can be added, deleted and modified only by user with the following privileges:
+* Asutuse hinnakirja vaatamine - allows to see "Tehnilised sätted" page, therefore also the pricing list
+* Asutuse hinnakirja muutmine - allows to modify T"ehnilised sätted" page, therefore also the pricing list
 
 
-# Partner institution pricing
-Each public institution can define which other institution is their partner. In addition to that, each public institution can define the pricing list for their partner. So that if the public institution wants to outsource some work, the pricing for the partner institution is automatically taken from the partner institution pricing list.
+# Vendor institution pricing
+Each public institution can define which other institution (public institution or vendor institution) is their external vendor. In addition to that, each public institution can define the pricing list for each of their external vendors. So that if the public institution wants to outsource some work, the unit pricing info for the external vendor institution is automatically taken from the external vendor institution's pricing list.
 
-* Create new menu item called "Välised Partnerid", below Tehnilised Sätted.
-* When clicking on the menu item, system will display the following page:
-    * Title: Välised Partnerid
-        * "?" 
-    * List of already selected partners. Similar to the list of Teostajate andmebaas but with the following columns: Asutuse nimi, Meil, Telefoninumber, button "Vaata"
-    * Button "Vaata" will lead the user to external partner detail page where they are presented the following functionality:
-        * External partner details: Asutuse nimi, Meil, Telefoninumber. Taken from the external partner institution, cannot be modified. 
-        * Analüüsipõhine soodustus (for CAT analysis)
-        * Hinnakiri (price list) - similar price list as we have for Vendors at the moment.
-            * Title: Hinnakiri
-            * Button: "Lisa keelesuund" which will allow user to add more languages and skills, and define the pricing
+* Create new main menu item called "Välised teostajad", below "Teostajate andmebaas" menu.
+* Current vendor database menu item UI text is "Teostajate andmebaas", please rename this to "Teostajad". This makes the menu item "Teostajad" and "Välised teostajad" easier to differentiate.
+* When clicking on the menu item "Välised teostajad", system will display the following page:
+    * Title: "Väliste teostajate andmebaas"
+        * Tooltip "?" 
+    * List here external vendors added to this list. The list is similar to the list of "Teostajate andmebaas" but with the following columns: Asutuse nimi, Meiliaadress, Telefoninumber, button "Vaata"
+    * Button "Vaata" will open the external vendors detail page where user can see the following functionality:
+        * External vendor details: Asutuse nimi, Meiliaadress, Telefoninumber. This data is taken from the external vendor institution's "Asutuse sätted", and cannot be modified by public institution. 
+        * "Analüüsipõhine soodustus" (for CAT analysis)
+        * "Hinnakiri" (price list) - similar price list as we have for Vendors at the moment.
+            * Title: "Hinnakiri"
+            * Button: "+ Lisa keelesuund" which will allow user to add more languages and skills, and define the unit pricing for these.
             * Table with the following columns: Keelesuund, Asks, Tähemärk, Sõna, Lehekülg, Minut, Tund, Min tasu. (Buttons for editing and deleting the whole language, and skills from the language. 
-    * Button: "Lisa väliseid partnerid"
-        * Clicking on the button, system will display similar pop-up to when adding Vendors to the order.
-            * Title: Väliste partnerite valimine
-            * Description: Määra partner, kellele soovid pakkumisi saata ning nende hinnakiri.
-            * Page displays the list of all institutions with the following columns: Asutuse nimi (institution name), Meil (institution email), Telefoninumber (institution phone).
+    * Button: "Lisa väliseid teostajaid"
+        * Clicking on the button, the system will display a similar pop-up to when adding Vendors to the order.
+            * Title: "Väliste teostajate valimine"
+            * Description: Määra väline teostaja, kellele soovid päringuid ja tellimusi saata ning hinnakirja sisestada."
+            * Page displays the list of all public and vendor institutions with the following columns: Asutuse nimi (institution name), Meiliaadress (institution email), Telefoninumber (institution phone).
             * User can select one institution at the time. Once selected, user can press next and then is directed to the next page:
-                * Title: Partner asutusele keelepaaride valimine
-                * Description: Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi.
-                * Dropdowns: Lähtekeel and Sihtkeel (both mandatory to select)
+                * Title: "Väliste teostajate keelepaaride märamine"
+                * Description: "Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi."
+                * Dropdowns: "Lähtekeel" and "Sihtkeel" (both mandatory to select)
                 * Filling in the languages, user can click next, which leads the user to the page where they can select skills:
-                    * Title: "Partner asutusele oskuste valimine"
+                    * Title: "Välistele teostajatele oskuste määramine."
                     * Description: "Määra asutusele oskused, millele soovid ühikuhinnad lisada."
-                    * Lähtekeel (source langugage) and sihtkeel(ed) (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
-                    * After selecting the desired skills, user can go next and system displays the page where they can define the prices per skills. 
-                        * Title: Hinnakirja muutmine
-                        * Description: Määra oskusele ühikupõhised hinnad. Juhul, kui mõnda arvestusühikut asutuse puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
-                        * System displays table listing skills and units. (e.g. Tõlkimine: Tähemärk, Sõne, Lehekülg, Minut, Tund, Min task)
-                        * Once user fills in the desired prices, they can save the pricing list, which will bring user back to Välised partnerid page, where they can see All partners listed.
+                    * "Lähtekeel" (source langugage) and Sihtkeel(ed)" (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
+                    * After selecting the desired skills, user can go next and system displays the page where they can define the unit prices for each skill. 
+                        * Title: "Hinnakirja muutmine"
+                        * Description: "Määra oskusele ühikupõhised hinnad. Juhul, kui mõnda arvestusühikut asutuse puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli."
+                        * System displays table listing skills and units. (e.g. Tõlkimine: Tähemärk, Sõna, Lehekülg, Minut, Tund, Min task)
+                        * Once a user fills in the desired prices, they can save the price list, which will bring the user back to "Välised teostajad" main menu page, where they can see all vendors listed "Väliste teostajate andmebaas".
 
 ## Privileges
-* Väliste partnerite vaatamine - allows to access the page but not modify anything
-* Väliste partnerite haldamine - allows to add/remove partners, allows to define the price list, allows to define "Analüüsipõhine soodustsus)
+* "Väliste teostajate vaatamine" - allows to access the page but not modify anything
+* "Väliste teostajate haldamine" - allows to add/remove external vendors, allows to define the price list, allows to define "Analüüsipõhine soodustsus")
 
 
