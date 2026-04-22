@@ -5,13 +5,13 @@
 Only some **public institutions** assign projects exclusively to their internal in-house vendors (Teostajad); some public institutions assign to both internal in-house vendors and also to external vendors (other public institutions and language service companies); and some public institutions assign projects exclusively to external vendors (they don’t have in-house vendors). In order to accommodate the need to differentiate in-house vendor (a single private person) and external vendor (a team of one or more private persons) user types, new type of institution is added to Tõlkevärav: external vendor institution.
 In case of external vendors, there is a separate flow to assign projects to and request projects from the external vendors. Below are descriptions of the flow and details on how to assign projects to external vendors.
 
-**Terms:**
-TPM (Tõlkekorraldaja)   
-Tellimus (Project): also named "translation order", "order" and "translation project" in related documentation.   
-Alam-tellimus (Sub-project): a sub-project and its task(s) can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).    
-Task (Ülesanne): a sub-projects task can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).  
-Teostaja (Vendor): a in-house user that is added to vendor database (Teostajate andmebaas).   
-Väline teostaja (External vendor): another public institution OR external vendor institution with its own instance of Tõlkevärav; these institutions have their own in-house vendors (teostajad).
+**Terms:**   
+* TPM (Tõlkekorraldaja)   
+* Tellimus (Project): also named "translation order", "order" and "translation project" in related documentation.   
+* Alam-tellimus (Sub-project): a sub-project and its task(s) can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).    
+* Task (Ülesanne): a sub-projects task can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).  
+* Teostaja (Vendor): a in-house user that is added to vendor database (Teostajate andmebaas).   
+* Väline teostaja (External vendor): another public institution OR external vendor institution with its own instance of Tõlkevärav; these institutions have their own in-house vendors (teostajad).
 
 ## Project request (Tellimuse päring)
 
