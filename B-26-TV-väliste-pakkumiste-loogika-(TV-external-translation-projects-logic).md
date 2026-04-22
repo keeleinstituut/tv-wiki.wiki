@@ -7,7 +7,8 @@ In case of external vendors, there is a separate flow to assign projects to and 
 
 **Terms:**
 TPM (Tõlkekorraldaja)
-Tellimus (Project): also named "translation order", "order" and "translation project" in related documentation.
+Tellimus (Project): also named "translation order", "order" and "translation project" in related documentation. 
+
 Alam-tellimus (Sub-project): a sub-project and its task(s) can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).
 Task (Ülesanne): a sub-projects task can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).
 Teostaja (Vendor): a in-house user that is added to vendor database (Teostajate andmebaas).
