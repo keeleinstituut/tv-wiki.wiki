@@ -37,7 +37,7 @@ Public institutions TV provides a functionality to send translation project requ
                 * Vendors list includes these columns: "Organisatsiooni nimi" (Name of the institution), "Meil" (Institution email), "Maksumus" (Price)
                 * TPM can reorder/change the send out priority in the selected vendor list.
                 * TPM can remove selected vendors. 
-                * TPM can chose to send out the request in cascade mode. If this mode is not selected then request will be sent out to every vendor selected.
+                * TPM can choose to send out the request in cascade mode. If this mode is not selected then request will be sent out to every vendor selected.
                     * If cascade mode is selected then TPM can define the reaction time in minutes (15, 30, 60, 120, 180, 240).
                         * Reaction time counter starts as soon the request is sent out to external vendor.
                         * Reaction time counter stops as soon as any of the external vendor has accepted the request (päring).
@@ -52,7 +52,7 @@ Public institutions TV provides a functionality to send translation project requ
 
         * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
             * New section appears in corresponding task page, below the "Teostajad" list: "Päringud välistele teostajatele" (Requests to External Vendors)
-            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aksepteeritud" (Accepted))
+            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted))
             * Following notification email is sent out all the partners:
                1. New request is received: 
                    * Message reference: 18
@@ -72,7 +72,7 @@ Public institutions TV provides a functionality to send translation project requ
 * User navigates to "Tellimused" sub menue page called "Päringud" (requests)
     * User is presented "Päringud" page containing the following:
         * Title: "Päringud" with tooltip "?" enabling user to learn about the page.
-        * Filtering options based on the request statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aksepteeritud" (Accepted)
+        * Filtering options based on the request statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted)
         * Search field enabling user to search requests by Project ID, Requestor name, Project type, Request reply deadline
         * List of requests with following columns:
             * Tellimuse ID (Project ID)
@@ -145,7 +145,7 @@ Public institutions TV provides a functionality to send translation project requ
         * Comments/notes from the vendor (Also comment added in case of the vendor declined the request)
         * Vendor contact details (External vendor TPM name, email, phone), etc
     * User can now select which vendor will work on the Project by selecting one of them. User can select only that vendor who accepted the Project.
-        * TPM will click on the external vendor name, in modal where comments from the vendor are displayed, is also a button: "Määra teostaja ja kinnita päring tellimuseks" (Accept the request response and confirm the request as an Project). 
+        * TPM will click on the external vendor name, in modal where comments from the vendor are displayed, is also a button: "Määra teostaja ja vormista päring tellimuseks" (Accept the request response and confirm the request as an Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
             * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor
         * Notification email is sent to External vendor TPM:
