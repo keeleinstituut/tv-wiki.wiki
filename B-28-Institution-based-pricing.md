@@ -19,9 +19,9 @@ In order to introduce public institution level pricing, we need new subsection u
     * Filling in the languages (use the same language list order, as is under Lisa tellimus; where most popular languages are on top of the list), user can click "Edasi" (Next), which leads the user to the page where they can select skills:
         * Title: "Asutusele oskuste määramine"
         * Description: "Määra asutusele oskused, millele soovid ühikuhinnad lisada."
-        * Lähtekeel (source language) and sihtkeel(ed) (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
+        * "Lähtekeel" (source language) and "Sihtkeel(ed)" (target language(s)) are listed and skills are displayed below, where user can select the desired skills.
         * After selecting the desired skills, user can go next and system displays the page where they can define the unit prices for each skill selected. 
-            * Title: Hinnakirja muutmine
+            * Title: "Hinnakirja muutmine"
             * Description: "Määra oskusele ühikupõhised hinnad. Juhul, kui mõnda arvestusühikut asutuses ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli.
             * System displays table listing skills and units. (e.g. Tõlkimine: Tähemärk, Sõna, Lehekülg, Minut, Tund, Min tasu)
             * Once user fills in the unit prices, they can save the pricing list, which will bring user back to "Tehnilised sätted" language pairs, skills and prices listed under "Koondhinnakiri". 
@@ -29,7 +29,7 @@ In order to introduce public institution level pricing, we need new subsection u
 ## Privileges
 Prices can be added, deleted and modified only by user with the following privileges:
 * Asutuse hinnakirja vaatamine - allows to see "Tehnilised sätted" page, therefore also the pricing list
-* Asutuse hinnakirja muutmine - allows to modify T"ehnilised sätted" page, therefore also the pricing list
+* Asutuse hinnakirja muutmine - allows to modify "Tehnilised sätted" page, therefore also the pricing list
 
 
 # Vendor institution pricing
