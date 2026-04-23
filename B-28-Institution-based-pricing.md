@@ -13,8 +13,8 @@ In addition to public institution level pricing, each public institution can def
 # Public institution level pricing
 In order to introduce public institution level pricing, we need new subsection under the main menu "Tehnilised Sätted" page. New subsection will be called "Hinnakirjad" with the following functionalities:
 * Button "+ Lisa keelesuund" which will open an overlay:
-    * Title: Asutusele keelepaaride valimine
-    * Description: Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi.
+    * Title: "Asutusele keelepaaride valimine"
+    * Description: "Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele tuleb arvestada, et valitud keeltele saad sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühiku hinnad, siis tuleb iga keelepaar sisestada eraldi."
     * Dropdowns: "Lähtekeel" and "Sihtkeel" (both mandatory to select)
     * Filling in the languages (use the same language list order, as is under Lisa tellimus; where most popular languages are on top of the list), user can click "Edasi" (Next), which leads the user to the page where they can select skills:
         * Title: "Asutusele oskuste määramine"
