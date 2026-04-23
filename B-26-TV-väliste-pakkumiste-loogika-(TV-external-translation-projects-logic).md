@@ -2,7 +2,7 @@
 # Requesting projects from external vendors (Tellimuse päring välistelt teostajatelt)
 
 ## Introduction
-Only some **public institutions** assign projects exclusively to their internal in-house vendors (Teostajad); some public institutions assign to both internal in-house vendors and also to external vendors (other public institutions and language service companies); and some public institutions assign projects exclusively to external vendors (they don’t have in-house vendors). In order to accommodate the need to differentiate in-house vendor (a single private person) and external vendor (a team of one or more private persons) user types, new type of institution is added to Tõlkevärav: external vendor institution.
+Only some **public institutions** assign projects exclusively to their internal in-house vendors (Teostajad); some public institutions assign to both internal in-house vendors and also to external vendors (other public institutions and language service companies); and some public institutions assign projects exclusively to external vendors (they don’t have in-house vendors). In order to accommodate the need to differentiate in-house vendor (a single private person) and external vendor (a team of one or more private persons) user types, new type of institution is added to Tõlkevärav: **external vendor institution**.
 In case of external vendors, there is a separate flow to assign projects to and request projects from the external vendors. Below are descriptions of the flow and details on how to assign projects to external vendors.
 
 **Terms:**   
@@ -10,71 +10,70 @@ In case of external vendors, there is a separate flow to assign projects to and 
 * Tellimus (Project): also named "translation order", "order" and "translation project" in related documentation.   
 * Alam-tellimus (Sub-project): a sub-project and its task(s) can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).    
 * Task (Ülesanne): a sub-projects task can be assigned to in-house vendors (teostaja) and/or to external vendor (väline teostaja).  
-* Teostaja (Vendor): a in-house user that is added to vendor database (Teostajate andmebaas).   
+* Teostaja (Vendor): a in-house user that is added to an institutions vendor database (Teostajate andmebaas).   
 * Väline teostaja (External vendor): another public institution OR external vendor institution with its own instance of Tõlkevärav; these institutions have their own in-house vendors (teostajad).
 
 ## Project request (Tellimuse päring)
 
 ### Description
-Public institutions TV provides a functionality to send translation project request to external vendor institutions and other public institutions. The ones who receives the project request can either accept the project or decline it. On agreement, the actual project will be shared with them, which enables the external institution to see the details of the project, access TMs, manage the project (assign vendors; download-upload files; translate, edit, deliver the project; etc all project related activities). Once the project is completed by the assigned institution (sub-project status is "Teostatud"), project is also updated on the original requestor (public institution instance) side. 
+Public institutions TV provides a functionality to send translation project request to external vendor institutions and other public institutions. The institutions who receives the project request can either accept the project or decline it. On agreement, the actual project will be shared with them, which enables the external institution to see the details of the project, access TMs, manage the project (assign vendors; download-upload files; translate, edit, deliver the project; etc all project related activities). Once the project is completed by the assigned institution (sub-project status is "Teostatud"), project is also updated on the original requestor (public institution instance) side. 
 
 ### User flow: sending out new request (päring)
-* Precondition: both public institution and external vendor institution have their own TV institution.
+* Precondition: both public institution and external vendor institution have their own TV institution instance.
 
-* Create new translation project that contains one or multiple sub-projects and its task(s). Sub-project tasks are dependant on the workflow type (Tellimuse tüüp): https://github.com/keeleinstituut/tv-wiki/wiki/2.-Klassifikaatorid,-baasfunktsionaalsus-(Klassifikaatorite-haldus-ja-k%C3%B5ige-vajalikumaid-klassifikaatorid)#14-project-type-tellimuse-t%C3%BC%C3%BCp) e.g. tõlkimine, toimetamine, ülevaatus)
+* Create new translation project that contains one or multiple sub-projects and its task(s). Sub-project tasks are dependant on the project workflow type (Tellimuse tüüp): https://github.com/keeleinstituut/tv-wiki/wiki/2.-Klassifikaatorid,-baasfunktsionaalsus-(Klassifikaatorite-haldus-ja-k%C3%B5ige-vajalikumaid-klassifikaatorid)#14-project-type-tellimuse-t%C3%BC%C3%BCp) e.g. tõlkimine, toimetamine, ülevaatus)
 * As a TPM, navigate to translation project page and open its sub-project
-* System displays the sub-projects page containing the following task tabs: "Üldinfo" and one or more "Task(s)" (Ülesanne). A sub-project's
-task tabs can look like this:  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
-* Navigate to the first task page: Tõlkimine or Toimetamine etc.
-* If TPM wants to ask quote for the whole project then they must send request (päring) for each task separately.
+* System displays the sub-projects page containing the following task tabs: "Üldinfo" (General info) and one or more "Task(s)" (Ülesanne). A sub-project's task tabs can look like this: "Üldinfo", "Tõlkimine", "Toimetamine", "Ülevaatus" etc.
+* Navigate to the first task page: "Tõlkimine" or "Toimetamine" etc.
+* If TPM wants to ask quote for the whole project (all sub-projects and its tasks) then they must send request (päring) for each task separately.
     * Task page contains the exact functionality as is but additionally, there is a new button "Koosta päring", next to existing "Lisa andmebaasist" button.
         * "Koosta päring" button is available for clicking only if there are no in-house vendors assigned to this task. 
         * "Koosta päring" button is available for clicking only if user has "Päringute haldamine" privilege.
         * Clicking on the "Koosta päring" button will display the following functionality:
-            * Informative text: "Vali teostajad, kellele soovid päringu saata."
-            * List of vendors (teostajad) a TPM can select from:
+            * Informative text: "Vali välised teostajad, kellele soovid päringu saata."
+            * List of vendors (Välised teostajad) a TPM can select from:
                 * The list contains the list of all institutions that are marked as vendors in External Vendors (Välised teostajad) page.
                 * TPM can select one or multiple vendors from the list.
                 * Vendors list includes these columns: "Organisatsiooni nimi" (Name of the institution), "Meil" (Institution email), "Maksumus" (Price)
-                * TPM can reorder/change the priority in the selected vendor list.
+                * TPM can reorder/change the send out priority in the selected vendor list.
                 * TPM can remove selected vendors. 
                 * TPM can chose to send out the request in cascade mode. If this mode is not selected then request will be sent out to every vendor selected.
-                    * If cascade mode is selected then TPM user can define the reaction time in minutes (15, 30, 60, 120, 180, 240).
-                        * Reaction time counter starts as soon the request is sent out to vendor institution.
-                        * Reaction time counter stops as soon as any of the vendor institution has accepted the request (päring).
+                    * If cascade mode is selected then TPM can define the reaction time in minutes (15, 30, 60, 120, 180, 240).
+                        * Reaction time counter starts as soon the request is sent out to external vendor.
+                        * Reaction time counter stops as soon as any of the external vendor has accepted the request (päring).
                         * Reaction time counter restarts when the request is declined or is overdue. In this case, the request is sent to the next vendor institution in the list.
-                    * If cascade mode is not selected then TPM user can define the request response deadline manually ("Päringule vastamise tähtaeg") in date/time format. This field can be left empty (no deadline is set).
-            * "Erijuhised päringu kohta" -  option to describe the project request special instructions (textbox). 
-            * Option to choose whether project files are included with the request or not.
+                    * If cascade mode is not selected then TPM can define the request response deadline manually ("Päringule vastamise tähtaeg") in date/time format. This field can be left empty (no deadline is set).
+            * "Erijuhised päringu kohta" -TPM has option to describe the project request special instructions (textbox for max 1800 characters). 
+            * Option to choose whether project files are included(shared) with the request or not.
             * Option to upload files to include with the request. Uploaded files will be listed on the same page. 
-            * Option to set if the price and volume are included or not within the request. If price and volume are included in request and inserted by the TPM, then it is calculated automatically based on the external vendors unit prices. If not included, then non of the vendors will be sent the price. By default, price included.
+            * Option to set if the price and volume are included or not within the request. If price and volume are included in request and the value is inserted by the TPM, then it is calculated automatically based on the external vendors unit prices. If not included, then non of the vendors will be sent the price with calculation. By default, the price is included.
             * Option to set "Maht" or "Price" for everyone. Same "Maht" as we have for projects (Tellimused). If defined then overrides the price/maht for every vendor. 
             
 
-        * After selecting the desired vendor institutions and defining all other details, system sends out the requests and navigates the TPM user to the previous page where the system displays the following:
+        * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
             * New section appears in corresponding task page, below the "Teostajad" list: "Päringud välistele teostajatele" (Requests to External Vendors)
-            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: Päringule vastatud (Responded to request), Aegunud (Expired), Keeldutud (Declined), Ootel (Pending), Aksepteeritud(Accepted))
+            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aksepteeritud" (Accepted))
             * Following notification email is sent out all the partners:
                1. New request is received: 
                    * Message reference: 18
                    * Title: "Uus tõlketellimuse päring"
-                   * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
+                   * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}. Vastamiseks tuleb logida Tõlkeväravasse."
 
  
 
 ### User flow - Receiving request (Päring)
-* Precondition: Project request is created and sent out to vendor institutions
+* Precondition: Project request is created and sent out to external vendors.
 * Email notification is sent to external vendor institution email:
     * 1. New request is received: 
            * Message reference: 18
            * Title: "Uus tõlketellimuse päring"
-           * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}”
-* External vendor institution logs in to their instance and has permissions to see and respond the requests (privileges: "Päringute vaatamine" and "Päringutele vastamine" are enabled)
-* User navigates to Tellimused sub page called "Päringud" (requests)
-    * User is presented Päringud page containing the following:
-        * Title: Päringud with tooltip "?" enabling user to learn about the page
-        * Filtering options based on the request statuses: Päringule vastatud (Responded to request), Aegunud (Expired), Keeldutud (Declined), Ootel (Pending), Aksepteeritud (Accepted)
-        * Search field enabling user to search requests
+           * Message: "Teile on saadetud uus tõlketellimuse päring nr ${projectID}. Vastamiseks tuleb logida Tõlkeväravasse."
+* External vendor institution user logs in to their instance and has permissions to see and respond the requests (privileges: "Päringute vaatamine" and "Päringutele vastamine" are enabled).
+* User navigates to "Tellimused" sub menue page called "Päringud" (requests)
+    * User is presented "Päringud" page containing the following:
+        * Title: "Päringud" with tooltip "?" enabling user to learn about the page.
+        * Filtering options based on the request statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aksepteeritud" (Accepted)
+        * Search field enabling user to search requests by Project ID, Requestor name, Project type, Request reply deadline
         * List of requests with following columns:
             * Tellimuse ID (Project ID)
             * Tellija (Requestor name (institution name))
@@ -83,96 +82,96 @@ task tabs can look like this:  Üldinfo, Tõlkimine, Toimetamine, Ülevaatus
             * Keelesuunad (Language pair or language in case of verbal translation)
             * Staatus (Request status)
             * Päringule vastamise tähtaeg (request reply deadline)
-                * If Päringule vastamise tähtaeg is set then we we just show the date and time
-                * If reaction time is set then the system calculates the date and time based on the time when the request was sent out and what is the reaction time set. (e.g. Request was sent out 15.04.2026 13.00 and reaction time is set to 60 min then Päringule vastamise tähtaeg = 15.04.2026 14.00)
+                * If "Päringule vastamise tähtaeg" is set then we we just show the date and time
+                * If reaction time is set then the system calculates the date and time based on the time when the request was sent out and what is the reaction time set. (e.g. Request was sent out 15.04.2026 13.00 and reaction time is set to 60 min then "Päringule vastamise tähtaeg" = 15.04.2026 14.00)
 
         * User opens newly created request and system navigates user to selected Päring page:
             * Päringu detailid (Request details)
                 * Päringu andmed (Requestor information)
                     * Nimi (Requestor name)
-                    * Asutus: institution name
+                    * Asutus (institution name)
                     * Meil (institution email)
                     * Telefon (institution phone nr)
-                    * Päringu erijuhised (Request special instructions)
+                    * Erijuhised päringu kohta (Request special instructions)
                     * Päringule vastamise tähtaeg (Deadline)
                 * Tellimuse andmed (Project information)
                     * Tellimuse ID (Project ID)
                     * Tellimuse tüüp (Project type)
                     * Valdkond
                     * Tähtaeg
-                        * In case of interpreting service: Algusaeg and Kestus; and  "Tellimuse viis" (Type): (Kaugtõlge/Kontakttõlge and Address/Link)
+                        * In case of interpreting service: "Algusaeg" and "Kestus"; and "Tellimuse viis" (Type): (Kaugtõlge/Kontakttõlge and Address/Link)
                     * Lähtekeel
                     * Sihtkeel
                     * Lähtefailid (if shared)
                     * Maht
                 * Päringule vastamine (Responding to the request)
                     * Price - optional field to provide price for the Project
-                    * Comments (text field)
+                    * Comments (text field for inserting comments for the requestor)
                     * From this page vendor user can do the following:
-                        * User can decline the request. Status is set to declined(Keeldutud) after selecting this option. Here stops the flow for the institution.
+                        * User can decline the request. Status is set to "Keeldutud" (declined) after selecting this option. Here stops the flow for the institution. 
                             * Confirmation window is presented to user where user must add a comment before they can decline the request.
-                            * Once this happens, External Partner no longer can edit/react/respond to the Request. Additionally, any of the shared files are no longer available for the External Partner. Basically, Request is now closed for the external Vendor.
-                            * Respective notification email is sent to Requestor(see email example below) 
-                        * If user fails to react to request within the reaction time then the request is automatically set to expired (Aegunud)
-                            * Once this happens, External Vendor no longer can edit/react/respond to the Project request. Additionally, any of the shared files are no longer available for the External Vendor. Basically, Request is now closed for the external Vendor.
-                            * Respective notification email is sent to Requestor(see email example below) 
+                            * Once this happens, External Partner no longer can edit/react/respond to the Request. Additionally, any of the shared files are no longer available for the External Partner. Basically, Request is now closed for the external vendor.
+                            * Respective notification email is sent to Requestor (see email example below) .
+                        * If user fails to react to request within the reaction time then the request is automatically set to "Aegunud" (expired)
+                            * Once this happens, external vendor no longer can edit/react/respond to the project request. Additionally, any of the shared files are no longer available for the external vendor. Basically, Request is now closed for the external vendor.
+                            * Respective notification email is sent to the requestor (see email example below). 
                         * If user accepts the request then corresponding trigger is sent to requestor. 
                             * Additionally, informative message is shown to user: "Päring on vastu võetud ja edastatud tellijale ülevaatamiseks."
-                            * Respective notification email is sent to Requestor(see email example below) 
+                            * Respective notification email is sent to the requestor (see email example below). 
   
 
 ### User flow - Managing request responses
 * Precondition: Request is created, sent out to external vendors and there are multiple responses from the external vendors.
-* Respective email messages are sent to TPM who owns the Request:
+* Respective email messages are sent to TPM who owns the Request (tõlkekorraldaja):
     * 1. Request accepted: 
            * Message reference: 19
            * Title: "Tõlketellimuse päring vastu võetud"
-           * Message: "Tõlketellimuse päring ${projectID} vastu võetud”
+           * Message: "Tõlketellimuse päring nr ${projectID} on vastu võetud.”
 
        1. Request declined: 
            * Message reference: 20
            * Title: "Tõlketellimuse päringust keelduti"
-           * Message: "Tõlketellimuse päringust ${projectID} keelduti (kasutaja ${Vendor name ID}”
+           * Message: "Tõlketellimuse päringust nr ${projectID} keelduti (kasutaja ${Vendor name ID}).”
 
        1. Request expired: 
            * Message reference: 21
            * Title: "Tõlketellimuse päring aegus"
-           * Message: "Tõlketellimuse päring ${projectID} aegus”
+           * Message: "Tõlketellimuse päring nr ${projectID} aegus.”
 
-* TPM logs in to the institution and navigates to Tellimused>Specific Project>Sub-project>Specific task
+* TPM logs in to the institution and navigates to Tellimused/Projects>Specific Project>Sub-project>Specific task
 * Task (e.g. Tõlkimine) page displays the following:
     * Each Vendor is listed with respective statuses, based on their response.
     * TPM can click on the vendor name to expand the additional details:
         * Comments/notes from the vendor (Also comment added in case of the vendor declined the request)
-        * Contact details, etc
-    * User can now select which vendor will work on the Project by selecting one of the . User can select only that vendor who accepted the Project.
-        * TPM will click on the external vendor name, in modal where comments from the partners are displayed, is also a button: "Määra teostaja ja kinnita päring" (Accept the request response and confirm the request as an Project). 
+        * Vendor contact details (External vendor TPM name, email, phone), etc
+    * User can now select which vendor will work on the Project by selecting one of them. User can select only that vendor who accepted the Project.
+        * TPM will click on the external vendor name, in modal where comments from the vendor are displayed, is also a button: "Määra teostaja ja kinnita päring tellimuseks" (Accept the request response and confirm the request as an Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
-            * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor,
-        * Notification email is sent to External vendor PM:
-            * 1. PM registers the project:
+            * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor
+        * Notification email is sent to External vendor TPM:
+            * 1. TPM registers the project:
                 * Message reference: 11
                 * Title: "Tellimus registreeritud"
                 * Message:  "Tellimus nr ${projectID} on registreeritud.”
 
 ### User flow - External Vendor Project management
-* Preconditions: Request was accepted by external vendor and Requestor has assigned the Project to external vendor
-* External vendor TPM receives the notification email:"Tellimus registreeritud"
-* External vendor TPM logs to their TV instance and navigates to Tellimused>Specific Project
-    * External Vendor TPM can now see the Project there
+* Preconditions: Request was accepted by external vendor and requestor has assigned the project to external vendor
+* External vendor TPM receives the notification email: "Tellimus registreeritud"
+* External vendor TPM logs to their TV instance and navigates to Tellimused/Projects>Specific Project
+    * External Vendor TPM can now see the assigned project there
     * External Vendor TPM expands the sub-project and lands on the Üldinfo page.
         * System displays the same information as for regular projects:
-            * Tähtaeg(deadline) - Date and time
+            * Tähtaeg (deadline) - Date and time
                 * In case of interpreting Project: Algusaeg, Kestus, Tellimuse: Kontakttõlge/Kaugtõlge and respectively Asukoht/Link.
             * Lähtefailid (Source files) but no option to add additional input files.
-            * Option to upload translated files
-            * TPM now can assign the Project to Vendor 
+            * Option to upload translated files.
+            * TPM now can assign the Project to their own TV instance in-house vendor. 
 
-* External vendor TPM can navigate to Ülesanded, Tõlkimine, Toimetamine and other assignment pages, depending on which assignments were shared by the public institution.(except Ülevaatus, because this is only available for the Requestor OR depending on the workflow type settings used to create the Project).
-* Only the Vendor who was assigned to the Project can access the Project and see the details. Other Vendors cannot do that.
-* The institution who is not the owner of the initial Project but is the external vendor, must not see the list of External vendors within the Project. Additionally, External vendors must not be able to create their own requests within the project that was shared with them.
-* Once Project is completed and all required steps/assignments (ülesanded) are finished (e.g.Tõlkimine marked as Teostatud (done), Toimetamine marked as Teostatud (done)) then respective notification is sent also to Requestor TPM:
-    * 1. Project is ready to be reviewed by the client (all the sub-projects of a project have been completed OR the project has been corrected): 
+* External vendor TPM can navigate to "Tõlkimine", "Toimetamine" and other tasks pages, depending on which assignments were shared by the public institution (except "Ülevaatus", because this is only available for the Requestor TPM OR depending on the workflow type settings used to create the Project).
+* Only the vendor who was assigned to the project can access the project and see the details. Other vendors cannot do that.
+* The institution who is not the owner of the initial project but is the external vendor, must not see the list of external vendors within the project. Additionally, external vendors must not be able to create their own requests within the project that was shared with them.
+* Once a project is completed and all required tasks (ülesanded) are finished (e.g. Tõlkimine marked as Teostatud (done), Toimetamine marked as Teostatud (done)) then respective notification is sent also to requestor TPM:
+    * 1. Project is ready to be reviewed by the requestor (all the sub-projects of a project have been completed OR the project has been corrected): 
            * Message reference: 12
            * Title: "Tellimus ülevaatamiseks valmis"
            * Message: "Tellimus nr ${projectID} on ülevaatamiseks valmis.” 
