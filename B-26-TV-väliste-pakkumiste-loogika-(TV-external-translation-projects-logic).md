@@ -138,6 +138,11 @@ Public institutions TV provides a functionality to send translation project requ
            * Title: "Tõlketellimuse päring aegus"
            * Message: "Tõlketellimuse päring nr ${projectID} aegus.”
 
+       1. Request expired: 
+           * Message reference: 21
+           * Title: "Sinu pakkumus ei osutunud valituks"
+           * Message: "Tõlketellimuse pakkumus päringule ${projectID} ei osutunud valituks”
+
 * TPM logs in to the institution and navigates to Tellimused/Projects>Specific Project>Sub-project>Specific task
 * Task (e.g. Tõlkimine) page displays the following:
     * Each Vendor is listed with respective statuses, based on their response.
@@ -153,6 +158,11 @@ Public institutions TV provides a functionality to send translation project requ
                 * Message reference: 11
                 * Title: "Tellimus registreeritud"
                 * Message:  "Tellimus nr ${projectID} on registreeritud.”
+        * Notification email is sent out to all other External vendors who responded to the request but did not get picked for the order:
+            * 1. Request expired: 
+                * Message reference: 21
+                * Title: "Sinu pakkumus ei osutunud valituks"
+                * Message: "Tõlketellimuse pakkumus päringule ${projectID} ei osutunud valituks” 
 
 ### User flow - External Vendor Project management
 * Preconditions: Request was accepted by external vendor and requestor has assigned the project to external vendor
