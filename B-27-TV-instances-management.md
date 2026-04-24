@@ -69,7 +69,7 @@ New privileges that will be also available in private instance:
 * Päringutele vastamine - allows user to respond the requests
 
 
-Now available:
+Not available:
 * Asutuse audit logi sätete muutmine
 * Asutuse tõlkemälu eemaldamine
 * Asutuse tõlkemälu andmete muutmine
