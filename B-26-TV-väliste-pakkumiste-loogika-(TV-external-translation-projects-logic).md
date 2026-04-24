@@ -94,6 +94,8 @@ Public institutions TV provides a functionality to send translation project requ
                     * Telefon (institution phone nr)
                     * Erijuhised päringu kohta (Request special instructions)
                     * Päringule vastamise tähtaeg (Deadline)
+                    * Staatus (Status of the request)
+                    * Tellija kommentaar (non-editable text field where reason for not accepting the offer is displayed)
                 * Tellimuse andmed (Project information)
                     * Tellimuse ID (Project ID)
                     * Tellimuse tüüp (Project type)
@@ -138,10 +140,10 @@ Public institutions TV provides a functionality to send translation project requ
            * Title: "Tõlketellimuse päring aegus"
            * Message: "Tõlketellimuse päring nr ${projectID} aegus.”
 
-       1. Request expired: 
-           * Message reference: 21
+       1. If offer was not accepted:  
+           * Message reference: 2
            * Title: "Sinu pakkumus ei osutunud valituks"
-           * Message: "Tõlketellimuse pakkumus päringule ${projectID} ei osutunud valituks”
+           * Message: "Pakkumus nr ${projectID} ei osutunud valituks. Põhjus: ${cancellationComment}."
 
 * TPM logs in to the institution and navigates to Tellimused/Projects>Specific Project>Sub-project>Specific task
 * Task (e.g. Tõlkimine) page displays the following:
@@ -150,7 +152,10 @@ Public institutions TV provides a functionality to send translation project requ
         * Comments/notes from the vendor (Also comment added in case of the vendor declined the request)
         * Vendor contact details (External vendor TPM name, email, phone), etc
     * User can now select which vendor will work on the Project by selecting one of them. User can select only that vendor who accepted the Project.
-        * TPM will click on the external vendor name, in modal where comments from the vendor are displayed, is also a button: "Määra teostaja ja vormista päring tellimuseks" (Accept the request response and confirm the request as an Project). 
+        * TPM will click on the external vendor name, which will open up the list of vendors part of this request in modal view where comments from the vendors are displayed.
+            * Next to each vendor response filed, there is a pre-filled editable textbox field (${cancellationComment}) for TPM to describe the reason for not accepting the offer. This field fill be pre-filled with the following text: "Konkureeriva partneri pakkumus osutus valituks". This field cannot be left empty
+            * TPM must select one of the external vendors in order to proceed with the following: 
+            *  There is also a button: "Vormista päring tellimuseks" (Accept the request response and confirm the request as a Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
             * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor
         * Notification email is sent to External vendor TPM:
@@ -158,11 +163,11 @@ Public institutions TV provides a functionality to send translation project requ
                 * Message reference: 11
                 * Title: "Tellimus registreeritud"
                 * Message:  "Tellimus nr ${projectID} on registreeritud.”
-        * Notification email is sent out to all other External vendors who responded to the request but did not get picked for the order:
-            * 1. Request expired: 
-                * Message reference: 21
+        * Notification email is sent out to all other External vendors who **accepted** and **responded** to the request but did not get picked for the order:
+            * If offer was not accepted:  
+                * Message reference: 2
                 * Title: "Sinu pakkumus ei osutunud valituks"
-                * Message: "Tõlketellimuse pakkumus päringule ${projectID} ei osutunud valituks” 
+                * Message: "Pakkumus nr ${projectID} ei osutunud valituks. Põhjus: ${cancellationComment}."
 
 ### User flow - External Vendor Project management
 * Preconditions: Request was accepted by external vendor and requestor has assigned the project to external vendor
