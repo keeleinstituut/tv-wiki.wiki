@@ -1,7 +1,7 @@
 # Introduction
 
 
-Currently all pricing is managed under the vendor's database (Teostajate andmebaas) under each vendor's main data. Meaning that each vendor has defined skills, language pairs and unit prices attached to them. In addition to that, system will have institution based pricing. Pricelist will be defined on the public institution instance level per language pair and skill and CAT-discounts are defined without language and skills but on a public institution instance level. There will be an option in "Asutuse sätted" page to choose whether the system will use Institution based pricing or vendor based pricing. 
+Currently all pricing is managed under the vendor's database (Teostajate andmebaas) under each vendor's main data. Meaning that each vendor has defined skills, language pairs and unit prices attached to them. In addition to that, system will have institution based pricing. Pricelist will be defined on the public institution instance level per language pair and skill and CAT-discounts are defined without language and skills but on a public institution instance level. "There will be an option in "Asutuse sätted" page to choose whether the system will use Institution based pricing (global for all vendors) or vendor level based pricing (per each vendor)."
 
 In addition to public institution level pricing, each public institution can define the pricing for their external vendors (Välised teostajad). This is needed in case the public institution wants to outsource projects to external vendors (to other public institutions or to external vendor institutions). In this case, the pricing for automatic price calculation purposes is taken from the external vendor institution or other public institution price list table. More about it below. 
 
