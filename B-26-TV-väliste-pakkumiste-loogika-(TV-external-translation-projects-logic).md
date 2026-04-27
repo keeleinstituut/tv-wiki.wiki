@@ -50,7 +50,7 @@ Public institutions TV provides a functionality to send translation project requ
             * Option to set "Maht" or "Price" for everyone. Same "Maht" as we have for projects (Tellimused). If defined then overrides the price/maht for every vendor. 
             
 
-        * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
+        * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests after clicking "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
             * New section appears in corresponding task page, below the "Teostajad" list: "Päringud välistele teostajatele" (Requests to External Vendors)
             * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted))
             * Following notification email is sent out all the partners:
@@ -140,20 +140,15 @@ Public institutions TV provides a functionality to send translation project requ
            * Title: "Tõlketellimuse päring aegus"
            * Message: "Tõlketellimuse päring nr ${projectID} aegus.”
 
-       1. If offer was not accepted:  
-           * Message reference: 2
-           * Title: "Sinu pakkumus ei osutunud valituks"
-           * Message: "Pakkumus nr ${projectID} ei osutunud valituks. Põhjus: ${cancellationComment}."
-
 * TPM logs in to the institution and navigates to Tellimused/Projects>Specific Project>Sub-project>Specific task
 * Task (e.g. Tõlkimine) page displays the following:
     * Each Vendor is listed with respective statuses, based on their response.
-    * TPM can click on the vendor name to expand the additional details:
-        * Comments/notes from the vendor (Also comment added in case of the vendor declined the request)
+    * TPM can click on the external vendors list section to open up the "Vali välised teostajad, kellele soovid päringu saata." modal to see additional details:
+        * TPM cannot select new vendors to send the request again after the initial request is sent out.
+        * TPM can see the comments/notes from the vendor (Also comment added in case of the vendor declined the request)
         * Vendor contact details (External vendor TPM name, email, phone), etc
-    * User can now select which vendor will work on the Project by selecting one of them. User can select only that vendor who accepted the Project.
-        * TPM will click on the external vendor name, which will open up the list of vendors part of this request in modal view where comments from the vendors are displayed.
-            * Next to each vendor response filed, there is a pre-filled editable textbox field (${cancellationComment}) for TPM to describe the reason for not accepting the offer. This field fill be pre-filled with the following text: "Konkureeriva partneri pakkumus osutus valituks". This field cannot be left empty
+    * User can now select which vendor will work on the Project by selecting one of them. 
+            * Next to each vendor details, there is a comments field (${cancellationComment}) that is mandatory for TPM to fill for the External vendors who were not chosen for the order. This field fill be pre-filled with the following text: "Konkureeriva partneri pakkumus osutus valituks". This field cannot be left empty.
             * TPM must select one of the external vendors in order to proceed with the following: 
             *  There is also a button: "Vormista päring tellimuseks" (Accept the request response and confirm the request as a Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
