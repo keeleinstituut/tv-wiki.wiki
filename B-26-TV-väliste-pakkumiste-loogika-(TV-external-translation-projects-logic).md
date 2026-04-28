@@ -150,7 +150,7 @@ Public institutions TV provides a functionality to send translation project requ
     * User can now select which vendor will work on the Project by selecting one of them. 
             * Next to each vendor details, there is a comments field (${cancellationComment}) that is mandatory for TPM to fill for the External vendors who were not chosen for the order. This field fill be pre-filled with the following text: "Konkureeriva partneri pakkumus osutus valituks". This field cannot be left empty.
             * TPM must select one of the external vendors in order to proceed with the following: 
-            *  There is also a button: "Vormista päring tellimuseks" (Accept the request response and confirm the request as a Project). 
+            * There is also a button: "Vormista päring tellimuseks" (Accept the request response and confirm the request as a Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
             * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor
         * Notification email is sent to External vendor TPM:
