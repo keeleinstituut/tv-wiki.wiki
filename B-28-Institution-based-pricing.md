@@ -47,6 +47,7 @@ Each public institution can define which other institution (public institution o
 * When clicking on the menu item "Välised teostajad", system will display the following page:
     * Title: "Väliste teostajate andmebaas"
         * Tooltip "?" 
+            * "Väliste teostajate andmebaas on mõeldud määramaks ära välised partnerid, nende toetatud keelesuunad, oskused ja vastav hinnakiri"
     * List here external vendors added to this list. The list is similar to the list of "Teostajate andmebaas" but with the following columns: Asutuse nimi, Meiliaadress, Telefoninumber, button "Vaata"
     * Button "Vaata" will open the external vendors detail page where user can see the following functionality:
         * External vendor details: Asutuse nimi, Meiliaadress, Telefoninumber. This data is taken from the external vendor institution's "Asutuse sätted", and cannot be modified by public institution. 
