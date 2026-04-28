@@ -303,6 +303,11 @@ Kalendris saab vastavate privileegidega kasutaja teha järgmist.
   
 Kalendri mooduli seadistamine ei ole vajalik asutustes, kus suulist tõlketeenust ostetakse harva. Muud suulist tõlketeenust (nt järeltõlget ja sünkroontõlget) saab tellida tavalise tellimusvormi kaudu kalendriväliselt („Tellimused“ -> „Lisa tellimus“). 
 
+Kalendri lehel on alamtellimuste staatustel järgmine tähendus:   
+„Teostajale edastatud“ ülesande tööpäring on teostajale saadetud;   
+„Teostamisel“ ülesanne on teostaja poolt vastuvõetud;   
+„Teostatud“ ülesanne on teostatud ja töö on lõppenud.   
+
 [BREAK]
 
 **Kalendri seadistamine**  
