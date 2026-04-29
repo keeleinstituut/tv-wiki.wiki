@@ -1,21 +1,14 @@
 # Introduction
 
 
-Currently all pricing is managed under the vendor's database (Teostajate andmebaas) under each vendor's main data. Meaning that each vendor has defined skills, language pairs and unit prices attached to them. In addition to that, system will have institution based pricing. Pricelist will be defined on the public institution instance level per language pair and skill and CAT-discounts are defined without language and skills but on a public institution instance level. There will be an option in "Asutuse sätted" page to choose whether the system will use institution based pricing (global for all vendors) or vendor level based pricing (per each vendor)."
+Previously all pricing was managed under the vendor's database (Teostajate andmebaas) under each vendor's main data. Meaning that each vendor has defined skills, language pairs and unit prices attached to them. It is no longer needed to define unit price per vendor inside the vendor database. With the system change, each vendor still has to have skills and language pairs defined but not the pricelist (Hinnakiri) and the CAT-discount (Analüüsipõhine soodustus). Pricelists and CAT-discounts will be defined on the public institution instance level the same way: - per language pair and skill.
 
-In addition to public institution level pricing, each public institution can define the pricing for their external vendors (Välised teostajad). This is needed in case the public institution wants to outsource projects to external vendors (to other public institutions or to external vendor institutions). In this case, the pricing for automatic price calculation purposes is taken from the external vendor institution or other public institution price list table. More about it below. 
+In addition to public institution level pricing, each public institution can define the pricing for their external vendor institutions (Välised teostajad). This is needed in case the public institution wants to outsource orders to external vendors (to other public institutions or to vendor institutions). In this case, the pricing for automatic price calculation purposes is taken from the external vendor institution price list. More about it below.
 
 ****Terms:****
 * Public institution (Avaliku sektori institutsioon): a TV instance with all TVs features and functionalities.
 * External vendor institution (Välise teostaja institutsioon): TV instance with limited features and functionalities.
 * External vendor (Väline teostaja): a public institution can list another public institution OR external vendor institution as their external vendor in order to assign projects to them and request projects from them.
-
-# Public institution pricing setting
-In "Asutuse sätted" page, new setting called Pricing option, will determine whether the pricing for the institution will be institution based or vendor based.
-* Setting name: "Asutuse hinnastamine" (Institution pricing model)
-* Dropdown: 
-    * "Asutusepõhine hinnastatamine" (default option) - Institution based pricing
-    * "Teostajapõhine hinnastamine" - Vendor based pricing
 
 # Public institution level pricing
 In order to introduce public institution level pricing, we need new subsection under the main menu "Tehnilised Sätted" page. New subsection will be called "Hinnakirjad" with the following functionalities:
