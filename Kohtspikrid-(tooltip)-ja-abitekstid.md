@@ -701,6 +701,61 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 
 [START]
 
+## Masintõlge
+
+Masintõlke lehel saab ametnik kiiresti tõlkida teksti või faili masintõlke abil ilma täismahulise tõlketellimust esitamata. Valik on kahe tõlkepakkuja vahel: **eTranslation** (Euroopa Komisjoni tõlketeenus, kõigile asutustele ühine) ja **Azure OpenAI (Copilot)** (asutuse oma Azure OpenAI ühendus). Azure OpenAI (Copilot) on saadaval vaid siis, kui asutuse peakasutaja on selle ühenduse „Asutuse sätted" all seadistanud.
+
+Masintõlke kasutamiseks tuleb:
+1. Valida **keelesuund** – lähtekeel vasakul, sihtkeel paremal. Keelesuundi saab vahetada noolenupu abil.
+2. Valida **Tõlkepakkuja** – eTranslation või Azure OpenAI (Copilot).
+3. Valida tõlkepakkujast sõltuv **Valdkond** või **Tõlkemall** (vt allpool).
+4. Sisestada tõlgitav tekst väljale „Tõlgitav tekst" (kuni 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail"**).
+5. Klõpsata nupul **„Tõlgi"**.
+
+Tõlge ilmub paremale väljale „Tõlge". Tõlgitud teksti saab kopeerida klõpsates kopeerimisnupule välja paremas ülanurgas.
+
+[BREAK]
+
+**eTranslation – valdkonna valik**
+
+eTranslation on Euroopa Komisjoni masintõlkemootor, mis on optimeeritud ELi institutsioonide dokumentide tõlkimiseks. Tõlkekvaliteet on kõrgem, kui valida tekstile vastav valdkond. Saadaolevad valdkonnad:
+
+- **Üldine tekst** – tavapärane asjaajamistekst, mis ei kuulu ühtegi allpool loetletud valdkonda
+- **ELi ametlik tekst** – ELi institutsioonide ametlikud dokumendid ja õigusaktid
+- **Euroopa Keskpank** – rahandus- ja pangandusalane tekst
+- **Intellektuaalomandi amet** – patendid, kaubamärgid ja autoriõigus
+- **Kvaliteedihinnang** – hindamis- ja auditidokumendid
+- **Euroopa Kohus** – kohtuotsused ja kohtumenetluse materjalid
+
+Kui teksti sisu ei vasta ühelegi eritüüpsele valdkonnale, vali „Üldine tekst".
+
+[BREAK]
+
+**Azure OpenAI (Copilot) – tõlkemalli valik**
+
+Azure OpenAI (Copilot) tõlkepakkuja kasutamisel saab valida neli tõlkemalli, mis kohandavad tõlketulemuse otstarbele:
+
+- **Tõlgi (standard)** – tavaline tõlge lähteteksti sisu muutmata
+- **Tee kokkuvõte** – loob lähteteksti põhjal kokkuvõtte sihtkeelessse tõlgituna
+- **Kasuta ametlikku stiili** – tõlgib teksti ametliku asjaajamiskeele normidele vastavas stiilis
+- **Paranda ja viimistle** – parandab ja viimistleb juba sihtkeelessse kirjutatud teksti (ei tõlgi lähtekeelest, vaid täiustab sihtkeelset teksti)
+
+[BREAK]
+
+**Failide tõlkimine**
+
+Faili tõlkimiseks vali vahekaart **„Fail"**. Lae fail üles, klõpsates üleslaadimisalale. Toetatud on järgmised failivormingud: .docx, .xlsx, .pdf, .txt. Üles laetud fail kuvatakse jaotises „Lisatud fail". Klõpsa nupul **„Tõlgi"** – fail saadetakse tõlkimiseks ja tõlkimise edenemist näitab märge „Tõlkimine käib..." paremal pool jaotises „Tõlgitud failid". Kui tõlge on valmis, saab tõlgitud faili alla laadida.
+
+Faili tõlkimise vaates on saadaval ka nupp **„Vormista tellimuseks"**. See võimaldab masintõlke tulemuse põhjal koostada ametliku tõlketellimuse – näiteks kui soovitakse masintõlget täiendavalt toimetada professionaalse tõlkija poolt. Tellimuseks vormistamisel kantakse fail üle tellimusvormile, kus kasutaja saab täiendada tellimuse andmeid ja esitada tellimuse tavapärase menetluse käigus.
+
+[BREAK]
+
+Masintõlke kasutamiseks peab kasutaja rollile olema lisatud privileeg **„Tõlketööriista kasutamine"**. Privileegi puudumisel ei kuvata kasutajale vasakus menüüs jaotist „Masintõlge". Privileege saab seadistada menüüst „Rollihaldus".
+
+[END]
+
+[START]
+
 ## Sildid
 Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on viis: oskused, valdkonnad, teostajad, tõlkemälud ja tellimused.  
 
