@@ -195,7 +195,7 @@ Public institutions TV provides a functionality to send translation project requ
 * System displays a button: "Tühista päring" (Cancel request) (Button is not available only in case the project is marked as Finished/Done. 
 * TPM clicks on the button which will trigger the following:
     * System will display a modal where they need to confirm the cancellation and fill in the comment field.
-    * Request is cancelled and deleted.
+    * Request is cancelled.
     * Request is marked as cancelled for the external vendors in Päringud page. All previously shared files are made unavailable for the external vendor.
     * All external vendors the request was sent to, will receive a notification email:
         * 1. If request was deleted/cancelled:  
