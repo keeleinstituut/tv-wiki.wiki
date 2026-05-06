@@ -52,7 +52,7 @@ Public institutions TV provides a functionality to send translation project requ
 
         * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests after clicking "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
             * New section appears in corresponding task page, below the "Teostajad" list: "Päringud välistele teostajatele" (Requests to External Vendors)
-            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted))
+            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted), "Tühistatud" (Cancelled))
             * Following notification email is sent out all the partners:
                1. New request is received: 
                    * Message reference: 18
@@ -187,3 +187,24 @@ Public institutions TV provides a functionality to send translation project requ
            * Message: "Tellimus nr ${projectID} on ülevaatamiseks valmis.” 
 * Once the Ülevaatus is done by Requestor TPM and the by Client(Tellija) has accepted the Project, the flow stops here for the External Vendor TPM and no changes can be made to the Project. Additionally, files included to the project cannot be up-/downloaded anymore.
 * All activities done with the Project are logged in audit log respective audit log.
+
+
+### User flow - Cancelling request
+* Precondition: Request is created. Does not matter if it is sent out already and deadline is overdue.
+* TPM navigates to Tellimused and opens up a project that has request created and sent out
+* System displays a button: "Tühista päring" (Cancel request) (Button is not available only in case the project is marked as Finished/Done. 
+* TPM clicks on the button which will trigger the following:
+    * System will display a modal where they need to confirm the cancellation and fill in the comment field.
+    * Request is cancelled and deleted.
+    * Request is marked as cancelled for the external vendors in Päringud page. All previously shared files are made unavailable for the external vendor.
+    * All external vendors the request was sent to, will receive a notification email:
+        * 1. If request was deleted/cancelled:  
+            * Message reference: 2
+            * Title: "Päring tühistati"
+            * Message: "Päring nr ${projectID} tühistati. Tühistamise põhjus: ${cancellationComment}"
+    * If the request was successful and order was shared with the external vendor then it will be removed from external vendor list in case the order was not yet finished by the external vendor.
+        * If the order is removed from the external vendor list then email notification is sent to external vendor TPM and Vendor, if Vendor was assigned to the project:
+            * 1. If project is canceled:  
+                * Message reference: 2
+                * Title: "Tellimus tühistatud"
+                * Message: "Tellimus nr ${projectID} on tühistatud. Tühistamise põhjus: ${cancellationComment}”
