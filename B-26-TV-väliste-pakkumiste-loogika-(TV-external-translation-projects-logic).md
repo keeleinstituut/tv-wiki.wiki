@@ -46,8 +46,8 @@ Public institutions TV provides a functionality to send translation project requ
             * "Erijuhised päringu kohta" -TPM has option to describe the project request special instructions (textbox for max 1800 characters). 
             * Option to choose whether project files are included(shared) with the request or not.
             * Option to upload files to include with the request. Uploaded files will be listed on the same page. 
-            * Option to set if the price and volume are included or not within the request. If price and volume are included in request and the value is inserted by the TPM, then it is calculated automatically based on the external vendors unit prices. If not included, then non of the vendors will be sent the price with calculation. By default, the price is included.
-            * Option to set "Maht" or "Price" for everyone. Same "Maht" as we have for projects (Tellimused). If defined then overrides the price/maht for every vendor. 
+            * Option to set if the vendor based price is included or not within the request. If price is included in request and the value is inserted by the TPM, then it is calculated automatically based on the external vendors unit prices. If not included, then non of the vendors will be sent the price with calculation. By default, the price is included.
+            * Option to set "Maht" and "Price" for everyone. Same "Maht" as we have for projects (Tellimused). If defined then overrides the price/maht for every vendor. 
             
 
         * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests after clicking "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
