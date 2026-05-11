@@ -708,10 +708,10 @@ Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või f
 Keeletööriistade kasutamine
 1. Valida **keelesuund**: lähtekeel vasakul ja sihtkeel paremal. Keelesuunda saab vahetada noolenupu abil.  
 2. Valida **tööriist**: kas tavaline masintõlge (eTranslation) või suur keelemudel Azure OpenAI (Copilot).  
-- eTranslationi puhul määrata ka teksti **valdkond**. See aitab masinal leida täpsemaid termineid ja koostada korrektsema tõlke.  
-- Copiloti puhul tuleb valida sobiv **viip** ehk käsklus, mida keelemudel tekstiga tegema peab.  
-3. Sisestada oma tekst väljale „Lähtetekst" (maksimaalselt 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail“**).  
-4. Klõpsata nupule **„Alusta“** ja seejärel alustab valitud keelemudel teksti töötlemist.  
+3. eTranslationi puhul määrata ka teksti **valdkond**. See aitab masinal leida täpsemaid termineid ja koostada korrektsema tõlke.  
+4. Copiloti puhul tuleb valida sobiv **viip** ehk käsklus, mida keelemudel tekstiga tegema peab.  
+5. Sisestada oma tekst väljale „Lähtetekst" (maksimaalselt 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail“**).  
+6. Klõpsata nupule **„Alusta“** ja seejärel alustab valitud keelemudel teksti töötlemist.  
 
 Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
 
