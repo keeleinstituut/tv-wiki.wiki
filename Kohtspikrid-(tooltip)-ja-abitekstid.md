@@ -715,7 +715,7 @@ Keeletööriistade kasutamine
 
 Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
 
-Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad". Privileege saab seadistada asutuse peakasutaja.
+Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad“. Privileege saab seadistada asutuse peakasutaja.
 
 [BREAK]
 
@@ -730,7 +730,7 @@ eTranslation on Euroopa Komisjoni masintõlkemootor, mis on loodud ELi instituts
 - **Kvaliteedihinnang** – hindamis- ja auditidokumendid
 - **Euroopa Kohus** – kohtuotsused ja kohtumenetluse materjalid
 
-Kui teksti sisu ei vasta ühelegi loetletud valdkonnale, siis tuleb valida „Üldine tekst". Lisaks rõhutame, et kuigi masintõlketehnoloogia on aastate jooksul märkimisväärselt arenenud, võivad masintõlke kvaliteet ja täpsus sõltuvalt teksti valdkonnast ja keelepaarist varieeruda.
+Kui teksti sisu ei vasta ühelegi loetletud valdkonnale, siis tuleb valida „Üldine tekst“. Lisaks rõhutame, et kuigi masintõlketehnoloogia on aastate jooksul märkimisväärselt arenenud, võivad masintõlke kvaliteet ja täpsus sõltuvalt teksti valdkonnast ja keelepaarist varieeruda.
 
 **Azure OpenAI (Copilot) – tõlkemalli valik**
 
