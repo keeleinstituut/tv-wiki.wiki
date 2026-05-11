@@ -715,6 +715,8 @@ Keeletööriistade kasutamine
 
 Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
 
+Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad". Privileege saab seadistada asutuse peakastuaja.
+
 [BREAK]
 
 **eTranslation – valdkonna valik**
@@ -730,28 +732,20 @@ eTranslation on Euroopa Komisjoni masintõlkemootor, mis on loodud ELi instituts
 
 Kui teksti sisu ei vasta ühelegi loetletud valdkonnale, siis tuleb valida „Üldine tekst". Lisaks rõhutame, et kuigi masintõlketehnoloogia on aastate jooksul märkimisväärselt arenenud, võivad masintõlke kvaliteet ja täpsus sõltuvalt teksti valdkonnast ja keelepaarist varieeruda.
 
-[BREAK]
-
 **Azure OpenAI (Copilot) – tõlkemalli valik**
 
-Azure OpenAI (Copilot) tõlkepakkuja kasutamisel saab valida neli tõlkemalli, mis kohandavad tõlketulemuse otstarbele:
+Azure OpenAI (Copilot) suure keelemudeli kasutamisel saab valida nelja viiba vahel, mis on kohandatud tegema järgmist.
 
-- **Tõlgi (standard)** – tavaline tõlge lähteteksti sisu muutmata
-- **Tee kokkuvõte (tõlgi)** – loob lähteteksti põhjal kokkuvõtte sihtkeelessse tõlgituna
+- **Tõlgi (standard)** – tavaline otsetõlge lähteteksti sisu muutmata
+- **Tee kokkuvõte (tõlgi)** – loob lähteteksti põhjal kokkuvõtte sihtkeeles
 - **Kasuta ametlikku stiili (tõlgi)** – tõlgib teksti ametliku asjaajamiskeele normidele vastavas stiilis
-- **Paranda ja viimistle (toimetamine)** – parandab ja viimistleb juba sihtkeelessse kirjutatud teksti (ei tõlgi lähtekeelest, vaid täiustab sihtkeelset teksti)
-
-[BREAK]
+- **Paranda ja viimistle (toimetamine)** – parandab ja korrigeerib juba sihtkeeles kirjutatud teksti (st ei tõlgi lähtekeelest, vaid parendab sihtkeelset teksti)
 
 **Failide tõlkimine**
 
-Faili tõlkimiseks vali vahekaart **„Fail"**. Lae fail üles, klõpsates üleslaadimisalale. Toetatud on järgmised failivormingud: .docx, .xlsx, .pdf, .txt. Üles laetud fail kuvatakse jaotises „Lisatud fail". Klõpsa nupul **„Alusta"** – fail saadetakse tõlkimiseks ja tõlkimise edenemist näitab märge „Tõlkimine käib..." paremal pool jaotises „Tõlgitud failid". Kui tõlge on valmis, saab tõlgitud faili alla laadida.
+Faili masintõlkimiseks valida vahekaart **„Fail“**. Laadida fail üles. Tõlkida saab järgmisi failivormingud: .docx, .xlsx, .pdf, .txt. Üles laadiditu fail kuvatakse jaotises „Lisatud fail". Klõpsates nupul **„Alusta“** saadetakse fail masintõlkesse. Tõlkimise edenemist tähistab märge „Tõlkimine käib...“ paremal pool jaotises „Tõlgitud failid“. Kui tõlge on valmis, saab tõlgitud faili alla laadida.
 
-Faili tõlkimise vaates on saadaval ka nupp **„Vormista tellimuseks"**. See võimaldab masintõlke tulemuse põhjal koostada ametliku tõlketellimuse – näiteks kui soovitakse teksti täiendavalt toimetada professionaalse tõlkija poolt. Tellimuseks vormistamisel kantakse fail üle tellimusvormile, kus kasutaja saab täiendada tellimuse andmeid ja esitada tellimuse tavapärase menetluse käigus.
-
-[BREAK]
-
-Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileeg **„eTranslation/OpenAI Azure masintõlke kasutamine"**. Privileegi puudumisel ei kuvata kasutajale vasakus menüüs jaotist „Keeletööriistad". Privileege saab seadistada menüüst „Rollihaldus".
+Faili tõlkimise vaates on saadaval ka nupp **„Vormista tellimuseks“**. See võimaldab masintõlke tulemuse põhjal koostada ametliku tõlketellimuse – näiteks kui soovitakse teksti täiendavalt toimetada professionaalse tõlkija poolt, sest masintõlkest ei piisa. Tellimuseks vormistamisel kantakse fail üle tellimusvormile, kus kasutaja saab täiendada tellimuse andmeid ja esitada tavalise tellimuse.
 
 [END]
 
