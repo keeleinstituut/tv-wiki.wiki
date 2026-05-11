@@ -715,7 +715,7 @@ Keeletööriistade kasutamine
 
 Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
 
-Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad". Privileege saab seadistada asutuse peakastuaja.
+Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad". Privileege saab seadistada asutuse peakasutaja.
 
 [BREAK]
 
@@ -743,7 +743,7 @@ Azure OpenAI (Copilot) suure keelemudeli kasutamisel saab valida nelja viiba vah
 
 **Failide tõlkimine**
 
-Faili masintõlkimiseks valida vahekaart **„Fail“**. Laadida fail üles. Tõlkida saab järgmisi failivormingud: .docx, .xlsx, .pdf, .txt. Üles laadiditud fail kuvatakse jaotises „Lisatud fail“. Klõpsates nupul **„Alusta“** saadetakse fail masintõlkesse. Tõlkimise edenemist tähistab märge „Tõlkimine käib...“ paremal pool jaotises „Tõlgitud failid“. Kui tõlge on valmis, saab tõlgitud faili alla laadida.
+Faili masintõlkimiseks valida vahekaart **„Fail“**. Laadida fail üles. Tõlkida saab järgmisi failivormingud: .docx, .xlsx, .pdf, .txt. Üles laaditud fail kuvatakse jaotises „Lisatud fail“. Klõpsates nupul **„Alusta“** saadetakse fail masintõlkesse. Tõlkimise edenemist tähistab märge „Tõlkimine käib...“ paremal pool jaotises „Tõlgitud failid“. Kui tõlge on valmis, saab tõlgitud faili alla laadida.
 
 Faili tõlkimise vaates on saadaval ka nupp **„Vormista tellimuseks“**. See võimaldab masintõlke tulemuse põhjal koostada ametliku tõlketellimuse. Näiteks kui soovitakse teksti täiendavalt toimetada professionaalse tõlkija poolt, sest masintõlkest ei piisanud. Tellimuseks vormistamisel kantakse fail üle tellimusvormile, kus kasutaja saab täiendada tellimuse andmeid ja esitada tavalise tellimuse.
 
