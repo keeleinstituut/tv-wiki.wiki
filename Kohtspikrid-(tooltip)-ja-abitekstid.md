@@ -703,22 +703,23 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 
 ## Keeletööriistad
 
-"Keeletööriistad" lehel saab ametnik kiiresti tõlkida teksti või faili masintõlke abil ilma täismahulise tõlketellimust esitamata. Valik on kahe tõlkepakkuja vahel: **eTranslation** (Euroopa Komisjoni tõlketeenus, kõigile asutustele ühine) ja **Azure OpenAI (Copilot)** (asutuse oma Azure OpenAI ühendus). Azure OpenAI (Copilot) on saadaval vaid siis, kui asutuse peakasutaja on selle ühenduse „Asutuse sätted" all seadistanud.
+Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või faili tõlketellimust esitamata. Valida saab kahe keelemudeli vahel: **eTranslation** (Euroopa Komisjoni masintõlketeenus; kõigil asutustel on ühine litsents) ja **Azure OpenAI (Copilot)** (Microsofti suur keelemudel; asutusepõhine litsents). Copiloti kasutamiseks tuleb asutuse peakasutajal Azure OpenAI API võti Tõlkeväravasse ühendada „Asutuse sätted“ kaudu.
 
-Keeletööriistade kasutamiseks tuleb:
-1. Valida **keelesuund** – lähtekeel vasakul, sihtkeel paremal. Keelesuundi saab vahetada noolenupu abil.
-2. Valida **Tööriist** – eTranslation või Azure OpenAI (Copilot).
-3. Valida tõlkepakkujast sõltuv **Valdkond** või **Viip** (vt allpool).
-4. Sisestada tõlgitav tekst väljale „Lähtetekst" (kuni 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail"**).
-5. Klõpsata nupul **„Alusta"**.
+Keeletööriistade kasutamine
+1. Valida **keelesuund**: lähtekeel vasakul ja sihtkeel paremal. Keelesuunda saab vahetada noolenupu abil.
+2. Valida **tööriist**: kas tavaline masintõlge (eTranslation) või suur keelemudel Azure OpenAI (Copilot).
+2.1. eTranslationi puhul määrata ka teksti **valdkond**. See aitab masinal leida täpsemaid termineid ja koostada korrektsema tõlke.
+2.2. Copiloti puhul tuleb valida sobiv **viip** ehk käsklus, mida keelemudel tekstiga tegema peab. 
+3. Sisestada oma tekst väljale „Lähtetekst" (maksimaalselt 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail“**).
+4. Klõpsata nupule **„Alusta“** ja seejärel alustab valitud keelemudel teksti töötlemist.
 
-Tõlge ilmub paremale väljale „Sihttekst". Tõlgitud teksti saab kopeerida klõpsates kopeerimisnupule välja paremas ülanurgas.
+Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
 
 [BREAK]
 
 **eTranslation – valdkonna valik**
 
-eTranslation on Euroopa Komisjoni masintõlkemootor, mis on optimeeritud ELi institutsioonide dokumentide tõlkimiseks. Tõlkekvaliteet on kõrgem, kui valida tekstile vastav valdkond. Saadaolevad valdkonnad:
+eTranslation on Euroopa Komisjoni masintõlkemootor, mis on loodud ELi institutsioonide dokumentide tõlkimiseks. Masintõlkekvaliteet on kõrgem, kui valida tekstile vastav valdkond. Valdkonnad, mida masintõlkemootor oskab tõlkida on järgmised.
 
 - **Üldine tekst** – tavapärane asjaajamistekst, mis ei kuulu ühtegi allpool loetletud valdkonda
 - **ELi ametlik tekst** – ELi institutsioonide ametlikud dokumendid ja õigusaktid
@@ -727,7 +728,7 @@ eTranslation on Euroopa Komisjoni masintõlkemootor, mis on optimeeritud ELi ins
 - **Kvaliteedihinnang** – hindamis- ja auditidokumendid
 - **Euroopa Kohus** – kohtuotsused ja kohtumenetluse materjalid
 
-Kui teksti sisu ei vasta ühelegi eritüüpsele valdkonnale, vali „Üldine tekst".
+Kui teksti sisu ei vasta ühelegi loetletud valdkonnale, siis tuleb valida „Üldine tekst". Lisaks rõhutame, et kuigi masintõlketehnoloogia on aastate jooksul märkimisväärselt arenenud, võivad masintõlke kvaliteet ja täpsus sõltuvalt teksti valdkonnast ja keelepaarist varieeruda.
 
 [BREAK]
 
