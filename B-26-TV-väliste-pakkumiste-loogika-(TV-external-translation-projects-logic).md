@@ -177,7 +177,7 @@ Public institutions TV provides a functionality to send translation project requ
 
 ### User flow - External Vendor Project management
 * Preconditions: Request was accepted by external vendor and requestor has assigned the project to external vendor
-* External vendor TPM receives the notification email: "Tellimus registreeritud"
+* External vendor TPM receives the notification email: "Tellimus määratud"
 * External vendor TPM logs to their TV instance and navigates to Tellimused/Projects>Specific Project
     * External Vendor TPM can now see the assigned project there
     * External Vendor TPM expands the sub-project and lands on the Üldinfo page.
