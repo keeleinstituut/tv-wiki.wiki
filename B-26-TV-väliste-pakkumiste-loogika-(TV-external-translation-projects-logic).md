@@ -153,11 +153,11 @@ Public institutions TV provides a functionality to send translation project requ
             * There is also a button: "Vormista päring tellimuseks" (Accept the request response and confirm the request as a Project). 
         * Once the selection is made and the Project is sent out, "Päring" flow will stop here.
             * "Teostajad" section will be populated with the data once the partner TPM has assigned the vendor
-        * Notification email is sent to External vendor TPM:
-            * 1. TPM registers the project:
-                * Message reference: 11
-                * Title: "Tellimus registreeritud"
-                * Message:  "Tellimus nr ${projectID} on registreeritud.”
+        * Notification email is sent to External vendor institution email address:
+            * 1. PM assigns the assignment to external vendor:
+                * Message reference: 26
+                * Title: "Tellimus määratud"
+                * Message:  "Sulle on määratud tellimus nr ${$taskExtId}.”
         * Notification email is sent out to all other External vendors who **accepted** and **responded** to the request but did not get picked for the order:
             * If offer was not accepted:  
                 * Message reference: 2
