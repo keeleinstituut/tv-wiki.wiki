@@ -62,7 +62,7 @@ Public institutions TV provides a functionality to send translation project requ
                 * List of requests created for the task is displayed with request statuses:
                     * Requests are in order of creation date, newest first
                     * Request list columns: Request ID, Status
-                        * Possible statuses: "Uus" (New, sent out and ongoing), "Aegunud" (Overdue, response time is over), "Tühistatud" (Cancelled, request was cancelled).
+                        * Possible statuses: "Aktiivne" (Active request, sent out and ongoing), "Lõppenud" (Finished, response time is over), "Tühistatud" (Cancelled, request was cancelled).
                 * If user clicks on the request then request will be expanded revealing request details: List of external vendors to who the request was sent to,  with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted), "Tühistatud" (Cancelled))
             * Following notification email is sent out all the partners:
                1. New request is received: 
