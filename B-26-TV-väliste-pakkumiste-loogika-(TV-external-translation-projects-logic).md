@@ -37,7 +37,7 @@ Public institutions TV provides a functionality to send translation project requ
                 * Vendors list includes these columns: "Organisatsiooni nimi" (Name of the institution), "Meil" (Institution email), "Maksumus" (Price)
                 * TPM can reorder/change the send out priority in the selected vendor list.
                 * TPM can remove selected vendors. 
-                * TPM can choose to send out the request in cascade mode. If this mode is not selected then request will be sent out to every vendor selected.
+                * TPM can choose to send out the request in cascade mode. If this mode is not selected then request will be sent out to every vendor selected at once.
                     * If cascade mode is selected then TPM can define the reaction time in minutes (15, 30, 60, 120, 180, 240).
                         * Reaction time counter starts as soon the request is sent out to external vendor.
                         * Reaction time counter stops as soon as any of the external vendor has accepted the request (päring).
@@ -46,13 +46,24 @@ Public institutions TV provides a functionality to send translation project requ
             * "Erijuhised päringu kohta" -TPM has option to describe the project request special instructions (textbox for max 1800 characters). 
             * Option to choose whether project files are included(shared) with the request or not.
             * Option to upload files to include with the request. Uploaded files will be listed on the same page. 
-            * Option to set if the vendor based price is included or not within the request. If price is included in request and the value is inserted by the TPM, then it is calculated automatically based on the external vendors unit prices. If not included, then non of the vendors will be sent the price with calculation. By default, the price is included.
-            * Option to set "Maht" and "Price" for everyone. Same "Maht" as we have for projects (Tellimused). If defined then overrides the price/maht for every vendor. 
-            
 
+            * Dropdown (Title - "Vali hinnastamise mudel") to select the pricing model from the following options:
+                * Pricing based on the external vendor price list ("Teostajapõhine hinnastamine")
+                    * System will display an option to define Unit("Ühik"), Price ("Ühiku väärtus"), Volume ("Kogus"). In case price is defined then it will be taken into account only for those external vendors who do not have price defined for corresponding language pair and skill. Other external vendors prices must not be affected.
+                * Fixed price ("Fikseeritud hind")
+                    * System will display an option to insert fixed price in a text field. If fixed price is specified then it overrides the prices calculated based on the external vendors price list.
+                * Ask for a price ("Küsi hinda")
+                    * System will display an option to define Unit("Ühik"), Volume ("Kogus"). If this option is selected then price will be not shared with the external vendors. Only unit and volume are shared.
+            
+        * After defining the pricing model, user can navigate to next page (by clicking on "Edasi" button) where the system displays the summary of the request: 
+            * List of external vendors and their prices (if defined). User can re-order the external vendors again for cascade mode.
         * After selecting the desired external vendor(s) and defining all other project details, system sends out the requests after clicking "Saada päring", and navigates the TPM user to the previous page where the system displays the following:
             * New section appears in corresponding task page, below the "Teostajad" list: "Päringud välistele teostajatele" (Requests to External Vendors)
-            * Selected vendors are displayed on the corresponding task page (e.g. Tõlkimine) with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted), "Tühistatud" (Cancelled))
+                * List of requests created for the task is displayed with request statuses:
+                    * Requests are in order of creation date, newest first
+                    * Request list columns: Request ID, Status
+                        * Possible statuses: "Uus" (New, sent out and ongoing), "Aegunud" (Overdue, response time is over), "Tühistatud" (Cancelled, request was cancelled).
+                * If user clicks on the request then request will be expanded revealing request details: List of external vendors to who the request was sent to,  with the following columns: "Organisatsiooni nimi", either "Reageerimise aeg"(Reaction time) or "Päringule vastamise tähtaeg" (Request deadline) "Staatus" (possible statuses: "Päringule vastatud" (Responded to request), "Aegunud" (Expired), "Keeldutud" (Declined), "Ootel" (Pending), "Aktsepteeritud" (Accepted), "Tühistatud" (Cancelled))
             * Following notification email is sent out all the partners:
                1. New request is received: 
                    * Message reference: 18
