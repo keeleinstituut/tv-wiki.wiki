@@ -61,3 +61,11 @@ olemasolevatest tõlketööriistadest, millel on litsentsitasud ning olemasoleva
 ülalhoid on ka tasuline. Detailsemad tasuvusarvutused on välja toodud allolevas Exceli tabelis.
 Tasuvusarvutused: Tasuvusarvutused (1) (1).xlsx
 
+
+
+
+
+
+
+
+
