@@ -5,14 +5,14 @@
 
 **Kasutaja lisamine**
 
-Uute kasutajate lisamiseks klõpsa nupule „Lisa kasutajad“. Kasutaja(te) lisamiseks süsteemi tuleb importida kasutaja(te) andmed CSV failiga. Laadi mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Pane tähele, et kasutaja meiliaadress ei tohi sisaldada täpitähti.
+Uute kasutajate lisamiseks klõpsa nupule „Lisa kasutajad“. Kasutaja(te) lisamiseks süsteemi tuleb importida kasutaja(te) andmed CSV-failiga. Laadi mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Pane tähele, et kasutaja meiliaadress ei tohi sisaldada täpitähti.
 
 **Kasutaja andmete haldamine**
 
-Kasutajate andmete haldamiseks tuleb klõpsata valitud kasutaja kasutajakonto ID lingile.  Kasutaja kontaktandmete vaates saab teha järgmist:
+Kasutajate andmete haldamiseks tuleb klõpsata valitud kasutaja kasutajakonto ID-lingile.  Kasutaja kontaktandmete vaates saab teha järgmist:
 * määrata tema tööaegu,
 * lisada puhkuseid,
-* muuta kasutaja nime, meili, telefoninumbrit ja üksust,
+* muuta kasutaja nime, meiliaadressi, telefoninumbrit ja üksust,
 * muuta tema konto rolli (juurdepääsuõiguseid) ning
 * kontot deaktiveerida/arhiveerida.
 
@@ -29,12 +29,12 @@ Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuses luua. Ar
 [START]
 ## Kasutajate lisamine
 
-Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV failiga. Laadi faili mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Kasutaja(te) lisamine töötab vaid selle malliga.
-Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Kui CSV failis ei ole konkreetse kasutaja roll määratud, siis saab kasutaja automaatselt tellija rolli. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
+Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV-failiga. Laadi faili mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Kasutaja(te) lisamine töötab vaid selle malliga.
+Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
 
-Soovitus: igal asutusel peaks olema vähemalt kaks peakasutajat.
+Soovitus: igal asutusel peaks olema vähemalt kaks asutuse peakasutajat.
 
 [END]
 
@@ -54,7 +54,7 @@ Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada
 
 [BREAK]
 
-Rollidele haldamisega seotud privileegid:  
+Rollide haldamisega seotud privileegid:  
 * „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;  
 * „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
@@ -63,7 +63,7 @@ Rollidele haldamisega seotud privileegid:
 [BREAK]
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: [Rollide-privileegide-tabel_10.04.2026.xlsx](https://github.com/user-attachments/files/26626699/Rollide-privileegide-tabel_10.04.2026.xlsx)
-Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on teineteisega vastuolus.
+Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid sattuvad teineteisega vastuollu.
 
 
 
@@ -74,7 +74,7 @@ Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukor
 ## Tellimused
 
 Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimusi.
-Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki tellimusi.
+Kui kasutajale on antud õigus näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja seejärel kuvatakse kõiki tellimusi.
 Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi, siltide, staatuse, maksumuse, tähtaja, loomisaja, algusaja ja tellija järgi.
 
 [BREAK]
@@ -221,7 +221,7 @@ Lisaks saab alamtellimusi filtreerida ID, viitenumbri, keelesuuna, tüübi, silt
 
 ## Minu ülesanded
 
-Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid. Võimalik on vaadata aktiivseid ja ootel ülesandeid ülesandeid ning teostatud ülesannete ajalugu. Lisaks saab ülesandeid filtreerida ID, viite, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
+Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid. Võimalik on vaadata aktiivseid ja ootel ülesandeid ning teostatud ülesannete ajalugu. Lisaks saab ülesandeid filtreerida ID, viite, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
 
 
 [END]
