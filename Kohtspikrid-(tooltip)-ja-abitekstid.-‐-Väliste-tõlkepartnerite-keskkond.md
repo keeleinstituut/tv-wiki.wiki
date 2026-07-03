@@ -128,80 +128,19 @@ Alamtellimus(ed) on loodud tellimuse üldandmetes määratud tellimuse tüübi j
 [END]
 
 
-
-## Kalender
-
-**Kalender**
-
-Kalender on mõeldud suuliste tõlketöödest ülevaate saamiseks. Kalendri moodul sobib asutusele, kus on paju suulist tõlketööd ja tellimuste ning tõlkide tööaja haldamine on ajamahukas.  
-
-Kalendris saab vastavate privileegidega kasutaja teha järgmist.
-* Tõlkekorraldaja saab vaadata sisestatud tellimusi ja tellimusi korraldada.
-* Teostaja saab tellimusi vastu võtta, vaadata endaga seotud tellimusi ning oma töökalendrit koos hõivatud ja vabade aegadega süsteemi importida.  
-  
-Kalendri mooduli seadistamine ei ole vajalik asutustes, kus suulist tõlketeenust ostetakse harva. Muud suulist tõlketeenust (nt järeltõlget ja sünkroontõlget) saab tellida tavalise tellimusvormi kaudu kalendriväliselt („Tellimused“ -> „Lisa tellimus“). 
-
-Kalendri lehel on alamtellimuste staatustel järgmine tähendus:   
-„Teostajale edastatud“ ülesande tööpäring on teostajale saadetud;   
-„Teostamisel“ ülesanne on teostaja poolt vastuvõetud;   
-„Teostatud“ ülesanne on teostatud ja töö on lõppenud.   
-
-[BREAK]
-
-**Kalendri seadistamine**  
-
-Kalendri funktsionaalsuste kasutamiseks tuleb kalender seadistada vastavalt asutuse vajadustele. Kalendrit ei saa seadistamiseta kasutada.
-
-* Kalendri sätete all tuleb määrata asutuses tellitavad suulise tõlketeenuse keeled („Asutuse sätted“ -> **„Kalendri sätted“** -> „Muuda“ -> „Kalendri keeled“). Asutuse kalendri jaoks seadistatud keeled on need keeled, mida kuvatakse kalendri põhivaates ja neid keeli saab tellida otse kalendrist. Keeli, mida ei ole lisatud kalendri peamiste keelte loetelusse, saab tellida kalendri menüüst „Veel“ > „Lisa Tellimus“. Tellimusvormil saab valida kõiki süsteemi keeli. Puuduva keele saab vajadusel lisada ka kalendri peamiste keelte alla.
-* Teostajate andmebaasi lisatud teostajate kontode sätted tuleb seadistada selliselt, et nad saaksid lisaks tavalistele tellimustele ka kalendri kaudu suulise tõlke tellimusi. Kõik teostajad, kellele on määratud hinnakirjas **oskusena** suuline tõlge ja kalendri keeled, ilmuvad kalendri vaatesse ja neile saab kalendrist suulise tõlketellimuse töösse määrata. **Oluline märkus!** Teostaja, kellele on tema sätete alla sisestatud ka „Lepingupartneri ärinimi“, loetakse asutuse väliseks teostajateks ja teda **ei kuvata** kalendris. See andmeväli võimaldab eristada kahte tüüpi teostajat: majasiseseid teostajad (väli „Lepingupartneri ärinimi“ on tühi) ja välised teostajad (väli „Lepingupartneri ärinimi“ on täidetud). Vt lisainfot kasutusjuhendi peatükist „Teostajate andmebaas“. 
-* Kalendri broneerimissüsteemi täpse toimimise jaoks on äärmiselt oluline, et iga teostaja impordiks oma isikliku töökalendri Tõlkeväravasse („Minu roll “ -> „Minu andmed“ -> „Impordi kalender“). Kui kalender on imporditud, siis oskab süsteem arvestada aegadega, millal teostaja **pole kättesaadav**, ega paku talle tööd hõivatud aegadel. Kui kõik teostajad oma kalendrit pidevalt ajakohasena hoiavad, siis suudab Tõlkevärav leida kiirelt esimese vaba tõlgi ja aitab tõlkide tööaegu vajaduspõhiselt ümber korraldada.  
-* Kui asutuses on vajadus korraldada **kiirtellimusi** ja tõlkidele kiirtöid määrata, siis tuleks teostajatele määrata ka **EMO tööajad**. Need tööajad tuleb määrata vaid nendele teostajale, kes pakuvad suulist kiirtõlget. Selleks, et kalendrisüsteem tuvastaks, kes teostajatest on valmis kiirtellimusi vastu võtma, peab teostajale määrama EMO tööajad (need on kuupäevad, mil ta on valmis kiirtõlkeid tegema). EMO tööaegadele ei määra süsteem tellimusi automaatselt, vaid neid tellimusi määrab tõlkekorraldaja käsitsi. EMO tööaegade funktsionaalsus on loodud selleks, et kalendriga saaks hallata olukordi, mil kõik vabad tööajad on kalendris broneeritud, kuid tellija vajab siiski kiirtõlget. Tõlkekorraldaja kalendri peavaates on EMO-teostajad kollasel taustal.  
-  
-
-**Kalendritellimuste korraldamine**
-
-* Tõlkekorraldajale kuvatakse kalendris keeled ja vastavate keelte tõlgid. 
-* Tõlkekorraldaja saab muuta tellimuse detaile.
-* Kõiki kalendri kaudu tellitud suulise tõlke tellimusi on võimalik vaadata ka tellimuste vaates („Tellimused“ -> „Suulise tõlke tellimused“).
-
-
-[END]
-
 [START]
 
 ## Teostajate andmebaas
 
 Teostajate andmebaasis kuvatakse kõik asutuse kasutajad, kes on teostajate andmebaasi lisatud. Uute teostajate süsteemi lisamiseks või olemasolevate teostajate eemaldamiseks tuleb klõpsata menüüst „Teostajate andmebaas“ nupule „Lisa/eemalda teostajaid“.
 
-Teostaja konto andmete vaates saab hallata temaga kokkulepitud hinnakirja ja tõlkemäluanalüüsipõhist soodustuse tabelit. Teostajale saab lisada ka silte ja  kommentaare. Teostaja ise oma kontole lisatud silte ja kommentaare ei näe. Need on mõeldud asutusesiseseks kasutamiseks (eelkõige tõlkekorraldajale). Lisaks saab teostaja andmete alt vaadata temaga seotud aktiivseid ülesandeid (nupust „Vaata teostaja teostamisel ülesandeid“). Kui asutus kasutab suuliste tõlketellimuste jaoks Tõlkevärava kalendrit, siis võib teostajale määrata ka „EMO tööajad“. Need on vajalikud tõlkekorraldajatele kiirtellimuste haldamiseks.
+Teostaja konto andmete vaates saab hallata temaga kokkulepitud keelepaare ja oskusi.
 
 Tõlkevärava kasutajakontod on seotud kasutaja isikukoodi ja nimega. Teostajate andmebaasi lisatud kasutajatele on võimalik lisada ka „Lepingupartneri ärinimi“. Kui teenust osutab FIE, OÜ, vms ja mitte eraisik või põhikohaga töötaja, siis saab teostajale lisada ka ärinime või viite koostöövormile. 
 
 [BREAK]
 
-**Teostaja hinnakirja seadistamine**  
-Teostaja oskuste ja hindade sisestamiseks tuleb avada tema üldandmete vaade ja menüüst „Hinnakiri“ klõpsata nupule „+ lisa keelesuund“.
-1. Esmalt tuleb valida keelepaar, millele soovitakse oskust(teenust) lisada. Valida saab ühe lähtekeele ja ühe või mitu sihtkeelt. Valides rohkem kui ühe sihtkeele, tuleb arvestada, et valitud keeltele saab sisestada ühed ja samad hinnad. Kui soovid igale keelepaarile sisestada erinevad ühikuhinnad, siis tuleb iga keelepaar sisestada eraldi.
-2. Järgmiseks saab valitud keelepaarile määrata oskused.
-3. Viimaseks saab oskustele määrata ühikupõhised tasud. Juhul, kui mõnda arvestusühikut selle teostaja puhul ei kasutata või puudub kokkulepitud hind, siis võib jätta selle ühiku hinnaks nulli. See ei mõjuta süsteemi kasutamist. 
 
-
-**Analüüsipõhine soodustus**  
-Peamine arvestusühik ja tasuarvestuse kord võib asutustes erineda. Kui teie asutus soovib kirjalike tõlketellimuste jaoks kasutada tõlketööriista (sh kasutada tõlkemälusid ja tõlkemahuanalüüsipõhist soodustust), siis soovitame kõikide teostajatega kokku leppida sõnapõhine ühikuarvestus. Tõlkevärava tõlkemälupõhine tõlkemahuanalüüs ei kalkuleeri ega kuva lähteteksti(de) mahtu ähemärgi- ja leheküljepõhiselt. Tõlkemäluanalüüs arvutab teksti mahtu ja tõlkemälukattuvusi sõnades.
-
-Tõlkemälu kasutamisest ja sellelt hinnasoodustuse arvutamise kohta saab juurde lugeda Tõlkevärava artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt  
-
-**EMO tööajad**  
-Need tööajad võib teostajale määrata ainult siis, kui teostaja pakub suulist kiirtõlget ja asutus kasutab tellimuste haldamiseks Tõlkevärava kalendrit. Selleks, et kalendrisüsteem tuvastaks, kes teostajatest on valmis kiirtellimusi vastu võtma, peab esmalt teostajale määrama EMO tööajad (need on kuupäevad, mil ta on valmis kiirtöödeks). EMO tööaegadele ei määra süsteem tellimusi automaatselt, vaid neid tellimusi määrab tõlkekorraldaja käsitsi. Vt lisainfot kasutusjuhendi peatükist „Kalender“.
-
-[END]
-
-[START]
-
-## Koondhinnakiri
-Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, otsida teostajaid nime järgi ning sortida neid ühikuhinna järgi.
-
-[END]
 
 [START]
 
@@ -213,50 +152,6 @@ Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, ots
 
 [START]
 
-## Tõlketööriista mahuanalüüs
-
-Tõlketööriistas saab lähteteksti **mahtu sõnapõhiselt analüüsida**. Analüüsitakse lähteteksti tekstisisest kattuvust ja ka kattuvusi tõlkemäludega. Analüüsi põhjal saab tõlkimise tasu arvestada ja hinnata tõlkimiseks planeeritavat töökiirust.
-
-**Mahuanalüüs**  
-Sõnade, fraaside ja lausete eest, mille vasted on osalise kattuvusega võimaldab tõlke-eelarve pealt kokku hoida. Tõlkemälu kasutamisel võiks hinnasoodustuse arvutamisel kasutada järgnevat mudelit. Selle analüüsipõhise soodustuse saab seadistada iga teostaja all eraldi.
-
-**Näidis analüüsipõhisest soodustusest**  
-Korduvad vasted ja täielikud (101%) vasted: tasu täishinnast 25%  
-100% kattuvad vasted: tasu täishinnast 25%  
-95%-99% kattuvad vasted: tasu täishinnast 50%  
-85%-94% kattuvad vasted: tasu täishinnast 50%  
-75%-84% kattuvad vasted: tasu täishinnast 75%  
-50%-74% kattuvad vasted: tasu täishinnast 100%  
-0-49% kattuvad vasted: tasu täishinnast 100%  
-
-101% ja 100% kattuvad vasted peaksid olema tasustatud, sest tõlkija peab need siiski üle kontrollima ja tõlkesse lisama. Tõlkemällu võib kõigest hoolimata vigu jääda ja terminoloogia võib aja jooksul muutuda. Sama sõna, fraas või lause võib nõuda sõltuvalt kontekstist eri kohtades erinevat tõlget. Kui tellija ei soovi 100% kattuvate vastetega teksti eest maksta, ei vastuta tõlkija 100% kattuvate vastetega tõlke õigsuse eest.
-
-**Tõlkimiskiirus**  
-Keskmine tõlkimiskiirus on umbes 200 kuni 300 sõna tunnis ja 1500 kuni 2500 sõna päevas. Täpne päevane tõlkemaht sõltub teksti olemusest ja keerukusest ning sellest kas tõlkimisel saab lisaks tõlkemälule kasutada ka masintõlget. Keskmine tõlkimiskiirus masintõlke kasutamise puhul on umbes 400 kuni 700 sõna tunnis ja 5000 sõna päevas.
-
-[END]
-
-
-
-[START]
-
-## Tõlketööriist
-
-Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud tellimuse tüübist: „Tõlkimine(CAT)“, „Tõlkimine(CAT), Ülevaatus“, „Tõlkimine(CAT), Toimetamine, Ülevaatus“, „Tõlkimine(CAT), Toimetamine“, „Vandetõlge (CAT)“ või „Vandetõlge (CAT), Ülevaatus“.
-Nende tellimuse tüüpide kasutamisel saab tõlkimisel kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
-
-[BREAK]
-
-Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegidega kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 
-1) valida sobiv(ad) tõlkemälu(d); 
-2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 
-3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitav(ad) lähtefail(id) tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
-
-![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
-
-**Märkus.** Lähtefaile saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
-**Märkus lähtefailide kohta.** Turvakaalutlustel ühildub tõlketööristaga DOCX- ja XLSX-vorming. Tõlketöörista jaoks peab .doc faili salvestama .docx vormingusse, .xls faili salvestama .xlsx vormingusse ning .csv faili salvestama .xlsx vormingusse.
-
 **Mida on tõlketööriistaga tõlkimiseks vaja?**  
 Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
 
@@ -264,22 +159,6 @@ Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veeb
 Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
 Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
-### Töötamine tõlketööriistaga
-Tõlkimiseks ava kakskeelne XLIFF-fail nupust „Ava tõlketööriistas“. Vasakul pool on tõlkesse saadetud lähtetekst, mis on jaotatud segmentideks. Alusta tõlkimist sihtsegmenti, redigeerides tõlkemälust esitatud tõlkevasteid või masintõlke ettepanekuid.  
-
-Tõlketööriist kuvab vasakul lähtesegmenti ja paremal sihtsegmenti. Klõpsa suvalisel sihtsegmendil, et avada see tõlkimiseks. Tõlkesegmentide sirvimiseks saad lehel üles- ja allapoole kerida.  
-
-![lähte-ja sihtsegment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/fa51fccc-cbf0-4520-8a32-e00e44ef4698)
-
-Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt tõlgitud segmenti, **peab segmendi kinnitama**. **Kinnitatud segment salvestatakse tõlkemällu ja seejärel saab liikuda järgmise segmendi tõlkimise juurde.**  
-
-**Tõlkesegmendi kinnitamise kaks viisi**  
-**1. Nupp „TÕLGITUD“** – klõpsa sellel nupul või kasuta otseteed klahvidega „Crtl+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu.   
-**2. Nupp „T+>>“** (tõlgi ja liigu järgmisele tõlkimata segmendile) – klõpsa sellele või kasuta otseteed klahvidega „Crtl+Shift+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu ning liikuda järgmisele tõlkimata segmendile. Pane tähele, et see nupp ilmub kasutajaliidesesse ainult siis, kui tööfailis on juba tõlgitud segmente.  
-Mõlemat kinnitamise funktsooni kasutades muutub segmendi staatuse riba värv paremal siniseks.
-
-**Korraga mitme segmendi tõlkimine** – kui sul on vaja korraga mitu segmenti kinnitada, siis vali soovitud segmendid, tähistades need linnukesega. Üles ilmub nupp **„MÄRGI TÕLGITUKS“**. Klõpsa sellel, et kinnitada valitud segmendid. Segmentide staatus **„MUSTAND“** salvestatakse üle staatusega **„TÕLGITUD“**.
-Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe paremas ülanurgas nupule „Laadi alla“.
 
 
 ### Kiirklahvide otseteed  
@@ -287,164 +166,6 @@ Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe par
 **Nipid kiiremini töötamiseks**  
 Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormindamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
 
-### Korduste eeltõlkimine  
-
-Kui ühes töös on identsed ja korduvad segmendid, tähistab tõlketööriist need kordusena.  
-
-![korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/a9bfe3be-4892-4186-89b5-514a475c2e80)
-
-Pärast korduva segmendi kinnitamist ja tõlkemällu salvestamist eeltõlgib ja kinnitab tõlketööriist automaatselt korduvad segmendid, nii et esimese korduva segmendi tõlget kasutatakse läbivalt eeltõlkena terve faili ulatuses.  
-Need segmendid tähistatakse valge ja sinise triibulise staatuse ribaga ja märgisega **„Eeltõlgitud kordus“**.  
- 
-![eeltõlgitud korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/9cb05072-558e-4c13-b6a4-36ebe55884c3)
-
-Need segmendid kinnitatakse ja salvestatakse automaatselt. See tähendab, et kasutaja ei pea korduseid ise ükshaaval tõlkima ja kinnitama.
-Sel viisil saab kasutaja otsustada, kas automaatselt eeltõlgitud segmente on vaja topelt kontrollida või mitte.  
-Kui klõpsata nuppu „Tõlgitud“, salvestatakse automaatselt eeltõlgitud segment ja märgis muutub taas korduseks.  
- 
-Kui kasutaja muudab ühte tõlget, siis süsteem küsib, kas tõlkija soovib seda muudatust ka teistele tõlgetele rakendada.  
-Need märgistatakse uuesti kui **„Eeltõlgitud kordus“**. Vt järgmist näidet:  
-
-![eeltõlgitud korduse ülekirjutamine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/12e3b339-9a46-47cf-823e-dd42a67c80f6)
-
-Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile kinnituseks hüpikakna sõnum. Ülevaatusrežiimis saab kasutada sama funktsiooni.
-
-
-### Otsi ja asenda  
-
-Tõlketööriista paremas ülaosas on **luubi ikoon**, mis avab **otsingu- ja asenduse tööriista**.  
-See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
-
-Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
-* **Erista suur- ja väiketähti**: otsingutulemuses arvestatakse otsitava teksti suur- ja väiketähti.  
-* **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
-Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: **uus, mustand, tõlgitud ja kinnitatud**. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
-Klõpsa nuppu **„Segmendi staatus“** ja vali, millistele segmentidele soovid otsingut rakendada.  
- 
-Lisaks saab luubi ikoonist avatud otsingupaneelist teha sihtsegmentides sõnade asendamist. Selleks saab kasutada nuppe „ASENDA“ ja „ASENDA KÕIK“.  
- 
-![otsing 1](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/aeca2594-7300-4b85-868d-e8ea69699fdd)
-
-Pane tähele, et asendamist rakendatakse kõikidele segmentidele. Lisaks teksti muutmisele muudab see ka segmendi staatust. Seega kui asendada termin mustandi staatusega segmendis, siis see muudetakse ja salvestatakse tõlgitud staatusega segmendina.  
- 
-**Otsi ja asenda funktsioon jagatud tööfailis**  
-Kui tõlketellimus on jagatud mitmeks osaks ja määratud tõlkimisse rohkem kui ühele teostajale, siis on ühe osa teostajal võimalik rakendada otsingufunktsiooni kas ainult endale määratud osas või laiendada otsing kogu tööfailile.  
- 
-Märgi valik „Otsi kõiki osi“ ja klõpsa uuesti nuppu „Leia“.  
- 
-Sellisel juhul saab liikuda segmentides isegi siis, kui need ei kuulu sulle määratud osasse. Aga nendesse ei saa mingeid muudatusi teha.  
-
-
-### Segmentide filtreerimine  
-
-Parempoolne segmendi staatuse riba muudab oma värvi sõltuvalt segmendis tehtud tegevustest. Klõpsa ribale, et kuvada staatuse valikute loetelu ja määrata/muuta segmendi staatust.  
-
-**UUS**: segment on puutumata ja seda pole veel avatud. Segmendi staatuse riba värv on valge.  
-**MUSTAND**: segmenti ei ole veel redigeeritud ega salvestatud. Segmendi staatuse riba värv on hall.  
-**TÕLGITUD**: segmendi tõlge on salvestatud. Segmendi staatuse riba värv muutub valgest siniseks. See näitab, et segment on kinnitatud ja tõlkemällu salvestatud. Kui segmenti ei kinnitata nupust „Tõlgitud“ ja liigutakse käsitsi edasi järgmisele (või klahvidega „Ctrl+Alla“) või eelmisele (või klahvidega „Ctrl+Üles“) segmendile, salvestatakse tõlge XLIFF-faili kuni veebilehe värskendamiseni, kuid tõlkemällu seda ei salvestata. Sellisel juhul muutub segmendi staatuse riba triibuliseks.  
-**KINNITATUD**: segmendi tõlge on korrektne (ja toimetatud). Segmendi staatuse riba värv on roheline. Roheline staatuse riba ilmub ka tõlkimisrežiimis, kui segmendil on konteksti sees täpne vaste (101% vaste).  
-
-**Segmendi staatuse järgi filtreerimine**  
-Mõnel juhul võib olla tõlkimise ajal vajalik töötada vaid teatud tüüpi segmendiga.  
-Tõlketööriista lehe ülemisel ribal on **lehtri ikoon**, mis võimaldab segmente filtreerida. 
-Valikus on segmentide filtreerimine järgmiste staatuste järgi.
- 
-**Uus**: puutumata segmendid, mida ei ole eeltõlgitud tõlkemälu vastete ega masintõlke ettepanekutega.  
-**Mustand**: toimetatud/redigeeritud segmendid, kuid veel salvestamata.  
-**Tõlgitud**: tõlgitud ja salvestatud segmendid.  
-**Kinnitatud**: tõlgitud ja salvestatud segmendid, mis on teist korda üle kinnitatud ja märgitud kinnitatuks.  
-
-**Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.**  
-* 101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
-* Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
-* Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
-* Kordused: näitab korduvaid segmente.  
-* MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
-* 100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
-* 75%–84% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
-* 85%–94% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
-* 95%–99% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
-* Teha: näitab veel tegemata/tõlkimata segmente. 
-
-[BREAK]
-
-### Tõlkemälu otsingu vahekaart
-
-Tõlkemälu otsingu vahekaardi „TM otsing“ kaudu saab teha käsitsi otsingut tõlkemälust.
-See võimaldab kasutajatel otsida konkreetset sõna, väljendit või fraasi ülesandele lisatud tõlkemälu(de)st.
-
-### Tõlkemälu vasted ja masintõlke ettepanekud
-
-Kui avada segment tõlkimiseks, täidab tõlketööriist selle automaatselt tõlkemälu (TM) vastega või masintõlke (MT) ettepanekuga.
-Kui masintõlge on sisse lülitatud, pakub tõlketööriist segmendile masintõlke ettepanekut. Kui tõlketööriist tuvastab tõlkemälu vaste, pakub see segmendile tõlkemälu vastet ettepanekuna. Kui MT on välja lülitatud ja tõlkemälust vastet ei ole, jätab süsteem sihtsegmendi tühjaks.
- 
-Vahekaart **„Tõlkevasted“** – sellel vahekaardil kuvatakse kolm kõrgeima kattuvusprotsendiga olemasolevat vastet aktiivse segmendi jaoks, sealhulgas vaste kattuvusprotsent, selle allikas ja loomise kuupäev. Ühe pakutud vaste valimiseks ja muutmiseks saab kasutada otseteed klahvidega „Ctrl+1/2/3“.
-Tõlketööriist pakub tõlkemälu ettepanekuid, mis vastavad tõlkemälust leitud vastetele, samuti masintõlke ettepanekuid, kui MT on aktiveeritud.
-Ettepanekud on järjestatud vastavalt nende vastavusprotsendile, alates kõrgeimast kuni madalaimani. Nagu eelnevalt mainitud, kuvatakse kõrgemate tõlkemälu vastavusprotsentide puudumisel esmajärjekorras masintõlget.
-Iga TM-i ettepaneku puhul on selle kirje paremas allnurgas allikas järgmiste andmetega: tõlkemälu nimetus, vastavusprotsent ja loomise kuupäev.
- 
-Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis on rohelisel või kollasel taustal. Masintõlke ettepanek kuvatakse tähisega **MT**. **Soovitud tõlkemälu vaste või masintõlke ettepaneku valimiseks ja sisestamiseks sihtsegmenti on kaks võimalust**:
-* kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
-* tee topeltklõps sobival ettepanekul.
-
-[BREAK]
-
-### Vormingu siltidega seotud probleemide lahendamine
-
-Tõlkevärava tõlketööriist kasutab vormingu silte kahel põhjusel.
-* Vormingu silt säilitab tõlgitava faili andmestruktuuri ja aitab vältida failiformaadi konverteerimise probleeme.
-* Vormingu silt tagab selle, et tõlgitud failis oleks teksti paigutus ja küljendus samasugune nagu lähtefailis.
-
-[BREAK]
-
-**Vormingu sildi vigadest lähemalt**
-
-Tõlketööriist hoiatab kolme tüüpi probleemidest.
-1. Vormingu sildi mittevastavus
-2. Vormingu sildi järjekorra mittevastavus
-3. Vormingu sildi tüübi mittevastavus
-
-[BREAK]
-
-**1. Vormingu sildi mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui mõni vormingu silt on sihtkeele segmendist puudu. Puuduvast vormingu sildist annab süsteem märku veateatega. 
- 
-Lähtekeele vormingu silt „XY“ puudub sihtsegmendist.
-**Seda tüüpi viga tuleks parandada. Vastasel juhul võib tõlgitud faili jääda tõlkimata sisu.**
-
-**2. Vormingu sildi järjekorra mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui lähtesegmendis ei ole vormingu sildid paigutatud sihtsegmendiga samasse kohta. Segmendi all kuvatakse selle kohta veateade.
- 
-Vormingu silt ... on sihtsegmendis paigutatud teistsugusesse kohta kui lähtesegmendis.
-
-**Vormingu siltide järjekorra mittevastavus ei takista üldjuhul tõlkefaili allalaadimist ega tekita tõlgitud failis vorminguprobleeme.** 
-Sellegipoolest soovitame seda laadi vead tõlketööriistas ära parandada.
-
-Märkus. Mõnel juhul peab tõlkimisel vormingu siltide järjekorda muutma, sest sihtkeele grammatika nõuab seda. Sellisel juhul võib veateateid vormingu sildi järjekorra mittevastavuse kohta ignoreerida.
-
-
-**3. Vormingu sildi tüübi mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui lähtekeelse segmendi vormingu sildi tüüp ei vasta sihtkeelse segmendi sildi omale.
-
-Veateade: „Vormingu sildi tüübi mittevastavus: vormingu siltide tüübid ei klapi.“
-See on vormingu sildi viga. Kui seda viga ignoreerida, siis võib tõlgitud faili jääda tõlkimata sisu.
-
-**Kuidas vormingu siltide probleeme lahendada?**
-Vormingu sildiga seotud probleemide lahendamiseks on neli viisi.
-1. Klõpsa kursor tekstis sinna, kus vormingu silt puudub ja sisesta seejärel sümbol „<“ või kasuta klahvikombinatsiooni „Alt+t“.
-Seejärel avaneb aken. Klõpsa vormingu sildile, mida soovid tõlkesse valikust lisada.
-2. Klõpsa lähtesegmendis oleval vormingu sildil ja lohista see sihtsegmenti.
-3. Klõpsa ikoonile: 
-![image](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/204e9511-3649-485b-8bb1-7b1f1a6cf09a)
-Seejärel saad kopeerida vormingu sildid lähtesegmendist sihtsegmenti (vormingu sildid lisatakse sihtsegmendi teksti lõppu ja need ilmuvad samas järjekorras nagu lähtesegmendis). 
-4. Kopeeri ja kleebi vormingu silt lähtesegmendist sihtsegmenti, paiguta see õigesse kohta ja kustuta vales kohas olev vormingu silt.
-
-[BREAK]
-
-### Vormingu siltidest lähemalt
-
-Vormingu sildid on märgised, mis tähistavad XLIFF-failis seda, kuidas teatud tekstiga seotud teavet tuleks töödelda. Tõlketööriistades kasutatakse üldiselt **vormingu silte** (nimetatakse ka tägideks), et tähistada teksti osi, millel on tavatekstist erinev vorming, st erinevad kirjatüübid, erinevad kirjasuurused või erinevad värvid. Mõnikord on need vaid väikesed (või isegi nähtamatud) muutused.
-Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja sihtteksti paigutuse ja vormingu vastavus.
 
 
 ### Tõlke allalaadimine tõlketööriistast
@@ -455,11 +176,6 @@ Tõlketeksti saab alla laadida alamtellimuse vaates kolme täpiga ikoonist avane
 
 Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
 Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
-
-Lisaks saab ka tõlketööriista vaates noole ikooniga nupule klõpsates alla laadida järgmised failid:
-* originaal (lähtefail);
-* ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
-* ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
 
 [END]
 [START]
@@ -474,84 +190,9 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 
 [END]
 
-[START]
 
-## Keeletööriistad
+[BREAK] 
 
-Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või faili tõlketellimust esitamata. Valida saab kahe keelemudeli vahel: **eTranslation** (Euroopa Komisjoni masintõlketeenus; kõigil asutustel on ühine litsents) ja **Azure OpenAI (Copilot)** (Microsofti suur keelemudel; asutusepõhine litsents). Copiloti kasutamiseks tuleb asutuse peakasutajal Azure OpenAI API võti Tõlkeväravasse ühendada „Asutuse sätted“ kaudu.
-
-Keeletööriistade kasutamine
-1. Valida **keelesuund**: lähtekeel vasakul ja sihtkeel paremal. Keelesuunda saab vahetada noolenupu abil.  
-2. Valida **tööriist**: kas tavaline masintõlge (eTranslation) või suur keelemudel Azure OpenAI (Copilot).  
-3. eTranslationi puhul määrata ka teksti **valdkond**. See aitab masinal leida täpsemaid termineid ja koostada korrektsema tõlke.  
-4. Copiloti puhul tuleb valida sobiv **viip** ehk käsklus, mida keelemudel tekstiga tegema peab.  
-5. Sisestada oma tekst väljale „Lähtetekst" (maksimaalselt 5000 tähemärki) või laadida üles fail (vahekaardilt **„Fail“**).  
-6. Klõpsata nupule **„Alusta“** ja seejärel alustab valitud keelemudel teksti töötlemist.  
-
-Tõlge ilmub paremale väljale „Sihttekst“. Masina koostatud teksti saab kopeerida lõikelauale klõpsates kopeerimisnupule „Sihttekst“ välja paremas ülanurgas.
-
-Keeletööriistade kasutamiseks peab kasutaja rollile olema lisatud privileegid **„ETranslation masintõlke kasutamine“** ja **„OpenAI Azure masintõlke kasutamine“**. Privileegi puudumisel ei kuvata kasutajale menüüd „Keeletööriistad“. Privileege saab seadistada asutuse peakasutaja.
-
-[BREAK]
-
-**eTranslation – valdkonna valik**
-
-eTranslation on Euroopa Komisjoni masintõlkemootor, mis on loodud ELi institutsioonide dokumentide tõlkimiseks. Masintõlkekvaliteet on kõrgem, kui valida tekstile vastav valdkond. Valdkonnad, mida masintõlkemootor oskab tõlkida on järgmised.
-
-- **Üldine tekst** – tavapärane asjaajamistekst, mis ei kuulu ühtegi allpool loetletud valdkonda
-- **ELi ametlik tekst** – ELi institutsioonide ametlikud dokumendid ja õigusaktid
-- **Euroopa Keskpank** – rahandus- ja pangandusalane tekst
-- **Intellektuaalomandi amet** – patendid, kaubamärgid ja autoriõigus
-- **Kvaliteedihinnang** – hindamis- ja auditidokumendid
-- **Euroopa Kohus** – kohtuotsused ja kohtumenetluse materjalid
-
-Kui teksti sisu ei vasta ühelegi loetletud valdkonnale, siis tuleb valida „Üldine tekst“. Lisaks rõhutame, et kuigi masintõlketehnoloogia on aastate jooksul märkimisväärselt arenenud, võivad masintõlke kvaliteet ja täpsus sõltuvalt teksti valdkonnast ja keelepaarist varieeruda.
-
-**Azure OpenAI (Copilot) – tõlkemalli valik**
-
-Azure OpenAI (Copilot) suure keelemudeli kasutamisel saab valida nelja viiba vahel, mis on kohandatud tegema järgmist.
-
-- **Tõlgi (standard)** – tavaline otsetõlge lähteteksti sisu muutmata
-- **Tee kokkuvõte (tõlgi)** – loob lähteteksti põhjal kokkuvõtte sihtkeeles
-- **Kasuta ametlikku stiili (tõlgi)** – tõlgib teksti ametliku asjaajamiskeele normidele vastavas stiilis
-- **Paranda ja viimistle (toimetamine)** – parandab ja korrigeerib juba sihtkeeles kirjutatud teksti (st ei tõlgi lähtekeelest, vaid parendab sihtkeelset teksti)
-
-**Failide tõlkimine**
-
-Faili masintõlkimiseks valida vahekaart **„Fail“**. Laadida fail üles. Tõlkida saab järgmisi failivormingud: .docx, .xlsx, .pdf, .txt. Üles laaditud fail kuvatakse jaotises „Lisatud fail“. Klõpsates nupul **„Alusta“** saadetakse fail masintõlkesse. Tõlkimise edenemist tähistab märge „Tõlkimine käib...“ paremal pool jaotises „Tõlgitud failid“. Kui tõlge on valmis, saab tõlgitud faili alla laadida.
-
-Faili tõlkimise vaates on saadaval ka nupp **„Vormista tellimuseks“**. See võimaldab masintõlke tulemuse põhjal koostada ametliku tõlketellimuse. Näiteks kui soovitakse teksti täiendavalt toimetada professionaalse tõlkija poolt, sest masintõlkest ei piisanud. Tellimuseks vormistamisel kantakse fail üle tellimusvormile, kus kasutaja saab täiendada tellimuse andmeid ja esitada tavalise tellimuse.
-
-[END]
-
-[START]
-
-## Sildid
-Asutus saab võtta kasutusele enda vajaduste järgi kohandatud siltide süsteemi, mis aitab tõlkeid paremini korraldada. Siltide kategooriaid on viis: oskused, valdkonnad, teostajad, tõlkemälud ja tellimused.  
-
-**Oskused**  
-Need on seotud töövoogudega ning teostajate andmebaasi lisatud teostajate oskuste ja hinnakirjadega.  
-**Valdkond**  
-Need on seotud töövoogudega ja tõlkemäludega. Igal tellimusel ja tõlkemälul on küljes valdkonna silt.  
-**Tellimus**  
-Tellimustele saab lisada silte, mis aitavad tellimusi hallata ning siltide järgi tellimusi otsida ja filtreerida.  
-**Teostaja**  
-Teostajatele saab lisada silte, mis aitavad teostajate andmebaasist teostajaid siltide järgi otsida ja filtreerida.  
-**Tõlkemälud**  
-Tõlkemäludele saab lisada silte, mis aitavad tõlkemälusid hallata ning siltide järgi tõlkemälusid otsida ja filtreerida.  
-
-[BREAK]
-
-* **Oskuste** all on loetelu teenustest, mida teostajad osutavad. Oskusi saab teostajate andmebaasi lisatud kasutajatele nende andmete seadistamisel/muutmisel lisada. Oskuste põhjal saab teostajatele hinnakirju luua. Oskusi ei saa ise muuta, kustutada ega juurde lisada. Uute lisamiseks tuleb kirjutada Tõlkevärava klienditoele.
-* **Valdkonna** siltide all on loetelu Tõlkevärava peamistest valdkondadest. Igat tellimust sisestades ja igat tõlkemälu luues tuleks sellele määrata valdkond. Need sildid aitavad eri sisuga tellimusi/mälusid eristada, filtreerida ja otsida. Valdkondi ei saa ise muuta, kustutada ega juurde lisada. Uute lisamiseks tuleb kirjutada Tõlkevärava klienditoele.
-* **Tellimusega** seotud siltide funktsionaalsus lubab tellimustele lisada asutusepõhiseid märkeid. See võimaldab asutusel kasutusele võtta tellimuste haldamiseks endale sobiva tellimuste tähistamise süsteemi. 
-* **Teostajatega** seotud siltide funktsionaalsus lubab teostaja andmebaasi lisatud kasutajatele lisada asutusepõhiseid märkeid. See võimaldab asutusel kasutusele võtta teostajate andmebaasi haldamiseks endale sobiva teostajate tähistamise süsteemi.  
-* **Tõlkemäludega** seotud siltide funktsionaalsus lubab tõlkemäludele lisada asutuse põhiseid märkeid. See võimaldab asutusel kasutusele võtta tõlkemälude haldamiseks endale sobiva tõlkemälude tähistamise süsteemi.  
- 
-
-Silte saab hallata kasutaja, kelle rollile on lisatud järgmised privileegid: „Siltide lisamine“, „Siltide muutmine“ ja/või „Siltide eemaldamine“. Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
-
-[END]
 
 [START]
 
@@ -568,8 +209,6 @@ Asutuse andmete all saab luua ja muuta asutuse üksusi. Üksusi saab kasutada ka
 **Auditlogi sätted**  
 Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva. Asutus saab seda perioodi soovi korral pikendada.  
 
-**Kalendri sätted**  
-Kalendris saab valida peamised tellitavad suulise tõlketeenuse keeled, mida kalendri peavaates kasutajatele kuvatakse. Asutus saab kalendri keelte loetelusse lisada kõik võõrkeeled, mida tellitakse. Keelesuunda kalendris valida ei saa. Süsteem lähtub sellest, et üks keeltest on alati eesti keel ja kasutaja valib võõrkeele, millest või millesse tõlgitakse.
 
 [BREAK]
 
@@ -579,16 +218,7 @@ Kalendris saab valida peamised tellitavad suulise tõlketeenuse keeled, mida kal
 
 ## Asutuse süsteemi sätted
 
-Asutuse ülestes sätetes saab hallata tõlkeanalüüsipõhist soodustuste tabelit. Analüüsipõhise soodustuse protsendid võetakse üle vaikeväärtusena teostajate hinnakirjadesse. Kui asutuse analüüsipõhine soodustuse tabel on kinnitatud, siis võib selle alusel luua teostajatele hinnakirjad.
 
-**Märkus.** Kui muuta asutuse üleseid soodustuse protsente pärast teostajate hinnakirjade loomist, siis see ei kirjuta tagasiulatuvalt teostajatele juba loodud hinnakirja soodustusprotsente üle.
-
-[BREAK]
-
-Võimalik on ka asutusepõhisest soodustustes teistsugust soodustuse süsteemi kokku leppida. Iga teostaja andmetes saab määrata kasutajale teistsugused protsendid (% hinnast = makstav tasu teostajaga kokkulepitud ühiku täishinnast). Lisaks saab üksikute tellimuste all kokkuleppel teostajatega makstavate tasude andmetes soodustuse protsente käsitsi muuta. Asutuase tõlkeanalüüsipõhine soodustuste tabel on vaikeväärtusena süsteemis kasutusel.  
-Tõlkemälu kasutamisest ja selle pealt hinnasoodustuse arvutamise põhimõtetest saab rohkem lugeda Tõlkevärava Wikist: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt 
-
-[END]
 
 [START]
 
