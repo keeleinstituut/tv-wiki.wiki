@@ -396,7 +396,7 @@ Kui teostajal hinnakirjas mingile teenusele ühikuhinda ei ole lisatud, saab pä
 
 **Väliste teostajate andmebaasi kasutamine**
 
-Väliste teostajate andmebaasi lisatud asutusi kasutavad enamasti tõlkekorraldajad (kasutaja privileegiga „Tõlketellimuse korraldamine“) päringute koostamiseks: väliste teostajate nimekirjast saab valida ühe või mitu asutust, kellele soovitakse ülesande kohta päring saata. Andmebaasi lisatud teostaja andmed (sh neile loodud hinnakiri) kanduvad automaatselt üle päringu koostamise vaatesse ja ühikuhinnad vaja iga päringu puhul uuesti sisestamist. Päringu saatmiseks tuleb navigeerida tellimuse alamtellimuse ülesande lehele (nt „Tõlkimine“ vm) ja klõpsata nupule „Koosta päring“, mis on teostaja lisamise nupu „Lisa andmebaasist“ kõrval.
+Väliste teostajate andmebaasi lisatud asutusi kasutavad enamasti tõlkekorraldajad (kasutaja privileegiga „Tõlketellimuse korraldamine“ ja „Päringute haldamine“) päringute koostamiseks: väliste teostajate nimekirjast saab valida ühe või mitu asutust, kellele soovitakse ülesande kohta päring saata. Andmebaasi lisatud teostaja andmed (sh neile loodud hinnakiri) kanduvad automaatselt üle päringu koostamise vaatesse ja ühikuhinnad vaja iga päringu puhul uuesti sisestamist. Päringu saatmiseks tuleb navigeerida tellimuse alamtellimuse ülesande lehele (nt „Tõlkimine“ vm) ja klõpsata nupule „Koosta päring“, mis on teostaja lisamise nupu „Lisa andmebaasist“ kõrval.
 
 [END]
 
