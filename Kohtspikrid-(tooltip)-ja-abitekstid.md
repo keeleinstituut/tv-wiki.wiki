@@ -377,6 +377,31 @@ Need tööajad võib teostajale määrata ainult siis, kui teostaja pakub suulis
 
 [START]
 
+## Väliste teostajate andmebaas
+
+Väliste teostajate andmebaasis kuvatakse kõik asutuse välised teostajad, kelleks võib olla mõni teine Tõlkeväravat kasutav avaliku sektori asutus, erasektoris tegutsev tõlkebüroo või muu keeleteenuse pakkuja. Välistele teostajatele saab saata tellimuste päringuid siis kui asutusel ei ole endal majasiseseid teostajaid. 
+
+Uue välispartneri lisamiseks või eemaldamiseks klõpsata menüüst „Välised teostajad“ nupule „Lisa/eemalda välispartnerid“. Väline teostaja lisatakse asutuse põhiselt  (mitte ei looda isikupõhist kontot) – seega saab asutuseväline teostaja (nt tõlkebüroo) endale ise oma tõlkekorraldajate, tõlkijate ja toimetajate kontod Tõlkeväravasse luua ning nendele saadetud tellimusi hallata. See erineb asutusesisesest teostajate andmebaasist, kuhu lisatakse kasutajad isikupõhiselt.
+
+Väliste teostajate nimekirjas kuvatakse iga lisatud välispartneri nimi, lühend, meiliaadress ja telefoninumber. Nimekirjast saab välise teostaja andmed temaga kokkulepitud hinnakirja lisamiseks/muutmiseks avada.
+
+[BREAK]
+
+**Välise teostaja hinnakirja seadistamine**
+
+Välise teostajaga kokkulepitud hinnakirja sisestamiseks tuleb avada tema andmete vaade ja lisada keelesuunad ning nendele oskused ja ühikuhinnad – samamoodi nagu asutusesisese teostaja hinnakirja koostamisel (vt juhendit „Teostajate andmebaas“ > „Teostaja hinnakirja seadistamine“).
+Sisestatud hindu kasutatakse päringu koostamisel automaatse hinnakalkuleerimisel siis, kui hinnastamise mudeliks valitakse „Teostajapõhine hinnastamine“.
+
+Kui teostajal hinnakirjas mingile teenusele ühikuhinda ei ole lisatud, saab päringu temale päringu koostamisel ja saatmisel valida sätte „Fikseeritud hind“ (ühekordse kokkuleppehinna saamiseks) või „Küsi hinda“ (kui teostaja peab hinna ise pakkuma).
+
+**Väliste teostajate andmebaasi kasutamine**
+
+Väliste teostajate andmebaasi lisatud asutusi kasutavad enamasti tõlkekorraldajad (kasutaja privileegiga „Tõlketellimuse korraldamine“) päringute koostamiseks: väliste teostajate nimekirjast saab valida ühe või mitu asutust, kellele soovitakse ülesande kohta päring saata. Andmebaasi lisatud teostaja andmed (sh neile loodud hinnakiri) kanduvad automaatselt üle päringu koostamise vaatesse ja ühikuhinnad vaja iga päringu puhul uuesti sisestamist.
+
+[END]
+
+[START]
+
 ## Koondhinnakiri
 Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, otsida teostajaid nime järgi ning sortida neid ühikuhinna järgi.
 
