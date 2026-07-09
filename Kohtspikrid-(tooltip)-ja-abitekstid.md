@@ -223,6 +223,17 @@ Lisaks saab alamtellimusi filtreerida ID, viitenumbri, keelesuuna, tüübi, silt
 
 Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid. Võimalik on vaadata aktiivseid ja ootel ülesandeid ning teostatud ülesannete ajalugu. Lisaks saab ülesandeid filtreerida ID, viite, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
 
+[END]
+
+[START]
+
+## Päringud
+
+See vaade on mõeldud välisest teostajast kasutajale, kelle rollile on tema asutuse sätetest lisatud privileegid „Päringute vaatamine“ ja „Päringutele vastamine“.
+
+Päringute lehel kuvatakse kõiki sisseloginud asutusele saadetud päringuid. Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, päringule vastatud, keeldutud ja aegunud) ja otsida tellimuse ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.
+
+Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (töö tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: sisestada hinna, lisada kommentaari ja/või päringu aktsepteerida või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.
 
 [END]
 
