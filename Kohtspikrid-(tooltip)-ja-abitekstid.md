@@ -295,7 +295,7 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 * Lisaks tuleb valida rippmenüüst „Vali hinnastamise mudel“, mille põhjal päringu maksumust kalkuleeritakse.
 * Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid.
 
-Hinnastamise viise on kokku kolm  
+**Hinnastamise viise on kokku kolm**  
 * **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel.
 * **„Fikseeritud hind“**: sisesta tekstiväljale pakutav kokkuleppe hind. See fikseeritud hind kehtib kõikide valitud teostajatele ja tühistab nende endi hinnakirjas oleva hinna.
 * **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata.
@@ -303,7 +303,7 @@ Pärast hinnastamismudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitu
 
 **Päringute jälgimine ja tellimuse vormistamine**
 
-Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises **„Päringud välistele teostajatele“**. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringus ka meili teel.
+Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises **„Päringud välistele teostajatele“**. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringust meili teel, et nad Tõlkeväravasse sisse logiksid ja vastaksid.
 
 **Päringu staatused**
 * Ootel: päring on saadetud ja vastuse ootel
