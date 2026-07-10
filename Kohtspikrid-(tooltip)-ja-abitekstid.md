@@ -296,9 +296,9 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 * Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid.
 
 Hinnastamise viise on kokku kolm
-1. **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel.
-2. **„Fikseeritud hind“**: sisesta tekstiväljale pakutav kokkuleppe hind. See fikseeritud hind kehtib kõikide valitud teostajatele ja tühistab nende endi hinnakirjas oleva hinna.
-3. **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata.
+**„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel.
+**„Fikseeritud hind“**: sisesta tekstiväljale pakutav kokkuleppe hind. See fikseeritud hind kehtib kõikide valitud teostajatele ja tühistab nende endi hinnakirjas oleva hinna.
+**„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata.
 Pärast hinnastamismudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitud väliste teostajate loetelu koos nende hinnakirja järgsete hindadega (kui need on määratud). Kaskaad-režiimi puhul saab vajadusel muuta teostajate järjekorda.
 
 **Päringute jälgimine ja tellimuse vormistamine**
