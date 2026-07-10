@@ -279,7 +279,7 @@ Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi jä
 
 **Päringu saatmine välistele teostajatele**
 
-Kui alamtellimuse ülesandele ei ole määratud ühtegi asutusesisest teostajat, saab tõlkekorraldaja saata ülesande kohta päringu välistele teostajatele (nt teistele avaliku sektori asutustele või tõlkebüroole). Selleks tuleb navigeerida alamtellimuse ülesande lehele (nt „Tõlkimine“) ja klõpsata nupule **„Koosta päring“**, mis asub majsiseste teostajate lisamise nupu „Lisa andmebaasist“ kõrval.
+Kui alamtellimuse ülesandele ei ole määratud ühtegi asutusesisest teostajat, saab tõlkekorraldaja saata ülesande kohta päringu välistele teostajatele (nt teistele avaliku sektori asutustele või tõlkebüroodele). Selleks tuleb navigeerida alamtellimuse ülesande lehele (nt „Tõlkimine“) ja klõpsata nupule **„Koosta päring“**, mis asub majasiseste teostajate lisamise nupu „Lisa andmebaasist“ kõrval.
 
 Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel ühtegi asutusesisest teostajat määratud ja kasutajal on privileeg „Päringute haldamine“. Kui soovitakse saata päring terve tellimuse (kõikide alamtellimuste ja nende ülesannete) kohta, tuleb päringud koostada iga alamtellimuse ülesande jaoks eraldi.
 
