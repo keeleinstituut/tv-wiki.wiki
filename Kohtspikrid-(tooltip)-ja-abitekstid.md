@@ -302,6 +302,21 @@ Pärast hinnastamismudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitu
 
 * Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid.
 
+**Päringute jälgimine ja tellimuse vormistamine**
+
+Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises „Päringud välistele teostajatele“. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringus ka meili teel.
+
+**Päringu staatused**
+* Ootel: päring on saadetud ja vastuse ootel
+* Ootel saatmist: päring on saatmise ootel (nt kaskaad-režiimi puhul)
+* Vastatud: teostaja on päringu vastu võtnud
+* Keeldutud: teostaja on keeldunud päringust
+* Aegunud: vastamise aeg on möödas ja päringule ei vastatud
+* Tühistatud: tõlkekorraldaja on päringu tühistanud
+* Aktsepteeritud: päring on tellimuseks vormistatud
+
+Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust „Vali võitja“. Teised teostajad saavad teate põhjendusega, miks nemad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta.
+
 
 
 [END]
