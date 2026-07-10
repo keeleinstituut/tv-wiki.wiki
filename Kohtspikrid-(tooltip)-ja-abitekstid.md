@@ -437,9 +437,9 @@ Need tööajad võib teostajale määrata ainult siis, kui teostaja pakub suulis
 
 ## Väliste teostajate andmebaas
 
-Väliste teostajate andmebaasis kuvatakse kõik asutuse välised teostajad, kelleks võib olla mõni teine Tõlkeväravat kasutav avaliku sektori asutus, erasektoris tegutsev tõlkebüroo või muu keeleteenuse pakkuja. Välistele teostajatele saab saata tellimuste päringuid siis kui asutusel ei ole endal majasiseseid teostajaid. 
+Väliste teostajate andmebaasis kuvatakse kõik asutuse välised teostajad, kelleks võib olla mõni teine Tõlkeväravat kasutav avaliku sektori asutus, erasektoris tegutsev tõlkebüroo või muu keeleteenuse pakkuja. Välistele teostajatele saab saata tellimuste päringuid siis, kui asutusel ei ole endal majasiseseid teostajaid. 
 
-Uue välispartneri lisamiseks või eemaldamiseks klõpsata menüüst „Välised teostajad“ nupule „Lisa/eemalda välispartnerid“. Väline teostaja lisatakse asutuse põhiselt  (mitte ei looda isikupõhist kontot) – seega saab asutuseväline teostaja (nt tõlkebüroo) endale ise oma tõlkekorraldajate, tõlkijate ja toimetajate kontod Tõlkeväravasse luua ning nendele saadetud tellimusi hallata. See erineb asutusesisesest teostajate andmebaasist, kuhu lisatakse kasutajad isikupõhiselt.
+Uue välispartneri lisamiseks või eemaldamiseks klõpsata menüüst „Välised teostajad“ nupule „Lisa/eemalda välispartnerid“. Väline teostaja lisatakse asutusepõhiselt (mitte ei looda isikupõhist kontot) – seega saab asutuseväline teostaja (nt tõlkebüroo) endale ise oma tõlkekorraldajate, tõlkijate ja toimetajate kontod Tõlkeväravasse luua ning nendele saadetud tellimusi hallata. See erineb asutusesisesest teostajate andmebaasist, kuhu lisatakse kasutajad isikupõhiselt.
 
 Väliste teostajate nimekirjas kuvatakse iga lisatud välispartneri nimi, lühend, meiliaadress ja telefoninumber. Nimekirjast saab välise teostaja andmed temaga kokkulepitud hinnakirja lisamiseks/muutmiseks avada.
 
