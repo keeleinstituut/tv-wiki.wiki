@@ -264,8 +264,6 @@ Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi 
 * Muuta tellimuse valdkonda.
 Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasutatava töövoo (näiteks suulise ja kirjaliku teenuse töövood on erinevate eelseadistustega). Tellimuse tüüpi ja keeli ei saa muuta pärast tellimuse loomist. Kui tellimus on loodud vale tellimuse tüübi või keelesuunaga, siis tuleks tellimus tühistada ja luua uus tellimus korrektse tellimuse tüübi ja keeltega.
 
-[BREAK]
-
 **Alamtellimuse haldamine ja üldandmete muutmine**
 
 Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
@@ -297,6 +295,7 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 * Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid ja see avaldatakse väliste teostajate süsteemis jaotises „Päringud“.
 
 **Päringul on kolm hinna küsimuse valikut**  
+
 * **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel (nt kui sisestada mahuks 1 lehekülg ja välise teostaja A hinnakirjas on lehekülje hind 15,00€ ja välise teostaja B hinnakirjas on lehekülje hind 18,00€, siis kalkuleerib süsteem välise teostaja A päringu alla hinnaks 15,00€ ja välise teostaja B päringu alla hinnaks 18,00€).
 * **„Fikseeritud hind“**: tellija saab sisestada pakutava kokkuleppe hinna. See fikseeritud hind kehtib kõikide teostajatele, kellele päring saadetakse ja see tühistab nendega kokkulepitud hinnakirjas oleva hinna (automaaset arvutust hinnakirja ühikuhinnaga ei toimu). Näiteks kui hind on juba kokku lepitud Tõlkevärava väliselt või pakutav teenuse täpne maksumus on juba ette teada, siis saab seda varianti kasutada.
 * **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata (nt päringu maht on märgitud 50 lehekülge ja päringu vastuses saab iga väline teostada sisestada enda kogumaksumuse sellele mahule).
@@ -331,9 +330,6 @@ Kui väline teostaja on päringu vastu võtnud ja tellija on talle tellimuse tö
 * Väline teostaja ei näe tellimuse juures ka teiste väliste teostajate nimekirja ega saa ise samale tellimusele päringuid koostada.
 * Tellimuse ja alamtellimuse staatuse muutumise kohta saadab süsteem teate kõigile tellimuse küljes olevalte tellijale ja tõlkekorraldajale.
 * Kui tellija on tellimuse üle vaadanud ja vastu võtnud, siis ei saa väline teostaja enam tellimust ega sellega seotud faile muuta ega alla/üles laadida.
-
-
-
 
 [END]
 
