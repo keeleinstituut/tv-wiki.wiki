@@ -231,7 +231,7 @@ Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesande
 
 See vaade on mõeldud välisest teostajast asutuse kasutajale, kelle rollile on tema asutuse sätetest lisatud privileegid „Päringute vaatamine“ ja „Päringutele vastamine“. Välise teostaja kasutaja saab lehel „Päringud“ hallata kõiki tema asutusele saadetud päringuid.
 
-Päringute lehel kuvatakse kõiki sisseloginud asutuse kasutajale saadetud päringuid. Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, päringule vastatud, keeldutud ja aegunud) ja otsida tellimuse ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.
+Päringute lehel kuvatakse kõiki asutusele saadetud päringuid. Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, päringule vastatud, keeldutud ja aegunud) ja otsida tellimuse ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.
 
 Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (töö tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: sisestada hinna, lisada kommentaari ja/või päringu aktsepteerida või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.
 
