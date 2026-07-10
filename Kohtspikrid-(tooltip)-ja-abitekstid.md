@@ -293,18 +293,17 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 * Väljale „Erijuhised päringu kohta“ saab lisada vabas vormis teksti, mida kuvatakse kõikidele teostajatele.
 * Tellimuse alla üles laaditud faile saab päringuga kaasa saata (st neid saab jagada päringu saanud teostajatega). Vajadusel saab laadida päringu juurde ka täiendavaid faile (need võivad olla erinevad tellimuse failidest).
 * Lisaks tuleb valida rippmenüüst „Vali hinnastamise mudel“, mille põhjal päringu maksumust kalkuleeritakse.
+* Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid.
 
 Hinnastamise viise on kokku kolm
-1. „Teostajapõhine hinnastamine“: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel.
-2. „Fikseeritud hind“: sisesta tekstiväljale pakutav kokkuleppe hind. See fikseeritud hind kehtib kõikide valitud teostajatele ja tühistab nende endi hinnakirjas oleva hinna.
-3. „Küsi hinda“: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata.
+1. **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada teostajapõhise hinnastamise puhul ühik ja hind, siis rakendub see vaid nendele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest need arvutatakse automaatselt hinnakirja alusel.
+2. **„Fikseeritud hind“**: sisesta tekstiväljale pakutav kokkuleppe hind. See fikseeritud hind kehtib kõikide valitud teostajatele ja tühistab nende endi hinnakirjas oleva hinna.
+3. **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata.
 Pärast hinnastamismudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitud väliste teostajate loetelu koos nende hinnakirja järgsete hindadega (kui need on määratud). Kaskaad-režiimi puhul saab vajadusel muuta teostajate järjekorda.
-
-* Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid.
 
 **Päringute jälgimine ja tellimuse vormistamine**
 
-Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises „Päringud välistele teostajatele“. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringus ka meili teel.
+Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises **„Päringud välistele teostajatele“**. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringus ka meili teel.
 
 **Päringu staatused**
 * Ootel: päring on saadetud ja vastuse ootel
@@ -315,7 +314,7 @@ Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises „Päringud
 * Tühistatud: tõlkekorraldaja on päringu tühistanud
 * Aktsepteeritud: päring on tellimuseks vormistatud
 
-Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust „Vali võitja“. Teised teostajad saavad teate põhjendusega, miks nemad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta.
+Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust **„Vali võitja“**. Teised teostajad saavad teate põhjendusega, miks nemad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta.
 
 
 
