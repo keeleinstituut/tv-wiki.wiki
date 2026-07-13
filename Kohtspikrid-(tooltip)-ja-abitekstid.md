@@ -326,6 +326,11 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 * **„Fikseeritud hind“**: tellija saab sisestada pakutava kokkuleppe hinna. See fikseeritud hind kehtib kõikide teostajatele, kellele päring saadetakse ja see tühistab nendega kokkulepitud hinnakirjas oleva hinna (automaaset arvutust hinnakirja ühikuhinnaga ei toimu). Näiteks kui hind on juba kokku lepitud Tõlkevärava väliselt või pakutav teenuse täpne maksumus on juba ette teada, siis saab seda varianti kasutada.
 * **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata (nt päringu maht on märgitud 50 lehekülge ja päringu vastuses saab iga väline teostada sisestada enda kogumaksumuse sellele mahule).
 
+**Mis puhul milline hinnastamine valida?**
+* Teostajapõhine hinnastamine arvutab maksumuse automaatselt teostaja hinnakirja alusel. Eelistada siis, kui kõikidel välistel teostajatel on hankelepinguga hinnakiri fikseeritud ja Tõlkeväravasse ka hinnakirjad loodud.
+* Fikseeritud hind lubab määrata tööle kindla kogusumma, mida pakutakse kõigile päringu saajatele. See tühistab automaatse hinnaarvestuse ja sobib hästi, kui eelarve on paigas või hind juba eelnevalt Tõlkevärava väliselt kokku lepitud.
+* Hinna küsimise puhul kuvatakse teostajatele vaid mahuarvestus ja päringu saajad saavad esitada tööle oma hinnapakkumise. See on ideaalne lahendus suuremateks eritööde tellimiseks, minikonkursside tegemiseks, lepinguga reguleerimata teenuste/keelte ostmiseks ja ka pakkumiste võrdlemiseks.
+
 
 **Päringute jälgimine ja tellimuseks vormistamine**
 
