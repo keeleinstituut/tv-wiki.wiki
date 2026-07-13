@@ -328,8 +328,8 @@ Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel üh
 
 **Mis puhul milline hinnastamine valida?**
 * Teostajapõhine hinnastamine arvutab maksumuse automaatselt teostaja hinnakirja alusel. Eelistada siis, kui kõikidel välistel teostajatel on hankelepinguga hinnakiri fikseeritud ja Tõlkeväravasse ka hinnakirjad loodud.
-* Fikseeritud hind lubab määrata tööle kindla kogusumma, mida pakutakse kõigile päringu saajatele. See tühistab automaatse hinnaarvestuse ja sobib hästi, kui eelarve on paigas või hind juba eelnevalt Tõlkevärava väliselt kokku lepitud.
-* Hinna küsimise puhul kuvatakse teostajatele vaid mahuarvestus ja päringu saajad saavad esitada tööle oma hinnapakkumise. See on ideaalne lahendus suuremateks eritööde tellimiseks, minikonkursside tegemiseks, lepinguga reguleerimata teenuste/keelte ostmiseks ja ka pakkumiste võrdlemiseks.
+* Fikseeritud hind lubab määrata tööle kindla kogusumma, mida pakutakse kõigile päringu saajatele. See tühistab automaatse hinnaarvestuse ja sobib hästi, kui eelarve on paigas või hind on juba eelnevalt (nt Tõlkevärava väliselt) kokku lepitud.
+* Hinna küsimise puhul kuvatakse teostajatele vaid mahuarvestust ja päringu saajad saavad esitada tööle oma hinnapakkumise. See on ideaalne lahendus suuremate eritööde tellimiseks, minikonkursside tegemiseks, lepinguga reguleerimata teenuste/keelte ostmiseks ja ka pakkumiste võrdlemiseks.
 
 
 **Päringute jälgimine ja tellimuseks vormistamine**
