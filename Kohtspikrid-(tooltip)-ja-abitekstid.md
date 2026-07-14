@@ -540,20 +540,22 @@ Tõlkemälu detailvaates saab privileegiga **„Asutuse tõlkemälu andmete muut
 
 Redaktor kuvab tõlkemällu salvestatud tõlkesegmendid kahes veerus: lähtekeel vasakul ja sihtkeel paremal (sarnaselt CAT-tööriistaga). Lehe ülaosas on otsinguväljad, kust saab otsida nii lähte- kui sihtkeele teksti sõnade, fraaside või lausete järgi.  Kui otsingule tulemusi ei leita, ei kuvata kasutajale ühtegi segmenti. Lehe alumises osas kuvatakse alati segmentide arv, mida parasjagu kasutajale välja kuvatakse või filtreeritakse.
 
-* Segmendile klõpsates kuvatakse selle **lisainfo**: tõlkeühiku unikaalne ID, lähteteksti ja sihtteksti tähemärkide arv, loomise ja uuendamise aeg.
-* **Ühe segmendi muutmine**: sihtsegmendile klõpsates saab tõlkes teha soovitud muudatuses ja kõik tehtud muudatused salvestuvad automaatselt. 
-* Redaktoris saab kasutada ka **vormistamise kiirnuppe** (rasvane, kaldkiri, allajoonitud, ülaindeks ja alaineks), et teha tõlgetes vormistuslikke muudatusi.
+* Segmendile klõpsates kuvatakse selle **lisainfo**: tõlkeühiku unikaalne ID tõlkemälus; lähteteksti ja sihtteksti tähemärkide arv; tõlkele eelnenud ja järgnenud segment konteksti andmiseks; tõlkeühiku loomise aeg ja tõlkeühiku viimane uuendamise aeg.
+* Redaktoris saab kasutada ka **vormistamise kiirnuppe** (paks, kursiiv, allakriipsutus, ülaindeks ja alaineks), et teha tõlgetes vormistuslikke muudatusi.
+* **Ühe segmendi muutmine**: sihtsegmendile klõpsates saab tõlkes teha soovitud muudatused ja kõik tehtud muudatused salvestuvad automaatselt. 
 * Segmendi kustutamine käib prügikasti ikooniga nupust.
 * Tõlkemälu redaktoris avamise tegevus logitakse kasutajapõhiselt.
 
 **Massmuudatused ja funktsioon „Leia ja asenda“**  
-Sihtkeele otsinguriba paremas osas on noolekesega ikoon, mille alt avaneb asendamise funktsioon. Esmalt tuleb tippida reale „Filtreeri sihttekstist“ otsitav tekst ja seejärel tippida reale „Asenda tekstiga" uus tekst, millega soovitakse tõlget üle kirjutada. Leitud vastete asendamiseks on kaks valitut: „Asenda“ või „Asenda kõik“. Asendus rakendub ainult tekstiosale, mis on otsingu tulemusel leitud. 
+Sihtkeele otsinguriba paremas osas on noolekesega ikoon, mille alt avaneb asendamise funktsioon. Esmalt tuleb tippida reale „Filtreeri sihttekstist“ otsitav tekst ja seejärel tippida reale „Asenda tekstiga" uus tekst, millega soovitakse tõlget üle kirjutada. Leitud vastete asendamiseks on kaks valitut: „Asenda“ või „Asenda kõik“. Asendus rakendub ainult tekstiosale, mis on otsingu tulemusel leitud. Kõik tehtud muudatused salvestuvad automaatselt. 
 
 **Samaaegne TMi redigeerimine redaktoris**: kui üks kasutaja on tõlkemälu redigeerimist alustanud, siis lukustatakse see teiste kasutajate jaoks. Teised kasutajad ei saa samal ajal seda tõlkemälu redaktoris avada.  
 
+
+**Pane veelkord tähele!**  
 Tõlkemälu saab hallata ja muuta vaid **tõlkemälu omav asutus**. Kui tõlkemälu omanik on teine asutus, siis seda muuta ei saa ja sellesse tõlkesegmente salvestada ei saa. Asutusega jagatud tõlkemälu saab vaid vaadata tõlkemälude nimekirjas ja seda saab lisada oma asutuse tõlketellimustele, et tõlkijad saaksid sealt tõlkevasteid kasutada.  
 
-Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted  
+Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist **„Tõlketööde hankimise parimad praktikad ning põhimõtted“**: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted  
 
 
 [END]
