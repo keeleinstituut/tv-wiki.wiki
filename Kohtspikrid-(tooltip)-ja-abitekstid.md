@@ -229,13 +229,13 @@ Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesande
 
 ## Päringud
 
-See vaade on mõeldud välisest teostajast asutuse kasutajale, kelle rollile on tema asutuse sätetest lisatud privileegid „Päringute vaatamine“ ja „Päringutele vastamine“. Välise teostaja kasutaja saab lehel „Päringud“ hallata kõiki tema asutusele saadetud päringuid.
+Päringuid kuvatakse väliste teostajate kasutajatele, kellele on tema asutuse sätetest lisatud privileegid „Päringute vaatamine“ ja „Päringutele vastamine“. Väline teostaja saab lehel „Päringud“ hallata kõiki tema asutusele saadetud päringuid.  
 
-Päringute lehel kuvatakse kõiki asutusele saadetud päringuid. Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, päringule vastatud, keeldutud ja aegunud) ja otsida tellimuse ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.
+Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, vastatud, keeldutud, pakkumus tagasi lükatud ja aegunud) ja otsida ülesande ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.  
 
-Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (töö tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: sisestada hinna, lisada kommentaari ja/või päringu aktsepteerida või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.
+Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (tellimuse tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: vajadusel sisestada hinna, lisada kommentaari ja päringu kas vastu võtta või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.  
 
-[BREAK]
+[BREAK]  
 
 Päringu avamisel kuvatakse päringu detailid kahes osas.  
 
@@ -255,7 +255,7 @@ Päringu avamisel kuvatakse päringu detailid kahes osas.
 
 **Päringule vastamine**  
 
-Päringule klõpsates avaneb selle detailvaade ja päringu allosas saab väljale „Hind“ sisestada kogumaksumuse (kui tellija seda küsib). Lisaks saab vabatekstiväljale lisada tellijale kommentaari. Seejärel saab väline teostaja pakutava töö vastu võtta või sellest keelduda.
+Päringule klõpsates avaneb selle detailvaade ja päringu allosas saab väljale „Hind“ sisestada kogumaksumuse (kui tellija seda küsib). Lisaks saab vabatekstiväljale lisada tellijale kommentaari. Seejärel saab väline teostaja teada anda, kas ta on valmis pakutava töö vastu võtma või keeldub.
 * **„Keeldu“**: päringu staatuseks määratakse „Keeldutud“. Süsteem palub enne keeldumise kinnitamist lisada kommentaari. Pärast keeldumist ei saa väline teostaja päringut enam muuta ega sellele vastata ja jagatud failid pole enam kättesaadavad.
 * **„Võta päring vastu“**: süsteem saadab tellijale vastava teavituse ning kasutajale kuvatakse teade „Päring on vastu võetud ja edastatud tellijale ülevaatamiseks“.  
 
@@ -280,12 +280,12 @@ Tõlkekorraldaja rolliga (või privileegiga „Tõlketellimuse korraldamine“) 
 
 **Tellimuse üldandmete muutmine**
 
-Enne tellimuse töösse panemist peaks kontrollima tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
-* Muuta tellimuse tellijat.
-* Muuta tellimuse tõlkekorraldajat.
+Enne tellimuse töösse suunamist tuleks kontrollida tellimuse üldandmeid. Soovi korral saab tõlkekorraldaja tellimuse üldandmetes teha järgmisi muudatusi.
+* Muuta tellijat.
+* Muuta tõlkekorraldajat.
 * Kustutada/lisada lähtefaile.
 * Kustutada/lisada abifaile.
-* Muuta tellimuse tähtaega või algus-ja tähtaega.
+* Muuta tellimuse tähtaega või algus-ja lõpuaega.
 * Muuta tellimuse viitenumbrit (so kokkulepitud viis tellimusi nimetada/nummerdada).
 * Lisada tellimusele asutusepõhiseid silte.
 * Muuta tellimuse valdkonda.
@@ -294,59 +294,60 @@ Tellimuse üldandmetes valitud tellimuse tüüp määrab alamtellimuse all kasut
 **Alamtellimuse haldamine ja üldandmete muutmine**
 
 Alamtellimus(ed) luuakse tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
-* Määrata ja muuta alamtellimuse all olevate ülesannete tähtaegasid või algus-ja tähtaegasid.
+* Määrata ja muuta alamtellimuse all olevate ülesannete tähtaegasid või algus-ja lõpuaegasid.
 * Kustutada/lisada faile.
 * Lisada teostajatele ülesannete alla erijuhiseid.
 * CAT-liidestusega tellimuse tüübiga tööde puhul lisada alamtellimusele tõlkemälud, saata tõlgitav tekst tõlkimiseks tõlketööriista ja teha tõlkemahuanalüüsi.
 * Lisada ülesannetele töömahtu ja töötasu (käsitsi või tõlkemahuanalüüsi järgi).
-* Saata ülesandeid teostajate andmebaasidesse lisatud teostajatele. Majasisesed teostajad (tõlkijad, tõlgid ja toimetajad) avanevad nupust „Lisa andmebaasist“ ja välispartnerid (tõlkebürood, teised riigiasutused jms) nupust „Koosta päring“.
-* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelse kontrolli teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on loodud valmisfailide loendisse tulp „Tellijaga jagatud“, mis võimaldab vaid sobilikke valmis tööfaile tellijaga jagada.
+* Saata ülesandeid andmebaasidesse lisatud teostajatele. Majasisesed teostajad (tõlkijad, tõlgid ja toimetajad) avanevad nupust „Lisa andmebaasist“ ja välispartnerid (tõlkebürood, teised riigiasutused jms) nupust „Koosta päring“.
+* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on „ülevaatus“ (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelse kontrolli teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on loodud valmisfailide loendisse märkeruut „Tellijaga jagatud“, mis võimaldab vaid valitud valmis tööfaile tellijaga jagada.
 
-**Päringu saatmine välistele teostajatele**
+**Päringu saatmine välistele teostajatele**  
 
-Kui alamtellimuse ülesandele ei ole määratud ühtegi asutusesisest teostajat, saab tõlkekorraldaja saata ülesande kohta päringu välistele teostajatele (nt teistele avaliku sektori asutustele või tõlkebüroodele). Selleks tuleb navigeerida alamtellimuse ülesande lehele (nt „Tõlkimine“) ja klõpsata nupule **„Koosta päring“**, mis asub majasiseste teostajate lisamise nupu „Lisa andmebaasist“ kõrval.
+Kui alamtellimuse ülesandele ei ole määratud ühtegi asutusesisest teostajat, saab tõlkekorraldaja saata ülesande kohta päringu välistele teostajatele (nt teistele avaliku sektori asutustele või tõlkebüroodele). Selleks tuleb navigeerida alamtellimuse ülesande lehele (nt „Tõlkimine“) ja klõpsata nupule **„Koosta päring“**, mis asub majasiseste teostajate lisamise nupu „Lisa andmebaasist“ kõrval.  
 
-Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel ühtegi asutusesisest teostajat määratud ja kasutajal on privileeg „Päringute haldamine“. Kui soovitakse saata päring terve tellimuse (kõikide alamtellimuste ja nende ülesannete) kohta, tuleb päringud koostada iga alamtellimuse ülesande all eraldi.
+Nupp „Koosta päring“ on aktiivne vaid siis, kui ülesandele ei ole veel ühtegi asutusesisest teostajat määratud ja kasutajal on privileeg „Päringute haldamine“. Isegi kui soovitakse saata üks päring terve tellimuse (kõikide alamtellimuste ja nende ülesannete) kohta, tuleb siiski päringud koostada iga alamtellimuse ülesande all eraldi.  
 
-**Päringu koostamise võimalused**
+**Päringu koostamise võimalused**  
 
-* Klõpsata nupule **„Koosta päring“** ja valida nimekirjast välised teostajad, kellele soovitakse päring saata. Nimekirjas kuvatakse kõik välised teostajad, kes on lisatud asutuse **väliste teostajate andmebaasi**. Valida saab ühe või mitu välist teostajat.
-* Päringule saab määrata vastamise tähtaja (kuupäev ja kellaaeg). Kuupäeva valimine on kohustuslik.
+* Päringu saatmise vorm avaneb nupust **„Koosta päring“**. Seejärel saab valida nimekirjast välised teostajad, kellele soovitakse päring saata. Nimekirjas kuvatakse kõik välised teostajad, kes on lisatud asutuse **väliste teostajate andmebaasi**. Valida saab ühe või mitu välist teostajat.
+* Päringule saab määrata vastamise tähtaja (kuupäev ja kellaaeg). Kuupäeva valimine ei ole kohustuslik.
 * Päringu saab saata **kõigile korraga või kaskaad-režiimis**.
 * Kaskaadmeetodi kasutamiseks tuleb teostajad panna järjekorda. Eespool olevad teostajad saavad päringu esimesena.
 * Kaskaad-režiimis saab määrata **reageerimisaja**: 15, 30, 60, 120, 180 või 240 minutit. Reageerimisaja loendus algab päringu väljasaatmisel ja peatub, kui üks teostajatest on päringu vastu võtnud. Kui päring lükatakse tagasi või päring aegub, saadetakse päring automaatselt järgmisele nimekirjas olevale teostajale.
 * Väljale „Erijuhised päringu kohta“ saab lisada vabas vormis teksti, mida kuvatakse kõikidele teostajatele.
-* Tellimuse alla üles laaditud faile saab päringuga kaasa saata (st neid saab jagada päringu saanud teostajatega). Vajadusel saab laadida päringu juurde ka täiendavaid faile (need võivad olla erinevad tellimuse failidest).
+* Tellimuses sisalduvaid faile saab päringuga kaasa saata (st neid saab jagada päringu saanud väliste teostajatega). Vajadusel saab laadida päringu juurde ka täiendavaid faile (need võivad olla erinevad tellimuse failidest).
 * Lisaks tuleb valida rippmenüüst „Vali hinnastamise mudel“, mille põhjal päringu maksumust kalkuleeritakse või küsitakse.
-* Pärast hinnastamismudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitud väliste teostajate loetelu koos nende hinnakirja järgsete hindadega (kui need on määratud/valitud). Kaskaad-režiimi puhul saab vajadusel muuta teostajate järjekorda.
-* Kui kõik andmed on korrektsed võib päring nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid ja see avaldatakse väliste teostajate süsteemis jaotises „Päringud“.
+* Pärast hinnastamise mudeli valimist kuvatakse ülevaatlikku kokkuvõtet ja valitud väliste teostajate loetelu koos nende hinnakirjajärgsete hindadega (kui need on määratud/valitud). Kaskaad-režiimi puhul saab vajadusel teostajate järjekorda muuta.
+* Kui kõik andmed on korrektsed, võib päringu nupust „Saada päring“ välja saata. Süsteem saadab päringu kohta teostajatele meilid ja päring avaldatakse väliste teostajate süsteemis jaotises „Päringud“.
 
-**Päringul on kolm hinna küsimuse valikut**  
+**Päringul on kolm hinnastamise mudelit**  
 
-* **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada ühik ja ühiku maksumus käsitsi, siis rakendub see vaid nendele välistele teostajatele, kellel vastava keelesuuna ja oskuse hind puudub; teiste teostajate hindu see ei muuda, sest nendele arvutatakse kogumaksumus automaatselt hinnakirja alusel. Maksumused arvutatakse automaatselt hinnakirja alusel (nt kui sisestada mahuks 1 lehekülg ja välise teostaja A hinnakirjas on lehekülje hind 15,00€ ja välise teostaja B hinnakirjas on lehekülje hind 18,00€, siis kalkuleerib süsteem välise teostaja A päringu alla hinnaks 15,00€ ja välise teostaja B päringu alla hinnaks 18,00€). Erand: kui ülesandele on maht lisatud tõlkemahuanalüüsi järgi ja välisel teostajal hinnakirjas puudub vastav oskus ja keelesuund, siis automaatset hinnaarvestust süsteem teha ei oska.
-* **„Fikseeritud hind“**: tellija saab sisestada pakutava kokkuleppe hinna. See fikseeritud hind kehtib kõikide teostajatele, kellele päring saadetakse ja see tühistab nendega kokkulepitud hinnakirjas oleva hinna (automaaset arvutust hinnakirja ühikuhinnaga ei toimu). Näiteks kui hind on juba kokku lepitud Tõlkevärava väliselt või pakutav teenuse täpne maksumus on juba ette teada, siis saab seda varianti kasutada.
-* **„Küsi hinda“**: teostajatega jagatakse vaid ülesandele lisatud mahtu, millele saab teostaja ise oma hinna määrata (nt päringu maht on märgitud 50 lehekülge ja päringu vastuses saab iga väline teostada sisestada enda kogumaksumuse sellele mahule).
+* **„Teostajapõhine hinnastamine“**: hind arvutatakse valitud teostaja hinnakirja alusel (teostajate hinnakirju saab vaadata/redigeerida menüü „Välised teostajad“ kaudu). Kui sisestada ühik ja ühiku maksumus käsitsi, siis rakendub see vaid nendele välistele teostajatele, kellel vastava keelesuuna ja oskuse hind andmebaasis puudub; teiste teostajate hindu see ei muuda, sest nendele arvutatakse kogumaksumus automaatselt hinnakirja alusel (nt kui sisestada mahuks 1 lehekülg ja välise teostaja A hinnakirjas on lehekülje hind 15,00€ ja välise teostaja B hinnakirjas on lehekülje hind 18,00€, siis kalkuleerib süsteem välise teostaja A päringu alla hinnaks 15,00€ ja välise teostaja B päringu alla hinnaks 18,00€). Erand: kui ülesandele on maht lisatud tõlkemahuanalüüsi järgi, kuid välisel teostajal hinnakirjas vastav oskus ja keelesuund puudub, siis automaatset hinnaarvestust süsteem teha ei oska.
+* **„Fikseeritud hind“**: tellija saab märkida tööle  hinna. See hind kehtib kõikide teostajatele, kellele päring saadetakse ja tühistab nendega kokku lepitud hinnakirjas oleva hinna (automaaset arvutust hinnakirja ühikuhinnaga ei toimu). Seda hinnastamise mudelit saab kasutada näiteks siis, kui hind on juba Tõlkeväravast väljaspool kokku lepitud või pakutava teenuse täpne maksumus on juba ette teada.
+* **„Küsi hinda“**: teostajatega jagatakse vaid ülesande mahtu, millele teostaja saab  ise oma hinda pakkuda (nt päringu maht on märgitud 50 lehekülge ja päringu vastuses saab iga väline teostada sisestada, kui suur on sellise töö tasu).  
 
-**Mis puhul milline hinnastamine valida?**
-* Teostajapõhine hinnastamine arvutab maksumuse automaatselt teostaja hinnakirja alusel. Eelistada siis, kui kõikidel välistel teostajatel on hankelepinguga hinnakiri fikseeritud ja Tõlkeväravasse ka hinnakirjad loodud.
-* Fikseeritud hind lubab määrata tööle kindla kogusumma, mida pakutakse kõigile päringu saajatele. See tühistab automaatse hinnaarvestuse ja sobib hästi, kui eelarve on paigas või hind on juba eelnevalt (nt Tõlkevärava väliselt) kokku lepitud.
-* Hinna küsimise puhul kuvatakse teostajatele vaid mahuarvestust ja päringu saajad saavad esitada tööle oma hinnapakkumise. See on ideaalne lahendus suuremate eritööde tellimiseks, minikonkursside tegemiseks, lepinguga reguleerimata teenuste/keelte ostmiseks ja ka pakkumiste võrdlemiseks.
+**Mis olukorras milline hinnastamise mudel valida?**  
+* Teostajapõhine hinnastamine arvutab maksumuse automaatselt teostaja hinnakirja alusel. Eelistada seda siis, kui kõikidel välistel teostajatel on hankelepinguga hinnakiri fikseeritud ja see on Tõlkeväravasse sisestatud.
+* Fikseeritud hind lubab tellijal ise määrata tööle kindla kogusumma, millega seda pakutakse kõigile päringu saajatele. See tühistab teostajapõhise hinnaarvestuse ja sobib hästi, kui tellimuse eelarve on paigas või hind on juba eelnevalt (nt väljaspool Tõlkeväravat) kokku lepitud.
+* Hinna küsimise puhul kuvatakse päringu saajatele vaid mahuarvestust ja nad saavad esitada tööle oma hinnapakkumise. See on ideaalne lahendus suuremate eritööde tellimiseks, minikonkursside tegemiseks, lepinguga reguleerimata teenuste/keelte ostmiseks ja ka pakkumiste võrdlemiseks.  
 
 
-**Päringute jälgimine ja tellimuseks vormistamine**
+**Päringute jälgimine ja tellimuseks vormistamine**  
 
-Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises **„Päringud välistele teostajatele“**. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringust meili teel, et nad Tõlkeväravasse sisse logiksid ja vastaksid.
+Saadetud päringut kuvatakse alamtellimuse ülesande lehel jaotises **„Päringud välistele teostajatele“**. Iga päringu detailvaates kuvatakse päringu saajad ja staatused. Kõiki päringu saajaid teavitatakse uuest päringust meili teel, et nad Tõlkeväravasse sisse logiksid ja vastaksid.  
 
 **Päringu staatused**
 * Ootel: päring on saadetud ja vastuse ootel
-* Ootel saatmist: päring on saatmise ootel (nt kaskaad-režiimi puhul)
+* Saatmise ootel: päring on saatmise ootel (nt kaskaad-režiimi puhul)
 * Vastatud: teostaja on päringu vastu võtnud
-* Keeldutud: teostaja on keeldunud päringust
+* Keeldutud: teostaja on päringust keeldunud
 * Aegunud: vastamise aeg on möödas ja päringule ei vastatud
 * Tühistatud: tõlkekorraldaja on päringu tühistanud
 * Aktsepteeritud: päring on tellimuseks vormistatud
+* Pakkumus tagasi lükatud: pakkumus ei osutunud valituks  
 
-Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust **„Vali võitja“**. Teised teostajad saavad teate põhjendusega, miks nemad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta.
+Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust **„Vali võitja“**. Seejärel saab valitud väline teostaja meiliteate, et tellimus on talle määratud. Teised teostajad saavad teate põhjendusega, miks nad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta.  
 
 Pärast päringule vastuste saamist saab päringu sobivale teostajale tellimuseks kinnitada nupust „Vali võitja“. Seejärel saab võitnud väline teostaja meiliteate, et tellimus on talle määratud. Teised teostajad saavad teate põhjendusega, miks nad valituks ei osutunud. Põhjenduse saab lisada vabatekstiväljale. Väli on eeltäidetud tekstiga „Konkureeriva partneri pakkumus osutus valituks“ ja seda saab muuta. 
 
@@ -465,24 +466,21 @@ Need tööajad võib teostajale määrata ainult siis, kui teostaja pakub suulis
 
 ## Väliste teostajate andmebaas
 
-Väliste teostajate andmebaasis kuvatakse kõik asutuse välised teostajad, kelleks võib olla mõni teine Tõlkeväravat kasutav avaliku sektori asutus, erasektoris tegutsev tõlkebüroo või muu keeleteenuse pakkuja. Välistele teostajatele saab saata tellimuste päringuid siis, kui asutusel ei ole endal majasiseseid teostajaid. 
+Väliste teostajate andmebaasis kuvatakse kõik **asutusevälised teostajad**, kelleks võivad olla teised Tõlkeväravat kasutavad avaliku sektori asutused, erasektoris tegutsevad tõlkebürood või muud keeleteenuse pakkujad.  
 
-Uue välispartneri lisamiseks või eemaldamiseks klõpsata menüüst „Välised teostajad“ nupule „Lisa/eemalda välispartnerid“. Väline teostaja lisatakse asutusepõhiselt (mitte ei looda isikupõhist kontot) – seega saab asutuseväline teostaja (nt tõlkebüroo) endale ise oma tõlkekorraldajate, tõlkijate ja toimetajate kontod Tõlkeväravasse luua ning nendele saadetud tellimusi hallata. See erineb asutusesisesest teostajate andmebaasist, kuhu lisatakse kasutajad isikupõhiselt.
-
-Väliste teostajate nimekirjas kuvatakse iga lisatud välispartneri nimi, lühend, meiliaadress ja telefoninumber. Nimekirjast saab välise teostaja andmed temaga kokkulepitud hinnakirja lisamiseks/muutmiseks avada.
+Uue välispartneri lisamiseks või eemaldamiseks klõpsata nupule **„Lisa/eemalda välispartnerid“**. Linnuta välispartner, keda soovid lisada ja klõpsa „Kinnita“. Kui otsitavat välispartnerit nimekirjast ei leia, siis ei ole see asutus veel Tõlkevärava kontot taotlenud.  
 
 [BREAK]
 
-**Välise teostaja hinnakirja seadistamine**
+**Välise teostaja hinnakirja seadistamine**  
 
-Välise teostajaga kokkulepitud hinnakirja sisestamiseks tuleb avada tema andmete vaade ja lisada keelesuunad ning nendele oskused ja ühikuhinnad – samamoodi nagu asutusesisese teostaja hinnakirja koostamisel (vt juhendit „Teostajate andmebaas“ > „Teostaja hinnakirja seadistamine“).
-Sisestatud hindu kasutatakse päringu koostamisel automaatse hinnakalkuleerimisel siis, kui hinnastamise mudeliks valitakse „Teostajapõhine hinnastamine“.
+Välise teostajaga kokku lepitud hinnakirja lisamiseks/muutmiseks klõpsata „Vaata“, et seadistada keelesuunad, oskused, ühikud ja hinnad ning analüüsipõhine soodustus, kui see on ette nähtud (nagu asutusesisese teostaja hinnakirja koostamine (vt juhendit „Teostajate andmebaas“ > „Teostaja hinnakirja seadistamine“)). Sisestatud hindu kasutatakse päringu koostamisel automaatseks hinna kalkuleerimiseks siis, kui hinnastamise mudeliks valitakse „Teostajapõhine hinnastamine“.  
 
-Kui teostajal hinnakirjas mingile teenusele ühikuhinda ei ole lisatud, saab päringu temale päringu koostamisel ja saatmisel valida sätte „Fikseeritud hind“ (ühekordse kokkuleppehinna saamiseks) või „Küsi hinda“ (kui teostaja peab hinna ise pakkuma).
+Kui teostajal hinnakirjas mingile teenusele ühikuhinda ei ole lisatud, saab päringu koostamisel valida hinnastamise mudeli „Fikseeritud hind“ (ühekordse kokkuleppehinna saamiseks) või „Küsi hinda“ (teostaja peab hinna ise pakkuma).  
 
-**Väliste teostajate andmebaasi kasutamine**
+**Väliste teostajate andmebaasi kasutamine**  
 
-Väliste teostajate andmebaasi lisatud asutusi kasutavad enamasti tõlkekorraldajad (kasutaja privileegiga „Tõlketellimuse korraldamine“ ja „Päringute haldamine“) päringute koostamiseks: väliste teostajate nimekirjast saab valida ühe või mitu asutust, kellele soovitakse ülesande kohta päring saata. Andmebaasi lisatud teostaja andmed (sh neile loodud hinnakiri) kanduvad automaatselt üle päringu koostamise vaatesse ja ühikuhinnad vaja iga päringu puhul uuesti sisestamist. Päringu saatmiseks tuleb navigeerida tellimuse alamtellimuse ülesande lehele (nt „Tõlkimine“ vm) ja klõpsata nupule „Koosta päring“, mis on teostaja lisamise nupu „Lisa andmebaasist“ kõrval.
+Väliste teostajate andmebaasi kasutavad enamasti tõlkekorraldajad (kasutaja privileegiga „Tõlketellimuse korraldamine“ ja „Päringute haldamine“) **päringute koostamiseks**: alamtellimuste all saab väliste teostajate nimekirjast valida ühe või mitu asutust, kellele soovitakse ülesande kohta päring saata. Andmebaasi lisatud teostaja andmed (sh neile loodud hinnakiri) kanduvad automaatselt üle päringu koostamise vaatesse ja ühikuhinnad ei vaja iga päringu puhul uuesti sisestamist. Päringu saatmiseks navigeerida alamtellimuse ülesande lehele (nt „Tõlkimine“ vm) ja klõpsata nupule „Koosta päring“, mis on teostaja lisamise nupu „Lisa andmebaasist“ kõrval.  
 
 [END]
 
