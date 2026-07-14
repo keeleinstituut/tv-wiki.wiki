@@ -511,22 +511,21 @@ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
 * **„Asutustega jagamiseks“** – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
 * **„Avalik“** – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.  
 
-
-[BREAK]
-
 **Tõlkemälu haldamine**  
 
 Tõlkemälu (TMi) saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Privileegiga **Asutuse tõlkemälu andmete muutmine** kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda, kommentaare ja tõlkemällu salvestatud segmente. 
 
-Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
-* Tõlkemälusse saab salvestada **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus tõlkemälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“).
-* Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse selle **alamtellimuse tõlkesegmendid valitud tõlkemällu** automaatselt. 
+**Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel**  
+* Tõlkemällu saab importida **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus tõlkemälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“). 
+* Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse kõik selle **alamtellimuse tõlked valitud tõlkemällu** automaatselt.  
 
-Tõlkemälu üldandmete vaates kuvatakse konkreetse tõlkemäluga seotud alamtellimused. Kasutaja saab vaadata, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud. See info annab ülevaate, milliste tellimuste tõlked sellest tõlkemällu salvestatud ja teha otsuseid, mis tüüpi tõlketellimustele seda mälu edaspidi saab „Peamine/Kirjuta“ mäluna külge panna.
+**Tõlkemälu üldandmete** lehel kuvatakse konkreetse tõlkemäluga seotud alamtellimused. Kasutaja saab vaadata, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud. See info annab ülevaate, milliste tellimuste tõlked sellese tõlkemällu on salvestatud ja teha otsuseid, mis tüüpi tõlketellimustele saab seda TMi edaspidi „Peamine/Kirjuta“ mäluna lisada.
 
-Asutuse tõlkemälusse salvestatud tõlkesegmentides saab muudatusi teha kasutaja, kellel on privileeg **„Asutuse tõlkemälu andmete muutmine“**. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. Tõlkemälud segmentide avamiseks, segmentides otsingu tegemiseks ja segmentide muutmiseks klõpsa mälu detailandmete vaatest nupule **„Ava tõlkemälu“**.
+Asutuse tõlkemälusse salvestatud tõlkesegmentides saab muudatusi teha kasutaja, kellel on privileeg **„Asutuse tõlkemälu andmete muutmine“**. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. Tõlkemälud segmentide avamiseks, segmentides otsingu tegemiseks ja segmentide muutmiseks klõpsa mälu detailandmete vaatest nupule **„Ava tõlkemälu“**.  
 
-**Tõlkemälude eksportimine**
+[BREAK]  
+
+**Tõlkemälude eksportimine**  
  
 Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laaditakse alla **.tmx-failina**.
 * Ükshaaval eksportimist saab teha tõlkemälu detailvaates: avada soovitud mälu ja vajutada nupule „Ekspordi“.
