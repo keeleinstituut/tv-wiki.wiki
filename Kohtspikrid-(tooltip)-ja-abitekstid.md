@@ -513,15 +513,15 @@ Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:
 
 **Tõlkemälu haldamine**  
 
-Tõlkemälu (TMi) saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Privileegiga **Asutuse tõlkemälu andmete muutmine** kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda, kommentaare ja tõlkemällu salvestatud segmente. 
+Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Privileegiga **Asutuse tõlkemälu andmete muutmine** kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda, kommentaare ja tõlkemällu salvestatud segmente. 
 
 **Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel**  
 * Tõlkemällu saab importida **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus tõlkemälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“). 
 * Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse kõik selle **alamtellimuse tõlked valitud tõlkemällu** automaatselt.  
 
-**Tõlkemälu üldandmete** lehel kuvatakse konkreetse tõlkemäluga seotud alamtellimused. Kasutaja saab vaadata, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud. See info annab ülevaate, milliste tellimuste tõlked sellese tõlkemällu on salvestatud ja teha otsuseid, mis tüüpi tõlketellimustele saab seda TMi edaspidi „Peamine/Kirjuta“ mäluna lisada.
+**Tõlkemälu üldandmete** lehel kuvatakse konkreetse tõlkemäluga seotud alamtellimused. Kasutaja saab vaadata, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud. See info annab ülevaate, milliste tellimuste tõlked sellese tõlkemällu on salvestatud ja teha otsuseid, mis tüüpi tõlketellimustele saab seda tõlkemälu edaspidi „Peamine/Kirjuta“ mäluna lisada.
 
-Asutuse tõlkemälusse salvestatud tõlkesegmentides saab muudatusi teha kasutaja, kellel on privileeg **„Asutuse tõlkemälu andmete muutmine“**. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. Tõlkemälud segmentide avamiseks, segmentides otsingu tegemiseks ja segmentide muutmiseks klõpsa mälu detailandmete vaatest nupule **„Ava tõlkemälu“**.  
+Asutuse tõlkemälusse salvestatud tõlkesegmentides saab muudatusi teha kasutaja, kellel on privileeg **„Asutuse tõlkemälu andmete muutmine“**. See võib olla vajalik siis, kui tõlkemälus on vaja teha parandusi või uuendada aegunud terminoloogiat/sõnastust. Tõlkemälu redaktor tõlgetest otsingu tegemiseks ja tõlgete muutmiseks avaneb nupust **„Ava tõlkemälu“**.  
 
 [BREAK]  
 
@@ -535,7 +535,7 @@ Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laaditakse a
 
 **Tõlkemälu segmentide redigeerimine redaktoris**  
 
-Tõlkemälu detailvaates saab privileegiga **„Asutuse tõlkemälu andmete muutmine“** kasutaja klõpsata nuppu **„Ava tõlkemälu“**, mis avab redaktori tõlkemälusse salvestatud tõlgete vaatamiseks ja nende redigeerimiseks. Avada ja redigeerida saab tõlkemälusid, mis kuuluvad kasutaja enda asutusele. Teiste asutuste avalikke või jagatud tõlkemälusid avada ja redigeerida ei saa.
+Tõlkemälu detailvaates saab privileegiga **„Asutuse tõlkemälu andmete muutmine“** kasutaja klõpsata nuppu **„Ava tõlkemälu“**, mis avab redaktori tõlkemälusse salvestatud tõlgete vaatamiseks ja redigeerimiseks. Avada ja redigeerida saab tõlkemälusid, mis kuuluvad kasutaja asutusele. Teiste asutuste avalikke või jagatud tõlkemälusid avada ja redigeerida ei saa.
 
 Redaktor kuvab tõlkemällu salvestatud tõlkesegmendid kahes veerus: lähtekeel vasakul ja sihtkeel paremal (sarnaselt CAT-tööriistaga). Lehe ülaosas on otsinguväljad, kust saab otsida nii lähte- kui sihtkeele teksti sõnade, fraaside või lausete järgi.  Kui otsingule tulemusi ei leita, ei kuvata kasutajale ühtegi segmenti. Lehe alumises osas kuvatakse alati segmentide arv, mida parasjagu kasutajale välja kuvatakse või filtreeritakse.
 
