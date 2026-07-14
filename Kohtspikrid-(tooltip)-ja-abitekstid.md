@@ -503,41 +503,58 @@ Koondhinnakirja vaates saab filtreerida teostajaid keelte ja oskuste järgi, ots
 [START]
 
 ## Tõlkemälud
-Tõlkemälude nimekirjas kuvatakse kõiki asutuse siseseid, asutustega jagatud ja avalikke tõlkemälusid.
-Tõlkemälusid saab filtreerida järgmiste parameetrite järgi: nimetus, sildid, valdkond ja keelesuund.
+
+Tõlkemälude nimekirjas kuvatakse kõiki asutuse siseseid, asutustega jagatud ja avalikke tõlkemälusid. Tõlkemälusid saab filtreerida järgmiste parameetrite järgi: nimetus, sildid, valdkond ja keelesuund.
 
 Tõlkevärava tõlkemälud on kolme erineva kasutuspiiranguga:  
-- „Asutuse sisene“ – tõlkemälu on jagatud ainult asutuse kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
-- „Asutustega jagamiseks“ – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
-- „Avalik“ – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.
+* **„Asutuse sisene“** – tõlkemälu on jagatud ainult asutuse kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
+* **„Asutustega jagamiseks“** – tõlkemälu on jagatud ka teiste avaliku sektori asutuste kasutajatega, kelle roll lubab mälusid vaadata, hallata ja/või kasutada;
+* **„Avalik“** – tõlkemälu on jagatud kõikide Tõlkevärava kasutajatega.  
 
 
 [BREAK]
 
 **Tõlkemälu haldamine**  
 
-Tõlkemälu saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. **Vastava privileegiga kasutaja** saab muuta tõlkemälu nime, silte, kasutust, valdkonda ja kommentaare. Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
-- Tõlkemälusse saab salvestada **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus mälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“).
-- Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse selle **alamtellimuse tõlkesegmendid sellesse tõlkemällu** automaatselt. Tõlkemälu üldandmete vaates kuvatakse mäluga seotud alamtellimused, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud.
+Tõlkemälu (TMi) saab redigeerida vaid tõlkemälu omav asutus. Kui asutus ei soovi tõlkemälu teiste asutustega jagada või see sisaldab AK-märkega tekste, siis tuleb määrata kasutuspiiranguks „Asutuse sisene“.  Tõlkemälu andmete vaatamiseks ja haldamiseks tuleb klõpsata tõlkemälu nimetusele. Privileegiga **Asutuse tõlkemälu andmete muutmine** kasutaja saab muuta tõlkemälu nime, silte, kasutust, valdkonda, kommentaare ja tõlkemällu salvestatud segmente. 
 
-Asutuse tõlkemälusse salvestatud tõlgetes saab muudatusi teha kasutaja, kellel on privileeg „Asutuse tõlkemälude haldur“. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. 
+Tõlkemällu saab salvestada tõlkeid kahel järgmisel moel.
+* Tõlkemälusse saab salvestada **väljaspool Tõlkeväravat koostatud tõlkemälu**. Selleks tuleb avada tõlkemälu või luua uus tõlkemälu ja tõlkemälu .tmx-fail sellesse importida (nuppust „Impordi .tmx“).
+* Lisades tõlkemälu alamtellimusele „Peamine/Kirjuta“ mäluna, salvestatakse selle **alamtellimuse tõlkesegmendid valitud tõlkemällu** automaatselt. 
 
-[BREAK]
+Tõlkemälu üldandmete vaates kuvatakse konkreetse tõlkemäluga seotud alamtellimused. Kasutaja saab vaadata, milliste tellimuse tõlked on sellesse tõlkemällu salvestatud. See info annab ülevaate, milliste tellimuste tõlked sellest tõlkemällu salvestatud ja teha otsuseid, mis tüüpi tõlketellimustele seda mälu edaspidi saab „Peamine/Kirjuta“ mäluna külge panna.
+
+Asutuse tõlkemälusse salvestatud tõlkesegmentides saab muudatusi teha kasutaja, kellel on privileeg **„Asutuse tõlkemälu andmete muutmine“**. See võib olla vajalik siis, kui ajaloolistes tõlgetes on vaja tagasiulatuvalt teha parandusi või uuendada tõlgitud lausetes aegunud terminoloogiat/sõnastust. Tõlkemälud segmentide avamiseks, segmentides otsingu tegemiseks ja segmentide muutmiseks klõpsa mälu detailandmete vaatest nupule **„Ava tõlkemälu“**.
 
 **Tõlkemälude eksportimine**
  
-Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laaditakse alla .tmx-failina.
-- Ükshaaval eksportimist saab teha tõlkemälu detailvaates: avada soovitud mälu ja vajutada nupule „Ekspordi“.
-- Hulgi eksportimine on võimalik tõlkemälude koondvaates. Alla saab laadida ühe kindla keelesuuna koondmälu. Eksportimiseks on vajalik keelesuuna filtris valida ainult üks keelesuund (nt „et_en“). Eksportimisel luuakse kõikidest valitud tõlkemäludest üks koondmälu ja see salvestatakse kasutaja arvutisse. **NB!** Süsteem hoiatab kasutajat, kui eksportimiseks on valitud ka mitte-avalikud tõlkemälud. Kasutaja peab kontrollima, et ta tundlikuid andmeid kogemata alla ei laadiks.
-
-[BREAK]
-
+Tõlkemälusid saab alla laadida ühekaupa või hulgi. Tõlkemälud laaditakse alla **.tmx-failina**.
+* Ükshaaval eksportimist saab teha tõlkemälu detailvaates: avada soovitud mälu ja vajutada nupule „Ekspordi“.
+* Hulgi eksportimine on võimalik tõlkemälude koondvaates. Alla saab laadida ühe kindla keelesuuna koondmälu. Eksportimiseks on vajalik keelesuuna filtris valida ainult üks keelesuund (nt „et_en“). Eksportimisel luuakse kõikidest valitud tõlkemäludest üks koondmälu ja see salvestatakse kasutaja arvutisse. **NB!** Süsteem hoiatab kasutajat, kui eksportimiseks on valitud ka mitte-avalikud tõlkemälud. Kasutaja peab kontrollima, et ta tundlikuid andmeid kogemata alla ei laadiks.
 
 **Märkus.** Avaliku ja jagatud kasutuspiiranguga tõlkemälu andmeid kuvatakse kõikidele Tõlkevärava kasutajatele, kelle roll lubab mälusid vaadata, hallata ja/või kasutada. St kasutajatele kuvatakse mälu ID, nimi, valdkond, keelesuund, segmentide arv, loomise aeg ja kommentaar.
 
 Tõlkemälu saab hallata ja muuta vaid tõlkemälu omav asutus. Kui tõlkemälu omanik on teine asutus, siis seda muuta ei saa ja sellesse tõlkesegmente salvestada ei saa. Sinu asutusega jagatud tõlkemälu saab vaid vaadata tõlkemälude nimekirjas ja seda saab lisada oma asutuse tõlketellimustele, et tõlkijad saaksid sealt tõlkevasteid kasutada.
 
 Tõlkemälude kasutamisest saab juurde lugeda Tõlkevärava Wiki artiklist „Tõlketööde hankimise parimad praktikad ning põhimõtted“: https://github.com/keeleinstituut/tv-wiki/wiki/T%C3%B5lket%C3%B6%C3%B6de-hankimise-parimad-praktikad-ning-p%C3%B5him%C3%B5tted#t%C3%B5lkimisest-%C3%BCldiselt
+
+**Tõlkemälu segmentide redigeerimine redaktoris**  
+
+Tõlkemälu detailvaates saab privileegiga **„Asutuse tõlkemälu andmete muutmine“** kasutaja klõpsata nuppu **„Ava tõlkemälu“**, mis avab redaktori tõlkemälusse salvestatud tõlgete vaatamiseks ja nende redigeerimiseks. Avada ja redigeerida saab tõlkemälusid, mis kuuluvad kasutaja enda asutusele. Teiste asutuste avalikke või jagatud tõlkemälusid avada ja redigeerida ei saa.
+
+Redaktor kuvab tõlkemällu salvestatud tõlkesegmendid kahes veerus: lähtekeel vasakul ja sihtkeel paremal (sarnaselt CAT-tööriistaga). Lehe ülaosas on otsinguväljad, kust saab otsida nii lähte- kui sihtkeele teksti sõnade, fraaside või lausete järgi.  Kui otsingule tulemusi ei leita, ei kuvata kasutajale ühtegi segmenti. Lehe alumises osas kuvatakse alati segmentide arv, mida parasjagu kasutajale välja kuvatakse või filtreeritakse.
+
+* Segmendile klõpsates kuvatakse selle **lisainfo**: tõlkeühiku unikaalne ID, lähteteksti ja sihtteksti tähemärkide arv, loomise ja uuendamise aeg.
+* **Ühe segmendi muutmine**: sihtsegmendile klõpsates saab tõlkes teha soovitud muudatuses ja kõik tehtud muudatused salvestuvad automaatselt. 
+* Redaktoris saab kasutada ka **vormistamise kiirnuppe** (rasvane, kaldkiri, allajoonitud, ülaindeks ja alaineks), et teha tõlgetes vormistuslikke muudatusi.
+* Segmendi kustutamine käib prügikasti ikooniga nupust.
+* Tõlkemälu redaktoris avamise tegevus logitakse kasutajapõhiselt.
+
+**Massmuudatused ja funktsioon „Leia ja asenda“**
+Sihtkeele otsinguriba paremas osas on noolekesega ikoon, mille alt avaneb asendamise funktsioon. Esmalt tuleb tippida reale „Filtreeri sihttekstist“ otsitav tekst ja seejärel tippida reale „Asenda tekstiga" uus tekst, millega soovitakse tõlget üle kirjutada. Leitud vastete asendamiseks on kaks valitut: „Asenda“ või „Asenda kõik“. Asendus rakendub ainult tekstiosale, mis on otsingu tulemusel leitud. 
+
+** Samaaegne TMi redigeerimine redaktoris**: kui üks kasutaja on tõlkemälu redigeerimist alustanud, siis lukustatakse see teiste kasutajate jaoks. Teised kasutajad ei saa samal ajal seda tõlkemälu redaktoris avada.
+
 
 [END]
 
