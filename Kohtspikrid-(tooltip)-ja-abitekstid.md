@@ -256,9 +256,10 @@ Päringu avamisel kuvatakse päringu detailid kahes osas.
 **Päringule vastamine**  
 
 Päringule klõpsates avaneb selle detailvaade ja päringu allosas saab väljale „Hind“ sisestada kogumaksumuse (kui tellija seda küsib). Lisaks saab vabatekstiväljale lisada tellijale kommentaari. Seejärel saab väline teostaja pakutava töö vastu võtta või sellest keelduda.
-* „Keeldu“: päringu staatuseks määratakse „Keeldutud“. Süsteem palub enne keeldumise kinnitamist lisada kommentaari. Pärast keeldumist ei saa väline teostaja päringut enam muuta ega sellele vastata ja jagatud failid pole enam kättesaadavad.
-* „Võta päring vastu“: süsteem saadab tellijale vastava teavituse ning kasutajale kuvatakse teade „Päring on vastu võetud ja edastatud tellijale ülevaatamiseks“.  
-Kui teostaja ei jõua reageerimisaja jooksul vastata, määrab süsteem päringu staatuseks automaatselt „Aegunud“ ja päring suletakse.
+* **„Keeldu“**: päringu staatuseks määratakse „Keeldutud“. Süsteem palub enne keeldumise kinnitamist lisada kommentaari. Pärast keeldumist ei saa väline teostaja päringut enam muuta ega sellele vastata ja jagatud failid pole enam kättesaadavad.
+* **„Võta päring vastu“**: süsteem saadab tellijale vastava teavituse ning kasutajale kuvatakse teade „Päring on vastu võetud ja edastatud tellijale ülevaatamiseks“.  
+
+Kui teostaja ei jõua reageerimisaja jooksul vastata, määrab süsteem päringu staatuseks automaatselt **„Aegunud“** ja päring suletakse.
 Keeldumise, vastuvõtmise ja aegumise kohta saadetakse tellijale automaatteade meili teel.
 
 [END]
