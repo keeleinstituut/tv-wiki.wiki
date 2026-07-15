@@ -178,6 +178,7 @@ Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edene
 Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
 
 [END]
+
 [START]
 
 ## Tellimuste aruande eksport
@@ -189,10 +190,6 @@ Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. M
 Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodikokkuvõtete koostamiseks, statistika tegemiseks jms.
 
 [END]
-
-
-[BREAK] 
-
 
 [START]
 
@@ -216,8 +213,22 @@ Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva. Asutus
 
 [START]
 
-## Asutuse süsteemi sätted
+## Asutuse andmete haldamine
 
+**Asutuse andmete haldamine**
+Asutuse andmetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, üldine meiliaadress, telefoninumber. Soovitame lisada siia kontaktandmed, millelt tellija seoses päringute ja tellimustega ühendust saab võtta.  
+
+**Tööajad ja puhkepäevad**
+Asutuse andmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevi. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajatele. Soovi korral saab kasutaja andmete all neid muuta, kui need erinevad asutuse omadest.  
+
+**Üksused**
+Välisel teostajal puuduvad üksused.** 
+
+**Auditlogi sätted**
+Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva.
+
+**Azure OpenAI sätted**
+Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või faili. Süsteemi saab lisada Azure OpenAI (Copilot) (Microsofti suur keelemudel; asutusepõhine litsents) litsentsi. Copiloti kasutamiseks tuleb asutuse peakasutajal Azure OpenAI API võti Tõlkeväravasse lisada.
 
 
 [START]
@@ -225,17 +236,8 @@ Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva. Asutus
 ## Auditlogid
 
 Logide kuvamiseks ja .csv faili eksportimiseks tuleb määrata parameetrid, mille kohta andmeid otsitakse.  
-Logidest saab vaadata järgmist:  
-- kasutajate sisse-ja väljalogimine;  
-- kasutajate lisamine/deaktiveerimine/arhiveerimine;  
-- teostajate andmete muutmine;  
-- tellimuste lisamine/muutmine/tühistamine;  
-- rollide lisamine/muutmine/kustutamine;  
-- süsteemiteadete saatmine;  
-- failide lisamine/kustutamine/eksportimine.  
+Logisid säilitatakse 731 päeva.
 
 [BREAK]
-
-Logisid säilitatakse 731 päeva.
 
 [END]
