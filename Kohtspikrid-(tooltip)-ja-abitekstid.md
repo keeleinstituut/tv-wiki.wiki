@@ -239,28 +239,27 @@ Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandm
 
 Päringu avamisel kuvatakse päringu detailid kahes osas.  
 
-1. Päringu andmed  
+**Päringu andmed**  
 * Tellija nimi, asutus, meil ja telefoninumber  
 * Päringule vastamise tähtaeg  
 * Erijuhised päringu kohta  
 
-2. Tellimuse andmed  
+**Tellimuse andmed**  
 * Tellimuse ID ja tüüp
 * Valdkond
 * Tähtaeg (suulise tõlke puhul kuvatakse ka algusaeg, kestus ning tellimuse viis: kaugtõlge/kontakttõlge koos aadressi või lingiga)
 * Erijuhised tellimuse kohta
 * Lähtekeel ja sihtkeel
 * Lähtefailid (kui need on päringuga jagatud)
-* Maht
+* Maht  
 
 **Päringule vastamine**  
 
 Päringule klõpsates avaneb selle detailvaade ja päringu allosas saab väljale „Hind“ sisestada kogumaksumuse (kui tellija seda küsib). Lisaks saab vabatekstiväljale lisada tellijale kommentaari. Seejärel saab väline teostaja teada anda, kas ta on valmis pakutava töö vastu võtma või keeldub.
 * **„Keeldu“**: päringu staatuseks määratakse „Keeldutud“. Süsteem palub enne keeldumise kinnitamist lisada kommentaari. Pärast keeldumist ei saa väline teostaja päringut enam muuta ega sellele vastata ja jagatud failid pole enam kättesaadavad.
 * **„Võta päring vastu“**: süsteem saadab tellijale vastava teavituse ning kasutajale kuvatakse teade „Päring on vastu võetud ja edastatud tellijale ülevaatamiseks“.  
-
-Kui teostaja ei jõua reageerimisaja jooksul vastata, määrab süsteem päringu staatuseks automaatselt **„Aegunud“** ja päring suletakse.
-Keeldumise, vastuvõtmise ja aegumise kohta saadetakse tellijale automaatteade meili teel.
+* Kui teostaja ei jõua reageerimisaja jooksul vastata, määrab süsteem päringu staatuseks automaatselt **„Aegunud“** ja päring suletakse.
+Keeldumise, vastuvõtmise ja aegumise kohta saadetakse tellijale automaatteade meili teel.  
 
 [END]
 
