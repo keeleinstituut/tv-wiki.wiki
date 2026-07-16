@@ -68,23 +68,76 @@ Märkus. Igale kasutajale tuleb määrata **ainult üks roll**. See välistab ol
 
 ## Tellimused
 
-Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga seotud tellimusi.
-Kui kasutajale on antud õigus näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja seejärel kuvatakse kõiki tellimusi.
-Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi, siltide, staatuse, maksumuse, tähtaja, loomisaja, algusaja ja tellija järgi.
+Tellimuste lehel kuvatakse kõiki sisseloginud kasutajaga jagatud tellimusi. 
+Kui kasutajale on antud õigus näha ka asutuse teisi tellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja seejärel kuvatakse kõiki tellimusi. 
+Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi, staatuse, tähtaja ja loomisaja järgi. Tellimuse sildid, maksumus ja tellija ei ole välisele partnerile filtreeritavad.
 
 [BREAK]
 
 **Tellimuste staatused**  
-- Uus – tellija loodud uus tellimus  
-- Registreeritud – tõlkekorraldajale töösse registreeritud tellimus  
-- Tühistatud – tühistatud tellimus  
-- Tellijale edastatud – tellijale saadetud valmis tellimus  
+- Uus – uus tellimus, millel puudub tellijapoolne tõlkekorraldaja  
+- Registreeritud – uus tellimus, millele on määratud tellijapoolne tõlkekorraldaja  
+- Edastatud – tellijale saadetud valmis tellimus  
 - Tagasi lükatud – tellija poolt tagasi lükatud ja parandamist vajav valmis tellimus  
 - Parandatud – tellijale saadetud parandatud valmis tellimus  
-- Vastu võetud – tellija poolt vastu võetud valmis tellimus
+- Vastuvõetud – tellija poolt vastu võetud valmis tellimus
+
+**Tellimuse hierarhia**: tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada välistele teostajatele päringuid ja neid tellimuseks vormistada.
+
+**Mis infot saab tellimuse, alamtellimuse ja ülesande ID-st?**
+
+Näide tellimuse ID-st: **ABC-2027-07-T-123**
+
+**1. Tellija asutuse lühend**
+Iga tellimuse ID algab tellija asutuse lühendiga ja see annab kasutajale märku, kes on tellimuse teinud.
+
+**2. Tellimuse loomise aeg**
+Igas tellimuse numbris on viide aasta arvule ja kuu nimetusele, millal tellimus on loodud.
+
+**3. Tellimuse tüüp**
+Tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu.
+
+Suuline tõlge – S
+Järeltõlge – JÄ
+Sünkroontõlge – SÜ
+Viipekeel – VK
+Tõlkimine(CAT), Ülevaatus – T
+Tõlkimine(CAT) – T
+Tõlkimine, Ülevaatus – T
+Tõlkimine – T
+Toimetamine, Ülevaatus – TO
+Toimetamine – TO
+Toimetatud tõlge, Ülevaatus – TO
+Toimetatud tõlge – TT
+Tõlkimine(CAT), Toimetamine, Ülevaatus – TT
+Tõlkimine(CAT), Toimetamine – TT
+Tõlkimine, Toimetamine, Ülevaatus – TT
+Tõlkimine, Toimetamine – TT
+Käsikirjaline tõlge, Ülevaatus – KT
+Käsikirjaline tõlge – KT
+Terminoloogia töö – TR
+Vandetõlge (CAT), Ülevaatus – VT
+Vandetõlge (CAT) – VT
+Vandetõlge, Ülevaatus – VT
+Vandetõlge – VT
+
+Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine tõlketööriistas.
+
+**4. Tellimuse enda number**
+Viimane tellimuse ID osa on tellimuse enda unikaalne number.
+
+Näide alamtellimuse ID-st: ABC-2027-07-T-123**-et-EEen-GB-1**
+
+**5. Keelepaar ja alamtellimuse number**
+Alamtellimuse vaates kuvatakse tellimuse ID järel ka keelepaar ja alamtellimuse number. Ülal näites on keelepaar eesti keelest inglise keelde ning alamtellimuse number on üks.
+
+Näide ülesande ID-st: ABC-2027-07-T-123-et-EEen-GB-1**/1.1**
+
+**6. Ülesande number**
+Ülesande vaates vaates kuvatakse alamtellimuse ID järel ka ülesande number. Ülal näites on ülesande number üks.
+
 
 [END]
-
 
 [START]
 
@@ -99,8 +152,8 @@ Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesande
 
 ## Tellimuse detailid
 
-Tellimuse detailide all kuvatakse tellimuse üldandmeid, tellija poolse tõlkekorraldaja andmeid ja tellimuse lähte-ja abifaile.
-Väline teostaja ei saa tellimuse andmeid muuta. Seda saab teha vaid tellija astus. Kui tellimuse andmeid on vaja muuta (nt kui midagi on puudu), siis tuleks sellest teada anda tellijale.
+Tellimuse detailide all kuvatakse tellimuse üldandmeid, tellija tõlkekorraldaja andmeid ja tellimuse lähte-ja abifaile.
+Väline teostaja ei saa tellimuse andmeid muuta. Seda saab teha vaid tellija astus. Kui tellimuse andmeid on vaja muuta (nt kui midagi on puudu), siis tuleks sellest tellijale teada anda.
 
 **Alamtellimuse haldamine**
 
