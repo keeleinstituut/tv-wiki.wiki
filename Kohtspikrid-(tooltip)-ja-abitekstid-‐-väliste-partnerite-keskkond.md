@@ -90,7 +90,7 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 
 **1. Tellija asutuse lühend:** iga tellimuse ID algab tellija asutuse lühendiga ja see annab kasutajale märku, kes on tellimuse teinud.
 
-**2. Tellimuse loomise aeg**: igas tellimuse numbris on viide aasta arvule ja kuu nimetusele, millal tellimus on loodud.
+**2. Tellimuse loomise aeg**: igas tellimuse numbris on viide aastale ja kuule, millal tellimus on loodud.
 
 **3. Tellimuse tüüp**: tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu:
 
