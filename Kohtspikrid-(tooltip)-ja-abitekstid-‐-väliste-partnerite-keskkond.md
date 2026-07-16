@@ -167,14 +167,14 @@ Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, vastatud, ke
 
 Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (tellimuse tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: vajadusel sisestada hinna, lisada kommentaari ja päringu kas vastu võtta või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.  
 
-**Päringute nimekirja vaates kuvatakse järgmiseid andmeid**
-Ülesande ID - ülesande ID, mille kohta päring tehti
-Tellija - asutus, kes päringu saatis
-Tellija e-post - tellija asutuse üldine kontakt 
-Töö tüüp - teenus, mida tellija vajab
-Keelesuund - päringu lähte-ja sihtkeel
-Staatus - päringu staatus
-Tähtaeg - päringule vastamise tähtaeg
+**Päringute nimekirja vaates kuvatakse järgmiseid andmeid**  
+* Ülesande ID: ülesande ID, mille kohta päring tehti
+* Tellija: asutus, kes päringu saatis
+* Tellija e-post: tellija asutuse üldine kontakt
+* Töö tüüp: teenus, mida tellija vajab.
+* Keelesuund: päringu lähte-ja sihtkeel
+* Staatus: päringu staatus
+* Tähtaeg: päringule vastamise tähtaeg
 
 [BREAK]  
 
