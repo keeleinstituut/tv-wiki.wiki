@@ -16,13 +16,13 @@ Kasutajate andmete haldamiseks tuleb klõpsata valitud kasutaja kasutajakonto ID
 * muuta tema konto rolli (juurdepääsuõiguseid) ning
 * kontot deaktiveerida/arhiveerida.
 
-
+Igal kasutajal sabb olla vaid **ainult üks roll**, kui on vaja kasutajajale anda mitme erineva rolli privileegid, siis tuleb süsteemi luua juurde uus roll. 
 
 **Aktiveerimine/arhiveerimine**
 
 Konto deaktiveerimisel kasutaja juurdepääsuõigused peatatakse ja tema roll(id) võetakse ära. See sobib kasutaja juurdepääsu ajutiseks peatamiseks. Kui pole soovi kontot hiljem taas aktiveerida, siis tuleks kasutaja konto arhiveerida.  
 Kui kasutaja konto deaktiveeritakse ja kasutaja pole ise oma poolikuid töid kolleegidele suunanud, siis on vaid vastavate õigustega kasutajal juurdepääs tema poolikutele tellimustele, alamtellimustele ja ülesannetele. Deaktiveeritud konto aktiveerimiseks tuleb klõpsata nupule „Aktiveeri konto“ ja kontole määrata roll. Kasutaja juurdepääs taastatakse ja ta näeb endaga seotud tellimuste, alamtellimuste või ülesannete ajalugu, kui tema uus roll seda lubab.  
-Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuses luua. Arhiveeritud kasutajaga seotud isikukoodile saab uue konto luua: süsteemis luuakse uue unikaalse identifikaatoriga konto, mis on kasutaja isikukoodiga seotud ja sellega seotakse ka kõik uued tellimused (vana kontoga seotud tellimusi selle kontoga ei seota).
+Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuses luua. Arhiveeritud kasutajaga seotud isikukoodile saab uue konto luua: süsteemis luuakse uue unikaalse identifikaatoriga konto, mis on kasutaja isikukoodiga seotud ja sellega seotakse ka kõik uued tellimused (vana kontoga seotud tellimusi selle kontoga ei näe).
 
 [END]
 
@@ -30,7 +30,7 @@ Aktiveeritud/deaktiveeritud kasutajale ei saa uut kontot samas asutuses luua. Ar
 ## Kasutajate lisamine
 
 Kasutaja lisamiseks süsteemi tuleb importida kasutaja andmed CSV-failiga. Laadi faili mall alla siit ([kasutajad_utf.csv](https://github.com/keeleinstituut/tv-tolkevarav/files/15483853/kasutajad_utf.csv)). Kasutaja(te) lisamine töötab vaid selle malliga.
-Kasutaja konto loomiseks tuleb failis kasutaja(te) andmetega täita vajalikud andmeväljad. Pärast faili üleslaadimist tuleb kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
+Kontode loomiseks tuleb failis kasutajate andmetega täita vajalikud andmeväljad. Pärast faili üleslaadimist palun kontrollida, et kõik andmed oleksid korrektsed ja vajadusel parandada vead. Kui kõik andmed on korrektsed, siis klõpsa „Salvesta ja saada teavitused“ nupule. Seejärel saavad kõik uued kasutajad teate, et neile on loodud konto Tõlkeväravas.
 
 [BREAK]
 
@@ -46,27 +46,20 @@ Soovitame Tõlkeväravasse luua järgmised rollid:
 
 * teostaja;  
 * tõlkekorraldaja;  
-* asutuse peakasutaja.  
-
-[BREAK]
+* asutuse peakasutaja. 
 
 Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada. Asutuse rollidele antud privileege saab muuta vaid asutuse peakasutaja. Rollide arv, nendega seotud privileegid ja rollide nimetused võivad erineda sõltuvalt asutuse vajadustest.
 
-[BREAK]
-
-Rollide haldamisega seotud privileegid:  
-* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaid vaadata;  
+**Rollide haldamisega seotud privileegid:**  
+* „Rollihalduse tabeli vaatamine“ – lubab rollide tabelit vaadata;  
 * „Rolli lisamine süsteemi“ – lubab rollide tabelise lisada juurde uusi rolle;  
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
-* „Rolli kustutamine“ – lubab olemasolevaid rolle kustutada.  
-
-[BREAK]
+* „Rolli kustutamine“ – lubab rolle kustutada.  
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada:
 [Rollide-privileegide-tabel-väliste-partnerite-institutisioon_02.06.2026 2.xlsx](https://github.com/user-attachments/files/29599067/Rollide-privileegide-tabel-valiste-partnerite-institutisioon_02.06.2026.2.xlsx)
 
-Märkus. Igale kasutajale tuleb määrata ainult üks roll. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid sattuvad teineteisega vastuollu.
-
+Märkus. Igale kasutajale tuleb määrata **ainult üks roll**. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid sattuvad teineteisega vastuollu.
 
 
 [END]
