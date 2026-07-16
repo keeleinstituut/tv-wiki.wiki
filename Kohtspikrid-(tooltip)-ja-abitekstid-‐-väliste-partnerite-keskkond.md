@@ -82,59 +82,53 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 - Parandatud – tellijale saadetud parandatud valmis tellimus  
 - Vastuvõetud – tellija poolt vastu võetud valmis tellimus
 
-**Tellimuse hierarhia**: tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada välistele teostajatele päringuid ja neid tellimuseks vormistada.
+**Tellimuse hierarhia:** tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada välistele teostajatele päringuid ja neid tellimuseks vormistada.
 
-**Mis infot saab tellimuse, alamtellimuse ja ülesande ID-st?**
+**Mis infot saab tellimuse, alamtellimuse ja ülesande ID-st?**  
 
-Näide tellimuse ID-st: **ABC-2027-07-T-123**
+**Näide tellimuse ID-st: ABC-2027-07-T-123**
 
-**1. Tellija asutuse lühend**
-Iga tellimuse ID algab tellija asutuse lühendiga ja see annab kasutajale märku, kes on tellimuse teinud.
+**1. Tellija asutuse lühend:** iga tellimuse ID algab tellija asutuse lühendiga ja see annab kasutajale märku, kes on tellimuse teinud.
 
-**2. Tellimuse loomise aeg**
-Igas tellimuse numbris on viide aasta arvule ja kuu nimetusele, millal tellimus on loodud.
+**2. Tellimuse loomise aeg**: igas tellimuse numbris on viide aasta arvule ja kuu nimetusele, millal tellimus on loodud.
 
-**3. Tellimuse tüüp**
-Tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu.
+**3. Tellimuse tüüp**: tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu:
 
-Suuline tõlge – S
-Järeltõlge – JÄ
-Sünkroontõlge – SÜ
-Viipekeel – VK
-Tõlkimine(CAT), Ülevaatus – T
-Tõlkimine(CAT) – T
-Tõlkimine, Ülevaatus – T
-Tõlkimine – T
-Toimetamine, Ülevaatus – TO
-Toimetamine – TO
-Toimetatud tõlge, Ülevaatus – TO
-Toimetatud tõlge – TT
-Tõlkimine(CAT), Toimetamine, Ülevaatus – TT
-Tõlkimine(CAT), Toimetamine – TT
-Tõlkimine, Toimetamine, Ülevaatus – TT
-Tõlkimine, Toimetamine – TT
-Käsikirjaline tõlge, Ülevaatus – KT
-Käsikirjaline tõlge – KT
-Terminoloogia töö – TR
-Vandetõlge (CAT), Ülevaatus – VT
-Vandetõlge (CAT) – VT
-Vandetõlge, Ülevaatus – VT
-Vandetõlge – VT
+Suuline tõlge – **S**; 
+Järeltõlge – JÄ; 
+Sünkroontõlge – SÜ; 
+Viipekeel – VK; 
+Tõlkimine(CAT), Ülevaatus – T; 
+Tõlkimine(CAT) – T; 
+Tõlkimine, Ülevaatus – T; 
+Tõlkimine – T; 
+Toimetamine, Ülevaatus – TO; 
+Toimetamine – TO; 
+Toimetatud tõlge, Ülevaatus – TO; 
+Toimetatud tõlge – TT; 
+Tõlkimine(CAT), Toimetamine, Ülevaatus – TT; 
+Tõlkimine(CAT), Toimetamine – TT; 
+Tõlkimine, Toimetamine, Ülevaatus – TT; 
+Tõlkimine, Toimetamine – TT; 
+Käsikirjaline tõlge, Ülevaatus – KT; 
+Käsikirjaline tõlge – KT; 
+Terminoloogia töö – TR; 
+Vandetõlge (CAT), Ülevaatus – VT; 
+Vandetõlge (CAT) – VT; 
+Vandetõlge, Ülevaatus – VT; 
+Vandetõlge – VT.
 
 Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine tõlketööriistas.
 
-**4. Tellimuse enda number**
-Viimane tellimuse ID osa on tellimuse enda unikaalne number.
+**4. Tellimuse enda number:** viimane tellimuse ID osa on tellimuse enda unikaalne number.
 
 Näide alamtellimuse ID-st: ABC-2027-07-T-123**-et-EEen-GB-1**
 
-**5. Keelepaar ja alamtellimuse number**
-Alamtellimuse vaates kuvatakse tellimuse ID järel ka keelepaar ja alamtellimuse number. Ülal näites on keelepaar eesti keelest inglise keelde ning alamtellimuse number on üks.
+**5. Keelepaar ja alamtellimuse number:** alamtellimuse vaates kuvatakse tellimuse ID järel ka keelepaar ja alamtellimuse number. Ülal näites on keelepaar eesti keelest inglise keelde ning alamtellimuse number on üks.
 
-Näide ülesande ID-st: ABC-2027-07-T-123-et-EEen-GB-1**/1.1**
+**Näide ülesande ID-st: ABC-2027-07-T-123-et-EEen-GB-1/1.1**
 
-**6. Ülesande number**
-Ülesande vaates vaates kuvatakse alamtellimuse ID järel ka ülesande number. Ülal näites on ülesande number üks.
+**6. Ülesande number:** ülesande vaates vaates kuvatakse alamtellimuse ID järel ka ülesande number. Ülal näites on ülesande number üks.
 
 
 [END]
