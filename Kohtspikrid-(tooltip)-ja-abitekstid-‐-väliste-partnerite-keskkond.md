@@ -16,7 +16,7 @@ Kasutajate andmete haldamiseks tuleb klõpsata valitud kasutaja kasutajakonto ID
 * muuta tema konto rolli (juurdepääsuõiguseid) ning
 * kontot deaktiveerida/arhiveerida.
 
-Igal kasutajal sabb olla vaid **ainult üks roll**, kui on vaja kasutajajale anda mitme erineva rolli privileegid, siis tuleb süsteemi luua juurde uus roll. 
+Igal kasutajal saab olla vaid **ainult üks roll**, kui on vaja kasutajajale anda mitme erineva rolli privileegid, siis tuleb süsteemi luua juurde uus roll. 
 
 **Aktiveerimine/arhiveerimine**
 
@@ -75,14 +75,14 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 [BREAK]
 
 **Tellimuste staatused**  
-* Uus – uus tellimus, millel puudub tellijapoolne tõlkekorraldaja  
-* Registreeritud – uus tellimus, millele on määratud tellijapoolne tõlkekorraldaja  
-* Edastatud – tellijale saadetud valmis tellimus  
-* Tagasi lükatud – tellija poolt tagasi lükatud ja parandamist vajav valmis tellimus  
-* Parandatud – tellijale saadetud parandatud valmis tellimus  
-* Vastuvõetud – tellija poolt vastu võetud valmis tellimus
+* „Uus“ – uus tellimus, millel puudub tellijapoolne tõlkekorraldaja  
+* „Registreeritud“ – uus tellimus, millele on määratud tellijapoolne tõlkekorraldaja  
+* „Edastatud“ – tellijale saadetud valmis tellimus  
+* „Tagasi lükatud“ – tellija poolt tagasi lükatud ja parandamist vajav valmis tellimus  
+* „Parandatud“ – tellijale saadetud parandatud valmis tellimus  
+* „Vastuvõetud“ – tellija poolt vastu võetud valmis tellimus
 
-**Tellimuse hierarhia:** tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada välistele teostajatele päringuid ja neid tellimuseks vormistada.
+**Tellimuse hierarhia:** tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada päringuid ja neid tellimuseks vormistada.
 
 **Mis infot saab tellimuse, alamtellimuse ja ülesande ID-st?**  
 
@@ -94,8 +94,8 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 
 **3. Tellimuse tüüp**: tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu:
 
-Suuline tõlge – S; 
-Järeltõlge – JÄ; 
+„Suuline tõlge – S; <br>
+Järeltõlge – JÄ; <br>
 Sünkroontõlge – SÜ; 
 Viipekeel – VK; 
 Tõlkimine(CAT), Ülevaatus – T; 
@@ -128,7 +128,7 @@ Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse
 
 **Näide ülesande ID-st: ABC-2027-07-T-123-et-EEen-GB-1/1.1**
 
-**6. Ülesande number:** ülesande vaates vaates kuvatakse alamtellimuse ID järel ka ülesande number. Ülal näites on ülesande number üks.
+**6. Ülesande number:** ülesande vaates kuvatakse alamtellimuse ID järel ka ülesande number. Ülal näites on ülesande number üks.
 
 
 [END]
@@ -147,10 +147,10 @@ Lisaks saab alamtellimusi filtreerida ID, seotud viite, keelesuuna, tüübi, sta
 
 **Alamtellimuste staatused** 
 
-* Uus - alamtellimusele ei ole teostajat määratud
-* Teostajale edastatud - ülesanne on saadetud teostajale ootel ülesannete alla (selleks peab tellija enda poolt failid 
-* Teostamisel - alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
-* Teostatud - alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
+* „Uus“ - alamtellimusele ei ole teostajat määratud
+* „Teostajale edastatud“ - ülesanne on saadetud teostajale ootel ülesannete alla (selleks peab tellija enda poolt failid 
+* „Teostamisel“ - alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
+* „Teostatud“ - alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
 
 Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu, tuleks sellest kirjutada tellijale. Tellija asutuse tõlkekorraldaja peab alamtellimuse ülesandeid jagama ka teostajatega enda poolelt.
 
@@ -178,8 +178,8 @@ Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesande
 
 ## Tellimuse detailid
 
-Tellimuse detailide all kuvatakse tellimuse üldandmeid, tellija tõlkekorraldaja andmeid ja tellimuse lähte-ja abifaile.
-Väline teostaja ei saa tellimuse andmeid muuta. Seda saab teha vaid tellija astus. Kui tellimuse andmeid on vaja muuta (nt kui midagi on puudu), siis tuleks sellest tellijale teada anda.
+Tellimuse detailide all kuvatakse tellimuse üldandmeid, tellija tõlkekorraldaja andmeid ja tellimuse lähte- ja abifaile.
+Väline teostaja ei saa tellimuse andmeid muuta. Seda saab teha vaid tellija asutus. Kui tellimuse andmeid on vaja muuta (nt kui midagi on puudu), siis tuleks sellest tellijale teada anda.
 
 **Alamtellimuse haldamine**
 
@@ -204,7 +204,7 @@ Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandm
 * Tellija: asutus, kes päringu saatis
 * Tellija e-post: tellija asutuse üldine kontakt
 * Töö tüüp: teenus, mida tellija vajab.
-* Keelesuund: päringu lähte-ja sihtkeel
+* Keelesuund: päringu lähte- ja sihtkeel
 * Staatus: päringu staatus
 * Tähtaeg: päringule vastamise tähtaeg
 
@@ -253,17 +253,19 @@ Tõlkevärava kasutajakontod on seotud kasutaja isikukoodi ja nimega. Teostajate
 [START]
 
 ## Ülesanded
-Ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud aktiivseid ülesandeid.
+Ülesannete lehel kuvatakse kõiki kasutajaga seotud aktiivseid ülesandeid.
 
 [END]
 
 
 [START]
 
-**Mida on tõlketööriistaga tõlkimiseks vaja?**  
+**Mida on tõlketööriistaga tõlkimiseks vaja?**   
+
 Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
 
-**Mis juhtub, kui internetiühendus katkeb?**  
+**Mis juhtub, kui internetiühendus katkeb?**   
+
 Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
 Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
@@ -271,6 +273,7 @@ Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkid
 ### Kiirklahvide otseteed  
 
 **Nipid kiiremini töötamiseks**  
+
 Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormindamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
 
 
@@ -298,19 +301,24 @@ Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jn
 
 ## Asutuse andmete haldamine
 
-**Asutuse andmete haldamine**
-Asutuse andmetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, üldine meiliaadress, telefoninumber. Soovitame lisada siia kontaktandmed, millelt tellija seoses päringute ja tellimustega ühendust saab võtta.  
+**Asutuse andmete haldamine**  
 
-**Tööajad ja puhkepäevad**
+Asutuse andmetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, üldine meiliaadress, telefoninumber. Soovitame lisada siia kontaktandmed, millelt tellija seoses päringute ja tellimustega ühendust saab võtta.   
+
+**Tööajad ja puhkepäevad**  
+
 Asutuse andmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevi. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajatele. Soovi korral saab kasutaja andmete all neid muuta, kui need erinevad asutuse omadest.  
 
-**Üksused**
-Välisel teostajal puuduvad üksused.** 
+**Üksused**  
 
-**Auditlogi sätted**
+Välisel teostajal puuduvad üksused.  
+
+**Auditlogi sätted**  
+
 Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva.
 
-**Azure OpenAI sätted**
+**Azure OpenAI sätted** 
+
 Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või faili. Süsteemi saab lisada Azure OpenAI (Copilot) (Microsofti suur keelemudel; asutusepõhine litsents) litsentsi. Copiloti kasutamiseks tuleb asutuse peakasutajal Azure OpenAI API võti Tõlkeväravasse lisada.
 
 
