@@ -75,12 +75,12 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 [BREAK]
 
 **Tellimuste staatused**  
-- Uus – uus tellimus, millel puudub tellijapoolne tõlkekorraldaja  
-- Registreeritud – uus tellimus, millele on määratud tellijapoolne tõlkekorraldaja  
-- Edastatud – tellijale saadetud valmis tellimus  
-- Tagasi lükatud – tellija poolt tagasi lükatud ja parandamist vajav valmis tellimus  
-- Parandatud – tellijale saadetud parandatud valmis tellimus  
-- Vastuvõetud – tellija poolt vastu võetud valmis tellimus
+* Uus – uus tellimus, millel puudub tellijapoolne tõlkekorraldaja  
+* Registreeritud – uus tellimus, millele on määratud tellijapoolne tõlkekorraldaja  
+* Edastatud – tellijale saadetud valmis tellimus  
+* Tagasi lükatud – tellija poolt tagasi lükatud ja parandamist vajav valmis tellimus  
+* Parandatud – tellijale saadetud parandatud valmis tellimus  
+* Vastuvõetud – tellija poolt vastu võetud valmis tellimus
 
 **Tellimuse hierarhia:** tellimus -> alamtellimus -> ülesanne. Ülesannete kohta saab tellija koostada välistele teostajatele päringuid ja neid tellimuseks vormistada.
 
@@ -135,6 +135,32 @@ Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse
 
 [START]
 
+## Alamtellimused  
+
+Alamtellimuste lehel kuvatakse kõiki kasutajale nähtavaid alamtellimusi. 
+
+Kui kasutajale on antud juurdepääs, et näha ka asutuse teisi alamtellimusi, siis saab eemaldada linnukese valikust „Soovin näha vaid oma tellimusi“ ja kuvatakse kõiki alamtellimusi.
+
+Lisaks saab alamtellimusi filtreerida ID, seotud viite, keelesuuna, tüübi, staatuse, tähtaja ja loomisaja järgi. Tellimuse sildid, maksumus ja tellija ei ole välisele partnerile filtreeritavad.
+
+[BREAK] 
+
+**Alamtellimuste staatused** 
+
+* Uus - alamtellimusele ei ole teostajat määratud
+* Teostajale edastatud - ülesanne on saadetud teostajale ootel ülesannete alla (selleks peab tellija enda poolt failid 
+* Teostamisel - alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
+* Teostatud - alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
+
+Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu, tuleks sellest kirjutada tellijale. Tellija asutuse tõlkekorraldaja peab alamtellimuse ülesandeid jagama ka teostajatega enda poolelt.
+
+Tühistatud tellimused kaovad välise teostaja tellimuste loetelust täielikult.
+
+
+[END]
+
+[START]
+
 ## Minu ülesanded
 
 Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesandeid. Võimalik on vaadata aktiivseid ja ootel ülesandeid ning teostatud ülesannete ajalugu. Lisaks saab ülesandeid filtreerida ID, viite, keelesuuna, maksumuse, tüübi, siltide, tähtaja, loomisaja, algusaja ja tellija järgi.
@@ -167,7 +193,7 @@ Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, vastatud, ke
 
 Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (tellimuse tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: vajadusel sisestada hinna, lisada kommentaari ja päringu kas vastu võtta või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.  
 
-**Päringute nimekirja vaates kuvatakse järgmiseid andmeid**  
+**Päringute nimekirjas kuvatakse järgmiseid andmeid**  
 * Ülesande ID: ülesande ID, mille kohta päring tehti
 * Tellija: asutus, kes päringu saatis
 * Tellija e-post: tellija asutuse üldine kontakt
