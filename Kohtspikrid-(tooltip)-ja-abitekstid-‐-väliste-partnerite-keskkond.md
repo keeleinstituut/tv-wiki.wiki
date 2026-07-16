@@ -162,6 +162,7 @@ Tühistatud tellimused kaovad välise teostaja tellimuste loetelust täielikult.
 
 Märkus. Teostaja saab ülesandeid vastu võtta vaid minu ülesannete kaudu. Kui tõlkebüroo tõlkekorraldaja ja teostaja on sama isik, siis tõlkekorraldajana saab tellimust korraldada alamtellimuste kaudu ja teostajana minu ülesannete vaate kaudu.
 
+Kui teostajat on vaja vahetada, siis seda saab igal ajal teha. Selleks võib kustutada olemasoleva teostaja ja lisada uue teostaja.
 
 [END]
 
