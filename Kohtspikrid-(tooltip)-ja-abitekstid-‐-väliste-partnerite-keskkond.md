@@ -56,10 +56,10 @@ Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada
 * „Rolli muutmine (privileegide lisamine/ eemaldamine)“ – lubab olemasolevate rollide privileege muuta;  
 * „Rolli kustutamine“ – lubab rolle kustutada.  
 
-Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada:
-[Rollide-privileegide-tabel-väliste-partnerite-institutisioon_02.06.2026 2.xlsx](https://github.com/user-attachments/files/29599067/Rollide-privileegide-tabel-valiste-partnerite-institutisioon_02.06.2026.2.xlsx)
+Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: 
+[Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx](https://github.com/user-attachments/files/30090884/Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx)
 
-Märkus. Igale kasutajale tuleb määrata **ainult üks roll**. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid sattuvad teineteisega vastuollu.
+Märkus. Igale kasutajale tuleb määrata **ainult üks roll**. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on vastuolus.
 
 
 [END]
@@ -154,7 +154,7 @@ Lisaks saab alamtellimusi filtreerida ID, seotud viite, keelesuuna, tüübi, sta
 
 Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu, tuleks sellest kirjutada tellijale. Tellija asutuse tõlkekorraldaja peab alamtellimuse ülesandeid jagama ka teostajatega enda poolelt.
 
-Tühistatud tellimused kaovad välise teostaja tellimuste loetelust täielikult.
+Tühistatud tellimused kaovad välise teostaja tellimuste loetelust täielikult. Tühistamise kohta saavad kasutajad meiliteate.
 
 
 [END]
@@ -271,9 +271,7 @@ Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormindamis
 
 ### Tõlke allalaadimine tõlketööriistast
 
-Tõlketeksti saab alla laadida alamtellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
-
-![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
+Tõlketeksti saab alla laadida alamtellimuse vaates kolme punktiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
 
 Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
 Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
