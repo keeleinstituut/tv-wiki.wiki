@@ -94,7 +94,7 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 
 **3. Tellimuse tüüp**: tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu:
 
-Suuline tõlge – **S**; 
+Suuline tõlge – S; 
 Järeltõlge – JÄ; 
 Sünkroontõlge – SÜ; 
 Viipekeel – VK; 
@@ -122,7 +122,7 @@ Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse
 
 **4. Tellimuse enda number:** viimane tellimuse ID osa on tellimuse enda unikaalne number.
 
-Näide alamtellimuse ID-st: ABC-2027-07-T-123**-et-EEen-GB-1**
+**Näide alamtellimuse ID-st: ABC-2027-07-T-123-et-EEen-GB-1**
 
 **5. Keelepaar ja alamtellimuse number:** alamtellimuse vaates kuvatakse tellimuse ID järel ka keelepaar ja alamtellimuse number. Ülal näites on keelepaar eesti keelest inglise keelde ning alamtellimuse number on üks.
 
