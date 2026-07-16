@@ -148,7 +148,7 @@ Lisaks saab alamtellimusi filtreerida ID, seotud viite, keelesuuna, tüübi, sta
 **Alamtellimuste staatused** 
 
 * „Uus“ - alamtellimusele ei ole teostajat määratud
-* „Teostajale edastatud“ - ülesanne on saadetud teostajale ootel ülesannete alla (selleks peab tellija enda poolt failid 
+* „Teostajale edastatud“ - ülesanne on saadetud teostajale ootel ülesannete alla
 * „Teostamisel“ - alamtellimuse ülesanne on saadetud teostajale ja see on tema poolt töösse võetud
 * „Teostatud“ - alamtellimuse ülesanne on teostaja poolt lõpetatuks märgitud
 
@@ -157,7 +157,7 @@ Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu, tuleks selle
 Tühistatud tellimused kaovad välise teostaja tellimuste loetelust täielikult. Tühistamise kohta saavad kasutajad meiliteate.
 
 **Töö määramine teostajatele ja töö failidega**
-* Kui tellija on päringu tellimuseks vormistanud, saab tõlkekorraldaja alamtellimuse ülesandele määrata teostaja. Asutuse alla lisatud teostajad (tõlkijad, tõlgid ja toimetajad) avanevad nupust **„Lisa andmebaasist“**. Valida saab ühe teostaja või mitu ning seejärel liigub alamtellimus staatusesse „Teostajale edastatud“ ja kõik nimekirja lisatud teostajad saavad selle kohta kirja. Kes esimesena töö vastu võtab, sellele süsteem selle määrab ja alamtellimuse staatus muutub „Teostamisel“. Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu ja teostaja ülesannet enda ootel ülesannete all ei näe, tuleb sellest kirjutada tellijale. Tellija asutuse tõlkekorraldaja peab alamtellimuse ülesandeid jagama ka teostajatega.
+* Kui tellija on päringu tellimuseks vormistanud, saab tõlkekorraldaja alamtellimuse ülesandele määrata teostaja. Asutuse alla lisatud teostajad (tõlkijad, tõlgid ja toimetajad) avanevad nupust **„Lisa andmebaasist“**. Valida saab ühe teostaja või mitu ning seejärel liigub alamtellimus staatusesse **„Teostajale edastatud“** ja kõik nimekirja lisatud teostajad saavad selle kohta kirja. Kes esimesena töö vastu võtab, sellele süsteem selle määrab ja alamtellimuse staatus muutub **„Teostamisel“**. Juhul kui pärast teostaja valimist alamtellimuse staatus ei muutu ja teostaja ülesannet enda ootel ülesannete all ei näe, tuleb sellest kirjutada tellijale. Tellija asutuse tõlkekorraldaja peab alamtellimuse ülesandeid jagama ka teostajatega.
 * Kui teostaja saab tööülesande valmis, siis saab tema valmis tööfaile alla laadida, neid kontrollida ja seejärel tellijale suunata. 
 
 Märkus. Teostaja saab ülesandeid vastu võtta vaid minu ülesannete kaudu. Kui tõlkebüroo tõlkekorraldaja ja teostaja on sama isik, siis tõlkekorraldajana saab tellimust korraldada alamtellimuste kaudu ja teostajana minu ülesannete vaate kaudu.
