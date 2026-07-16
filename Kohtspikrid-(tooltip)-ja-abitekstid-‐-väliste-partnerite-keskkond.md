@@ -94,29 +94,29 @@ Lisaks saab tellimusi filtreerida tellimuse ID, viitenumbri, keelesuuna, tüübi
 
 **3. Tellimuse tüüp**: tüüp viitab tellitud teenusele (nt „Tõlkimine, Toimetamine“ või „Vandetõlge“ jne). Välise teostajana ei pruugi tellija asutus alati töösse saata kõiki tellimuse tüübi all olevaid ülesandeid. Nimelt saab tellija tööd jagada ka osadeks ja määrata ülesanded kas ühele ja samale või eri teostajatele. Tellimuse tüübi lühend on ka iga tellimuse ID-s ja see annab kasutajale märku, mis teenuse tüübiga on tegu:
 
-„Suuline tõlge – S; <br>
+Suuline tõlge – S; <br>
 Järeltõlge – JÄ; <br>
-Sünkroontõlge – SÜ; 
-Viipekeel – VK; 
-Tõlkimine(CAT), Ülevaatus – T; 
-Tõlkimine(CAT) – T; 
-Tõlkimine, Ülevaatus – T; 
-Tõlkimine – T; 
-Toimetamine, Ülevaatus – TO; 
-Toimetamine – TO; 
-Toimetatud tõlge, Ülevaatus – TO; 
-Toimetatud tõlge – TT; 
-Tõlkimine(CAT), Toimetamine, Ülevaatus – TT; 
-Tõlkimine(CAT), Toimetamine – TT; 
-Tõlkimine, Toimetamine, Ülevaatus – TT; 
-Tõlkimine, Toimetamine – TT; 
-Käsikirjaline tõlge, Ülevaatus – KT; 
-Käsikirjaline tõlge – KT; 
-Terminoloogia töö – TR; 
-Vandetõlge (CAT), Ülevaatus – VT; 
-Vandetõlge (CAT) – VT; 
-Vandetõlge, Ülevaatus – VT; 
-Vandetõlge – VT.
+Sünkroontõlge – SÜ; <br>
+Viipekeel – VK; <br>
+Tõlkimine(CAT), Ülevaatus – T; <br>
+Tõlkimine(CAT) – T; <br>
+Tõlkimine, Ülevaatus – T; <br>
+Tõlkimine – T; <br>
+Toimetamine, Ülevaatus – TO; <br>
+Toimetamine – TO; <br>
+Toimetatud tõlge, Ülevaatus – TO; <br>
+Toimetatud tõlge – TT; <br>
+Tõlkimine(CAT), Toimetamine, Ülevaatus – TT; <br>
+Tõlkimine(CAT), Toimetamine – TT; <br>
+Tõlkimine, Toimetamine, Ülevaatus – TT; <br>
+Tõlkimine, Toimetamine – TT; <br>
+Käsikirjaline tõlge, Ülevaatus – KT; <br>
+Käsikirjaline tõlge – KT; <br>
+Terminoloogia töö – TR; <br>
+Vandetõlge (CAT), Ülevaatus – VT; <br>
+Vandetõlge (CAT) – VT; <br>
+Vandetõlge, Ülevaatus – VT; <br>
+Vandetõlge – VT.<br>
 
 Märkus. Sulgudes lühend CAT tellimuse tüübi nimes viitab sellele, et teenuse osaks on kirjalik tõlkimine tõlketööriistas.
 
