@@ -289,16 +289,6 @@ Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jn
 
 [START]
 
-## ...
- 
-
-
-[BREAK]
-
-[END]
-
-[START]
-
 ## Asutuse andmete haldamine
 
 **Asutuse andmete haldamine**  
