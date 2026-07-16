@@ -193,18 +193,8 @@ Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodiko
 
 [START]
 
-## Asutuse andmete haldamine
-
-Asutuse andmetes saab muuta järgmisi üldandmeid: asutuse nimetus, asutuse lühend, meiliaadress, telefoninumber. Tõlkevärav kasutab asutuse lühendit tellimustele numbri loomisel.
-
-**Tööajad ja puhkepäevad**  
-Asutuse andmetes saab määrata ja muuta asutuse tööaegu ja puhkepäevi. Asutuse tööajad ja puhkepäevad määratakse vaikimisi ka kõikidele asutuse kasutajatele. Soovi korral saab kasutaja andmete all neid muuta, kui need erinevad asutuse omadest.
-
-**Üksused**  
-Asutuse andmete all saab luua ja muuta asutuse üksusi. Üksusi saab kasutada kasutajate kontaktandmetes, et eristada/filtreerida ja grupeerida erinevate üksuste kasutajaid.   
-
-**Auditlogi sätted**  
-Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva. Asutus saab seda perioodi soovi korral pikendada.  
+## ...
+ 
 
 
 [BREAK]
