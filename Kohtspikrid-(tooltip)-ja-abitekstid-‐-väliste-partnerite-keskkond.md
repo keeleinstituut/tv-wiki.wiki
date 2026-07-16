@@ -99,27 +99,63 @@ Minu ülesannete lehel kuvatakse kõiki sisseloginud kasutajaga seotud ülesande
 
 ## Tellimuse detailid
 
-Tellimuse detailide all kuvatakse tellimuse üldandmeid, alamtellimuste andmeid ja tellimuse lähte-ja valmisfaile.
-Pärast tellimuse loomist, ei saa tellimuse detailandmetes muuta tellimuse tüüpi, lähtekeelt ja sihtkeelt. Pärast tellimuse loomist saab tellimuse detailandmete all teha muudatusi viitenumbri ja erijuhiste väljal ning muuta tellimuse valdkonda, tähtaega, silte ja failide loendit.
-Tellimusega seotud alamtellimusi saab töösse saata tõlkekorraldaja rolliga kasutaja või kasutaja, kellele on antud privileeg „Tõlketellimuse korraldamine“.
+Tellimuse detailide all kuvatakse tellimuse üldandmeid, tellija poolse tõlkekorraldaja andmeid ja tellimuse lähte-ja abifaile.
+Väline teostaja ei saa tellimuse andmeid muuta. Seda saab teha vaid tellija astus. Kui tellimuse andmeid on vaja muuta (nt kui midagi on puudu), siis tuleks sellest teada anda tellijale.
 
-[BREAK]
+**Alamtellimuse haldamine**
 
-**Tellimuse detailide muutmine**
-
-Tõlkekorraldaja rolliga (või privileegiga „Tõlketellimuse korraldamine“) kasutaja saab tellimust ja sellega seotud alamtellimust hallata.
-
-
-[BREAK]
-
-**Alamtellimuse üldandmete muutmine**
-
-Alamtellimus(ed) on loodud tellimuse üldandmetes määratud tellimuse tüübi järgi ning üldandmetesse lisatud lähtekeele ja sihtkeel(t)ega. Sõltuvalt valitud teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
-* Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad, tõlkebürood jt) ja saata tööpäring teostajatele.
-* Teostajate valmis tööfaile alla laadida, kontrollida ja tellijale suunata. Seda sammu saab ka vahele jätta: sõltuvalt tellimuse tüübi sätetest saadab süsteem teostajate valmisfailid otse tellijale. Tellimuse tüüp, mille nimes on ülevaatus (nt „Tõlkimine, Ülevaatus“), on mõeldud selleks, et teostaja poolt süsteemi üles laaditud valmisfailid saaks tõlkekorraldaja enne tellijaga jagamist ise üle vaadata ja väljastuseelse kontrolli teha. Lisaks saab tõlkekorraldaja valida, milliseid faile tellijaga jagada. Selleks on valmisfailide loendis tulp „Tellijaga jagatud“, mis võimaldab vaid sobilikke valmisfaile tellijaga jagada.
+Sõltuvalt teenuse tüübist saab tõlkekorraldaja alamtellimuse all teha järgmist.
+* Valida teostajate andmebaasist ülesannetele teostajad (tõlkijad, tõlgid, toimetajad jt).
+* Teostajate valmis tööfaile alla ja üles laadida, kontrollida ja tellijale suunata.
 
 [END]
 
+[START]
+
+## Päringud
+
+Päringuid kuvatakse väliste teostajate kasutajatele, kellele on tema asutuse sätetest lisatud privileegid „Päringute vaatamine“ ja „Päringutele vastamine“. Väline teostaja saab lehel „Päringud“ hallata kõiki tema asutusele saadetud päringuid.  
+
+Päringuid saab filtreerida staatuse järgi (ootel, aktsepteeritud, vastatud, keeldutud, pakkumus tagasi lükatud ja aegunud) ja otsida ülesande ID, tellija, töö tüübi, keelesuuna või päringule vastamise tähtaja järgi.  
+
+Päringule klõpsates avaneb selle detailvaade, kus on näha tellija kontaktandmed, erijuhised, tellimuse andmed (tellimuse tüüp, valdkond, tellimuse tähtaeg, keelesuunad, maht, lähtefailid jms). Kasutaja saab detailvaatest päringule vastata: vajadusel sisestada hinna, lisada kommentaari ja päringu kas vastu võtta või sellest keelduda. Vastuse esitamisel saadetakse päringu saatnud tellijale selle kohta automaatne teavitus.  
+
+**Päringute nimekirja vaates kuvatakse järgmiseid andmeid**
+Ülesande ID - ülesande ID, mille kohta päring tehti
+Tellija - asutus, kes päringu saatis
+Tellija e-post - tellija asutuse üldine kontakt 
+Töö tüüp - teenus, mida tellija vajab
+Keelesuund - päringu lähte-ja sihtkeel
+Staatus - päringu staatus
+Tähtaeg - päringule vastamise tähtaeg
+
+[BREAK]  
+
+Päringu avamisel kuvatakse päringu detailid kahes osas.  
+
+**Päringu andmed**  
+* Tellija nimi, asutus, meil ja telefoninumber  
+* Päringule vastamise tähtaeg  
+* Erijuhised päringu kohta  
+
+**Tellimuse andmed**  
+* Tellimuse ID ja tüüp
+* Valdkond
+* Tähtaeg (suulise tõlke puhul kuvatakse ka algusaeg, kestus ning tellimuse viis: kaugtõlge/kontakttõlge koos aadressi või lingiga)
+* Erijuhised tellimuse kohta
+* Lähtekeel ja sihtkeel
+* Lähtefailid (kui need on päringuga jagatud)
+* Maht  
+
+**Päringule vastamine**  
+
+Päringule klõpsates avaneb selle detailvaade ja päringu allosas saab väljale „Hind“ sisestada kogumaksumuse (kui tellija seda küsib). Lisaks saab vabatekstiväljale lisada tellijale kommentaari. Seejärel saab väline teostaja teada anda, kas ta on valmis pakutava töö vastu võtma või keeldub.
+* **„Keeldu“**: päringu staatuseks määratakse „Keeldutud“. Süsteem palub enne keeldumise kinnitamist lisada kommentaari. Pärast keeldumist ei saa väline teostaja päringut enam muuta ega sellele uuesti vastata ja jagatud failid pole enam kättesaadavad.
+* **„Võta päring vastu“**: süsteem saadab tellijale vastava teavituse ning kasutajale kuvatakse teade „Päring on vastu võetud ja edastatud tellijale ülevaatamiseks“.  
+* Kui teostaja ei jõua reageerimisaja jooksul vastata, määrab süsteem päringu staatuseks automaatselt **„Aegunud“** ja päring pole enam kättesaadav.
+Keeldumise, vastuvõtmise ja aegumise kohta saadetakse tellijale automaatteade meili teel.  
+
+[END]
 
 [START]
 
@@ -153,7 +189,6 @@ Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
 Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
 
 
-
 ### Kiirklahvide otseteed  
 
 **Nipid kiiremini töötamiseks**  
@@ -169,18 +204,6 @@ Tõlketeksti saab alla laadida alamtellimuse vaates kolme täpiga ikoonist avane
 
 Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
 Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
-
-[END]
-
-[START]
-
-## Tellimuste aruande eksport
-
-Tellimuste andmete töötlemiseks saab need Tõlkeväravast välja eksportida. Määrata tellimuste periood ja soovikorral ka tellimuste staatus. Staatust ei pea valima. Kui jätta see valik tegemata, siis tellimuste aruandesse eksporditakse kõik valitud perioodi tellimused.
-
-[BREAK]
-
-Eksporditav fail on CSV-fail. Andmete eksportimine võib olla vajalik perioodikokkuvõtete koostamiseks, statistika tegemiseks jms.
 
 [END]
 
