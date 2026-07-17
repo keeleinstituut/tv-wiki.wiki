@@ -57,7 +57,8 @@ Iga asutuse peakasutaja saab luua uusi rolle, rolle kustutada ja ümber nimetada
 * „Rolli kustutamine“ – lubab rolle kustutada.  
 
 Link rollide seadistamise näidisele, mis aitab rolle luua ja seadistada: 
-[Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx](https://github.com/user-attachments/files/30090884/Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx)
+[Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx](https://github.com/user-attachments/files/30125154/Rollide-privileegide-tabel-valiste-partnerite-institutisioon_16.07.2026.xlsx)
+
 
 Märkus. Igale kasutajale tuleb määrata **ainult üks roll**. See välistab olukorra, kus ühele kasutajale määratud erinevate privileegidega rollid on vastuolus.
 
