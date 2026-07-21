@@ -996,12 +996,12 @@ Lisaks gruppidele kuvatakse igas tulemuste tabelis ka arvulisi näitajaid (nt ar
 
 **Ajavahemiku valimine**
 
-Aja grupeerimise all on kolm valikut:
+Aja grupeerimise all on kolm valikut
 * „Päevade kaupa“ – tellimused päeva kaupa
 * „Kuude kaupa“ – tellimused kuu kaupa
 * „Aastate kaupa“ – tellimused aastate kaupa
 
-Aja arvestuse all on kaks valikut:
+Aja arvestuse all on kaks valikut
 * „Tellimuse vormistamise kuupäev“ – loomise kuupäeva järgi
 * „Tellimuse vastuvõtmise kuupäev“ – vastuvõtmise kuupäeva järgi
 
