@@ -969,3 +969,24 @@ Logidest saab vaadata järgmist:
 Logisid säilitatakse 731 päeva.
 
 [END]
+
+## Statistika
+
+Statistika lehekülg on mõeldud saamaks ülevaadet tööde mahtudest ja hindadest. Kasutajana saad valida andmete grupeerimise mudeli ja ajalise grupeerimise mudeli, mille tulemusel kuvatakse soovitud andmete statistika. 
+
+[BREAK]
+
+Andmete grupeerimise valikud:
+"Tellimuste statistika"
+"Telliimuste laiendatud statistika"
+"Alam-tellimuste statistika"
+"Alam-tellimuste laiendatud statistika"
+"Ülesannete statistika"
+"Ülesannete laiendatud statistika"
+
+Aja grupeerimise valikud:
+"Päevade kaupa"
+"Kuude kaupa"
+"Aastate kaupa"
+
+[END]
