@@ -970,6 +970,8 @@ Logisid säilitatakse 731 päeva.
 
 [END]
 
+[START]
+
 ## Statistika
 
 Statistika moodul annab asutusele ülevaate Tõlkeväravas tehtud tellimuste arvust ja mahtudest. 
