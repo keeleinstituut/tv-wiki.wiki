@@ -250,7 +250,7 @@ Tõlkevärava kasutajakontod on seotud kasutaja isikukoodi ja nimega. Teostajate
 
 [BREAK]
 
-
+[END]
 
 [START]
 
@@ -262,7 +262,7 @@ Tõlkevärava kasutajakontod on seotud kasutaja isikukoodi ja nimega. Teostajate
 
 [START]
 
-##Tõlketööriist  
+## Tõlketööriist
 
 **Mida on tõlketööriistaga tõlkimiseks vaja?**   
 
@@ -312,6 +312,7 @@ Vaikimisi säilitatakse Tõlkevärava auditlogisid süsteemis 730 päeva.
 
 Keeletööriistade lehel saab Tõlkevärava kasutaja masintõlkida teksti või faili. Süsteemi saab lisada Azure OpenAI (Copilot) (Microsofti suur keelemudel; asutusepõhine litsents) litsentsi. Copiloti kasutamiseks tuleb asutuse peakasutajal Azure OpenAI API võti Tõlkeväravasse lisada.
 
+[END]
 
 [START]
 
