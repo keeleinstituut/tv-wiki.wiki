@@ -998,19 +998,19 @@ Lisaks gruppidele kuvatakse igas tulemuste tabelis ka arvulisi näitajaid (nt ar
 
 **Ajavahemiku valimine**
 
-Aja grupeerimise all on kolm valikut
+Valida saab kolme ajavahemikku
 * „Päevade kaupa“ – tellimused päeva kaupa
 * „Kuude kaupa“ – tellimused kuu kaupa
 * „Aastate kaupa“ – tellimused aastate kaupa
 
-Aja arvestuse all on kaks valikut
+Valida saab kahte tüüpi perioodi
 * „Tellimuse vormistamise kuupäev“ – loomise kuupäeva järgi
 * „Tellimuse vastuvõtmise kuupäev“ – vastuvõtmise kuupäeva järgi
 
-Vali rippmenüüst „Aja grupeerimine“, kas soovid andmeid vaadata päevade, kuude või aastate kaupa. Vali rippmenüüst „Aja arvestus“, kas soovitud perioodi arvestatakse tellimuse vormistamise või vastuvõtmise kuupäeva järgi. Valiku tegemisel lisandub tulemuste tabelisse veerg valitud perioodiga (nt „August 2026“). Näide: „Tellimuste statistika“ + „Kuude kaupa“ + „Tellimuse vormistamise kuupäev“.
+Rippmenüüst „Aja grupeerimine“ saad valida, kas andmeid kuvatakse päevade, kuude või aastate kaupa. Rippmenüüst „Aja arvestus“ saab valida, kas soovitava perioodi andmeid kuvatakse tellimuse vormistamise või vastuvõtmise kuupäeva järgi. Valiku tegemisel lisandub tulemuste tabelisse veerg valitud perioodiga (nt „August 2026“). Näide: „Tellimuste statistika“ + „Kuude kaupa“ + „Tellimuse vormistamise kuupäev“.
 
 **Tulemuste eksportimine** 
 
-Otsingutulemused saab ka alla laadida CSV-failina.
+Otsingutulemused saab alla laadida CSV-failina.
 
 [END]
