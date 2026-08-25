@@ -974,9 +974,9 @@ Logisid säilitatakse 731 päeva.
 
 ## Statistika
 
-Statistika moodul annab asutusele ülevaate Tõlkeväravas tehtud tellimuste arvust ja mahtudest. 
-Statistika lehte saavad vaadata kasutajad, kelle rollile on lisatud privileeg „Statistika mooduli ligipääs“. 
-Statistika lehel on eelseadistatud filtrid ja neid ei pea ise seadistama. 
+Statistika moodul annab asutusele ülevaate Tõlkeväravas tehtud tellimuste arvust ja mahtudest. Statistika lehte saavad vaadata kasutajad, kelle rollile on lisatud privileeg „Statistika mooduli ligipääs“. Statistika lehel on eelseadistatud filtrid ja neid ei pea ise seadistama. 
+
+Tõlkeväravast saab statistika andmed alla laadida CSV-failina. CSV-faili MS Excelis avamiseks toimi järgmiselt: 1) ava MS Excel; 2) klõpsa ülamenüü nupule „Andmed“ (Data); 3) seejärel klõpsa nupule „Teksti-/CSV-failist“ (From Text/CSV); 4) nüüd vali oma arvutist soovitud CSV-fail; seejärel avaneb eelvaate aken, mis pakub valikuid kuidas andmeid importida soovitakse.
 
 [BREAK]
 
