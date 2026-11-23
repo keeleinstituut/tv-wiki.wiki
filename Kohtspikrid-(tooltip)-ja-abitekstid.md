@@ -598,230 +598,287 @@ Kasutajarollide privileege saab seadistada menüüst „Rollihaldus“.
 
 [END]
 
+
 [START]
 
 ## Tõlketööriist
 
-Tõlkevärava I etapi lahenduses saab tõlketööriistas tõlkida ainult teatud tüüpi tellimusi. Tellimust sisestades peab tellija või tõlkekorraldaja valima tellimuse tüübiks (ostetavaks teenuseks) ühe järgmistest eelseadistatud tellimuse tüübist: „Tõlkimine(CAT)“, „Tõlkimine(CAT), Ülevaatus“, „Tõlkimine(CAT), Toimetamine, Ülevaatus“, „Tõlkimine(CAT), Toimetamine“, „Vandetõlge (CAT)“ või „Vandetõlge (CAT), Ülevaatus“.
-Nende tellimuse tüüpide kasutamisel saab tõlkimisel kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
+Catto on Tõlkeväravasse sisseehitatud tõlketööriist (CAT-tööriist), millega tõlgitakse kirjalikke tõlketellimusi.
+
+**Catto:**
+* jagab tõlgitava faili segmentideks (enamasti lauseteks);
+* pakub igale segmendile tõlkemäludest varasemaid tõlkeid või masintõlkevasteid;
+* salvestab kinnitatud tõlked tõlkemällu, et neid saaks hiljem uuesti kasutada.
+
+Lisaks saab Cattoga teha tõlkefailidele mahuanalüüsi ja eeltõlget. Mahuanalüüs näitab, kui suur osa tekstist on tõlkemäludes juba olemas, ja selle järgi saab arvutada töö mahu ja maksumuse. Eeltõlge täidab enne tõlkija tööd ära segmendid, mille kohta on tõlkemälus olemas täpne vaste.
+
+Cattot saab kasutada ainult CAT-tellimustes. Kui tellija või tõlkekorraldaja sisestab uue tellimuse, peab ta tellimuse tüübiks (ostetavaks teenuseks) valima tellimuse tüübi, mille nimetuses on „(CAT)“, näiteks „Tõlkimine(CAT)“. Vaid nende tellimuse tüüpidega saab tõlkimisel kasutada Tõlkeväravasse sisseehitatud tõlketööriista.
 
 [BREAK]
 
-Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsetete privileegidega kasutaja tellimuse lähtefailid tõlketööriista jaoks ettevalmistada. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt: 
-1) valida sobiv(ad) tõlkemälu(d); 
-2) märkida linnukes(t)ega fail(id), mida soovitakse tõlkida tõlketööriistas; 
-3) klõpsata nupule „Genereeri tõlkimiseks“, misjärel saadetakse tõlgitav(ad) lähtefail(id) tõlketööriista ja genereeritakse kakskeelne XLIFF-fail, mida saab tõlkida.
+Alamtellimuse vaates on kolm vahekaarti:
+* **üldinfo** – alamtellimuse tähtaeg, tellija lähtefailid ja teostajatelt saadud valmisfailid;
+* **CAT-tööriist** – failide saatmine tõlketööriista, tõlkemälude valimine, mahu analüüsimine ja mäludega eeltõlkimine;
+* **ülesande vahekaart** (nt „Tõlkimine(CAT)“) – teostajad, tähtaeg, maht ja hind.
 
-![XLIFF-i genereerimine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/140d7828-3558-48bc-942b-39ce0888e32b)
+### Failide ettevalmistamine tõlketööriista jaoks
 
-**Märkus.** Lähtefaile saab tõlketööriista saata vaid ühe korra ja hiljem faile juurde lisada ei saa. Hiljem lisandunud failid tuleks töösse panna uue tellimusega. Lisaks tuleks veenduda, et on valitud ka soovitud tõlkemälud. Hiljem lisatud tõlkemäludega uut mahuanalüüsi teha ei saa.
-**Märkus lähtefailide kohta.** Turvakaalutlustel ühildub tõlketööristaga DOCX- ja XLSX-vorming. Tõlketöörista jaoks peab .doc faili salvestama .docx vormingusse, .xls faili salvestama .xlsx vormingusse ning .csv faili salvestama .xlsx vormingusse.
+Pärast tellimuse loomist saab tõlkekorraldaja või samaväärsete privileegidega kasutaja tellimuse lähtefailid tõlketööriista saata. Failide tõlketööriistas tõlkimiseks tuleb toimida järgmiselt:  
+1) ava vahekaart „CAT-tööriist“;  
+2) klõpsa alammenüüs „Failid“ nupule „Lisa failid“;  
+3) märgi avanenud aknas linnukes(t)ega fail(id), mida soovid tõlketööriistas tõlkida;  
+4) klõpsa nupule „Saada CAT-tööriista“, misjärel luuakse iga valitud faili kohta kakskeelne fail, mida saab tõlkida.
 
-**Mida on tõlketööriistaga tõlkimiseks vaja?**  
-Tõlkevärava tõlketööriist on veebipõhine. Sellega saab töötada vaid veebibrauseris ja arvutis peab olema internetiühendus, et luua ühendus tõlkemälu, masintõlkemootori ja Ekilexiga.
+Kakskeelsed failid kuvatakse alammenüüs „Failid“ (veerud „Fail“, „Kinnitatud“ ja „Loodud“). Faili nimele klõpsates avaneb tõlketööriista redaktor uuel vahelehel.
 
-**Mis juhtub, kui internetiühendus katkeb?**  
-Tõlkevärav on mõeldud kasutajatele, kellel on internetiühendus.
-Ajutise internetiühenduse katkemise korral saab siiski kuni 20 segmenti tõlkida. Tõlkevärav sünkroonib tõlgitud segmendid, kui ühendus taastub.  
+Ühe lähtefaili kohta saab luua ühe aktiivse kakskeelse faili. Kui lähtefailid muutuvad või lähtefailide sisu muutub, tuleks eelmine kakskeelne fail kustutada ja luua uue lähtefaili põhjal uus kakskeelne fail. Pane tähele, et kakskeelse faili kustutamisel lähevad selle faili tõlked kaotsi ja neid ei salvestata süsteemi.
 
-### Töötamine tõlketööriistaga
-Tõlkimiseks ava kakskeelne XLIFF-fail nupust „Ava tõlketööriistas“. Vasakul pool on tõlkesse saadetud lähtetekst, mis on jaotatud segmentideks. Alusta tõlkimist sihtsegmenti, redigeerides tõlkemälust esitatud tõlkevasteid või masintõlke ettepanekuid.  
+**Pane tähele!** Tõlketööriistas saab tõlkida vaid neid faile, mis on tõlkimiseks tehniliselt ette valmistatud ja mille tekst on redigeeritav. Nt piltidel olevat teksti ja skannitud PDF-faile tõlkida ei saa.
 
-Tõlketööriist kuvab vasakul lähtesegmenti ja paremal sihtsegmenti. Klõpsa suvalisel sihtsegmendil, et avada see tõlkimiseks. Tõlkesegmentide sirvimiseks saad lehel üles- ja allapoole kerida.  
+### Tõlkemälude kasutamine
 
-![lähte-ja sihtsegment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/fa51fccc-cbf0-4520-8a32-e00e44ef4698)
+CAT-tööriista alammenüüs „Tõlkemälud“ kuvatakse alamtellimusele valitud tõlkemälud. Iga mälu kohta kuvatakse ka selle keelesuund, nimetus ja selles olev tõlkesegmentide arv. Lisaks saab mälusid märkeruuduga märkida „Loe“- ja/või „Kirjuta“-mäluks.
 
-Kui oled sisestanud oma tõlke, redigeerinud eeltõlget või muutnud eelnevalt tõlgitud segmenti, **peab segmendi kinnitama**. **Kinnitatud segment salvestatakse tõlkemällu ja seejärel saab liikuda järgmise segmendi tõlkimise juurde.**  
+**Tõlkeväravas olevate tõlkemälude lisamine tõlketellimusele**  
+Klõpsa nupule „Lisa tõlkemälud“ ja seejärel avanenud aknas saab otsida süsteemist alamtellimusele sobivat tõlkemälu selle nime järgi ning lisaks saab filtreerida mälusid siltide ja valdkonna järgi. Värviline täpp tõlkemälu nime järel näitab tõlkemälu kasutust: oranž on asutusesisene, roheline on asutustega jagamiseks ja sinine on avalik. Märgi soovitud tõlkemälud linnukesega ja klõpsa nupule „Lisa“. Oluline on valida mälu, mille keelesuund ühtib alamtellimuse keelesuunaga. Alamtellimusele saab lisada kuni 10 tõlkemälu.
 
-**Tõlkesegmendi kinnitamise kaks viisi**  
-**1. Nupp „TÕLGITUD“** – klõpsa sellel nupul või kasuta otseteed klahvidega „Crtl+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu.   
-**2. Nupp „T+>>“** (tõlgi ja liigu järgmisele tõlkimata segmendile) – klõpsa sellele või kasuta otseteed klahvidega „Crtl+Shift+Enter“, et kinnitada aktiivse segmendi tõlge ja salvestada see tõlkemällu ning liikuda järgmisele tõlkimata segmendile. Pane tähele, et see nupp ilmub kasutajaliidesesse ainult siis, kui tööfailis on juba tõlgitud segmente.  
-Mõlemat kinnitamise funktsooni kasutades muutub segmendi staatuse riba värv paremal siniseks.
+**Tõlkeväravasse uue tõlkemälu loomine**  
+Alamtellimuse all saab luua ka täiesti uue tõlkemälu. Klõpsa nupule „Loo tühimälu“ ja täida väljad „Mälu nimi“ (vaikimisi alamtellimuse ID), „Valdkond“, „Lähtekeel“, „Sihtkeel“ ja „Kasutus“. Seejärel klõpsa nupule „Loo tõlkemälu“. Alamtellimuse all uut mälu luues ei saa mälu kasutuseks valida „Avalik“ või „Asutustega jagamiseks“. Seda saab määrata vaid tõlkemälude haldamise moodulis. Kui mälu kasutuseks on määratud „Avalik“ või „Asutustega jagamiseks“, jagatakse tõlkemälu ka asutuseväliste kasutajatega (nt teiste riigiasutustega).
 
-**Korraga mitme segmendi tõlkimine** – kui sul on vaja korraga mitu segmenti kinnitada, siis vali soovitud segmendid, tähistades need linnukesega. Üles ilmub nupp **„MÄRGI TÕLGITUKS“**. Klõpsa sellel, et kinnitada valitud segmendid. Segmentide staatus **„MUSTAND“** salvestatakse üle staatusega **„TÕLGITUD“**.
-Kui tõlge on valmis, saad tõlgitud dokumendi alla laadida, klõpsates lehe paremas ülanurgas nupule „Laadi alla“.
+**Tellimusele loe- ja kirjuta-mälu valimine**  
+Alamtellimuse tõlkemälude loendisse lisatud tõlkemälu juures saab märkida, kuidas seda kasutatakse.
+* **Loe** – tõlkemälust kuvatakse tõlkimise ajal tõlkevasteid ja seda kasutatakse mahuanalüüsis ja eeltõlkimisel.
+* **Kirjuta** – tõlkemällu salvestatakse kõik selle alamtellimuse kakskeelses failis kinnitatud tõlked.
 
+**Soovitus.** Kui soovid mahukat või üldist asutuse tõlkemälu kasutada ainult tõlkevastete otsimiseks ja viitematerjaliks, siis märgi see ainult loe-mäluks. Sel juhul uusi tõlkeid alamtellimuse kakskeelsetest failidest sellesse ei salvestata. Korraga soovitame ühele alamtellimusele valida maksimaalselt kaks kirjuta-mälu (nt üks üldmälu ja teine tellimuse- või valdkonnapõhine mälu).
 
-### Kiirklahvide otseteed  
-
-**Nipid kiiremini töötamiseks**  
-Tõlkevärava tõlketööriistas saab kasutada otseteena kiirklahve. Vormindamise ja funktsionaalsuste otseteede tundmaõppimine aitab tõlkijal olla produktiivsem ja kiiremini tõlkida. Otseteede nimekirja saab avada, klõpsates tõlketööriista kasutajaliidese ülemisel kolme punktiga tähistatud nupule „Kiirklahvid“.  
-
-### Korduste eeltõlkimine  
-
-Kui ühes töös on identsed ja korduvad segmendid, tähistab tõlketööriist need kordusena.  
-
-![korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/a9bfe3be-4892-4186-89b5-514a475c2e80)
-
-Pärast korduva segmendi kinnitamist ja tõlkemällu salvestamist eeltõlgib ja kinnitab tõlketööriist automaatselt korduvad segmendid, nii et esimese korduva segmendi tõlget kasutatakse läbivalt eeltõlkena terve faili ulatuses.  
-Need segmendid tähistatakse valge ja sinise triibulise staatuse ribaga ja märgisega **„Eeltõlgitud kordus“**.  
- 
-![eeltõlgitud korduv segment](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/9cb05072-558e-4c13-b6a4-36ebe55884c3)
-
-Need segmendid kinnitatakse ja salvestatakse automaatselt. See tähendab, et kasutaja ei pea korduseid ise ükshaaval tõlkima ja kinnitama.
-Sel viisil saab kasutaja otsustada, kas automaatselt eeltõlgitud segmente on vaja topelt kontrollida või mitte.  
-Kui klõpsata nuppu „Tõlgitud“, salvestatakse automaatselt eeltõlgitud segment ja märgis muutub taas korduseks.  
- 
-Kui kasutaja muudab ühte tõlget, siis süsteem küsib, kas tõlkija soovib seda muudatust ka teistele tõlgetele rakendada.  
-Need märgistatakse uuesti kui **„Eeltõlgitud kordus“**. Vt järgmist näidet:  
-
-![eeltõlgitud korduse ülekirjutamine](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/12e3b339-9a46-47cf-823e-dd42a67c80f6)
-
-Kui valida muudatuse rakendamine kõikidele segmentidele, siis ilmub ekraanile kinnituseks hüpikakna sõnum. Ülevaatusrežiimis saab kasutada sama funktsiooni.
-
-
-### Otsi ja asenda  
-
-Tõlketööriista paremas ülaosas on **luubi ikoon**, mis avab **otsingu- ja asenduse tööriista**.  
-See võimaldab otsida konkreetset teksti lähte- või sihtsegmendis ja sõna(paari)de esinemist lähte- ja sihtsegmendis samaaegselt.  
-
-Otsingut saab täpsustada, märgistades kasti „Erista suur- ja väiketähti“ või „Kogu sõna“.  
-* **Erista suur- ja väiketähti**: otsingutulemuses arvestatakse otsitava teksti suur- ja väiketähti.  
-* **Kogu sõna**: kui see on märgistatud, välistab see kõik otsingutulemused, kus otsitav sõna sisaldub mõnes teises sõnas.  
-Otsingut saab kitsendada ka segmendi staatuse järgi, otsides valitud staatusega segmenti: **uus, mustand, tõlgitud ja kinnitatud**. Sel juhul kuvatakse tulemusi ainult segmentidest, mis vastavad valitud staatusele.  
-Klõpsa nuppu **„Segmendi staatus“** ja vali, millistele segmentidele soovid otsingut rakendada.  
- 
-Lisaks saab luubi ikoonist avatud otsingupaneelist teha sihtsegmentides sõnade asendamist. Selleks saab kasutada nuppe „ASENDA“ ja „ASENDA KÕIK“.  
- 
-![otsing 1](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/aeca2594-7300-4b85-868d-e8ea69699fdd)
-
-Pane tähele, et asendamist rakendatakse kõikidele segmentidele. Lisaks teksti muutmisele muudab see ka segmendi staatust. Seega kui asendada termin mustandi staatusega segmendis, siis see muudetakse ja salvestatakse tõlgitud staatusega segmendina.  
- 
-**Otsi ja asenda funktsioon jagatud tööfailis**  
-Kui tõlketellimus on jagatud mitmeks osaks ja määratud tõlkimisse rohkem kui ühele teostajale, siis on ühe osa teostajal võimalik rakendada otsingufunktsiooni kas ainult endale määratud osas või laiendada otsing kogu tööfailile.  
- 
-Märgi valik „Otsi kõiki osi“ ja klõpsa uuesti nuppu „Leia“.  
- 
-Sellisel juhul saab liikuda segmentides isegi siis, kui need ei kuulu sulle määratud osasse. Aga nendesse ei saa mingeid muudatusi teha.  
-
-
-### Segmentide filtreerimine  
-
-Parempoolne segmendi staatuse riba muudab oma värvi sõltuvalt segmendis tehtud tegevustest. Klõpsa ribale, et kuvada staatuse valikute loetelu ja määrata/muuta segmendi staatust.  
-
-**UUS**: segment on puutumata ja seda pole veel avatud. Segmendi staatuse riba värv on valge.  
-**MUSTAND**: segmenti ei ole veel redigeeritud ega salvestatud. Segmendi staatuse riba värv on hall.  
-**TÕLGITUD**: segmendi tõlge on salvestatud. Segmendi staatuse riba värv muutub valgest siniseks. See näitab, et segment on kinnitatud ja tõlkemällu salvestatud. Kui segmenti ei kinnitata nupust „Tõlgitud“ ja liigutakse käsitsi edasi järgmisele (või klahvidega „Ctrl+Alla“) või eelmisele (või klahvidega „Ctrl+Üles“) segmendile, salvestatakse tõlge XLIFF-faili kuni veebilehe värskendamiseni, kuid tõlkemällu seda ei salvestata. Sellisel juhul muutub segmendi staatuse riba triibuliseks.  
-**KINNITATUD**: segmendi tõlge on korrektne (ja toimetatud). Segmendi staatuse riba värv on roheline. Roheline staatuse riba ilmub ka tõlkimisrežiimis, kui segmendil on konteksti sees täpne vaste (101% vaste).  
-
-**Segmendi staatuse järgi filtreerimine**  
-Mõnel juhul võib olla tõlkimise ajal vajalik töötada vaid teatud tüüpi segmendiga.  
-Tõlketööriista lehe ülemisel ribal on **lehtri ikoon**, mis võimaldab segmente filtreerida. 
-Valikus on segmentide filtreerimine järgmiste staatuste järgi.
- 
-**Uus**: puutumata segmendid, mida ei ole eeltõlgitud tõlkemälu vastete ega masintõlke ettepanekutega.  
-**Mustand**: toimetatud/redigeeritud segmendid, kuid veel salvestamata.  
-**Tõlgitud**: tõlgitud ja salvestatud segmendid.  
-**Kinnitatud**: tõlgitud ja salvestatud segmendid, mis on teist korda üle kinnitatud ja märgitud kinnitatuks.  
-
-**Lisaks saab filtreerida segmente tõlkevaste tüüpide järgi.**  
-* 101% kattuvad: näitab segmente, kus on kontekstisisesed täpsed vasted tõlkemälust.  
-* Mitte 101% kattuvad: näitab segmente, kus tõlkemälust tulnud vaste on alla 101%.  
-* Muudetud 101% vaste: näitab 101% kattuvad segmente, mida on redigeeritud ja muudetud.  
-* Kordused: näitab korduvaid segmente.  
-* MT: näitab segmente, kus esimene tõlkevaste ettepanek pärineb masintõlkemootorist.  
-* 100% kattuvad: näitab segmente, kus esimene tõlkevaste ettepanek on 100% kattuv tõlkemälu vaste.  
-* 75%–84% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 75–84%.  
-* 85%–94% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 85–94%.  
-* 95%–99% kattuvad: näitab segmente, kus tõlkemäluettepanek on umbkaudne, mille protsent jääb vahemikku 95–99%.  
-* Teha: näitab veel tegemata/tõlkimata segmente. 
+**Märkus.** Linnutamise valiku tegemisel salvestuvad need sätted kohe. Tõlkemälude lisamine, eemaldamine või ümbermärkimine ei käivita analüüsi ega eeltõlget automaatselt – pärast muudatust tuleks need uuesti käivitada.
 
 [BREAK]
 
-### Tõlkemälu otsingu vahekaart
+### Mahuanalüüs
 
-Tõlkemälu otsingu vahekaardi „TM otsing“ kaudu saab teha käsitsi otsingut tõlkemälust.
-See võimaldab kasutajatel otsida konkreetset sõna, väljendit või fraasi ülesandele lisatud tõlkemälu(de)st.
+Mahuanalüüs näitab, kui suur osa tõlgitavast tekstist on tõlkemäludes juba olemas. Analüüsi tulemus on hinnapakkumise ja teostajate ülesannete all töömahu arvutamise alus. Mahuanalüüsi käivitamiseks:  
+1) märgi alammenüüs „Failid“ linnukes(t)ega fail(id), mida soovid analüüsida (nupud „Analüüsi“, „Eeltõlgi“ ja „Laadi alla“ muutuvad aktiivseks alles pärast failide valimist);  
+2) klõpsa nupule „Analüüsi“;  
+3) avaneb aken „Analüüsi arvestus“, kus failid analüüsitakse ükshaaval ja kus kuvatakse ka kõikide failide koondanalüüs.
 
-### Tõlkemälu vasted ja masintõlke ettepanekud
+Analüüsimise ajal kuvatakse faili nime juures ootemärk. Mida mahukam on tõlgitav fail ja mida suurema segmentide arvuga on mälud, millega analüüsid, seda kauem võtab analüüsimine. Analüüsi aknas kuvatakse analüüsi käivitamise aeg, analüüsiks kasutatud tõlkemälude arv ja analüüsitud failide arv. Vahekaardil „Kõik“ on kõigi analüüsitud failide kokkuvõte, failinimedega vahekaartidel on iga faili mahuanalüüs eraldi. Analüüsi tabelis on vastete jaotus järgmine: kõik, kordused, 101%, 100%, 95–99%, 85–94%, 75–84%, 50–74% ja 0–49%. Iga vastetüübi kohta kuvatakse segmentide, lehekülgede, sõnade ja tähemärkide arv ning osakaal protsentides. Analüüsi saab alla laadida nupust „Laadi alla CSV“.
 
-Kui avada segment tõlkimiseks, täidab tõlketööriist selle automaatselt tõlkemälu (TM) vastega või masintõlke (MT) ettepanekuga.
-Kui masintõlge on sisse lülitatud, pakub tõlketööriist segmendile masintõlke ettepanekut. Kui tõlketööriist tuvastab tõlkemälu vaste, pakub see segmendile tõlkemälu vastet ettepanekuna. Kui MT on välja lülitatud ja tõlkemälust vastet ei ole, jätab süsteem sihtsegmendi tühjaks.
- 
-Vahekaart **„Tõlkevasted“** – sellel vahekaardil kuvatakse kolm kõrgeima kattuvusprotsendiga olemasolevat vastet aktiivse segmendi jaoks, sealhulgas vaste kattuvusprotsent, selle allikas ja loomise kuupäev. Ühe pakutud vaste valimiseks ja muutmiseks saab kasutada otseteed klahvidega „Ctrl+1/2/3“.
-Tõlketööriist pakub tõlkemälu ettepanekuid, mis vastavad tõlkemälust leitud vastetele, samuti masintõlke ettepanekuid, kui MT on aktiveeritud.
-Ettepanekud on järjestatud vastavalt nende vastavusprotsendile, alates kõrgeimast kuni madalaimani. Nagu eelnevalt mainitud, kuvatakse kõrgemate tõlkemälu vastavusprotsentide puudumisel esmajärjekorras masintõlget.
-Iga TM-i ettepaneku puhul on selle kirje paremas allnurgas allikas järgmiste andmetega: tõlkemälu nimetus, vastavusprotsent ja loomise kuupäev.
- 
-Tõlkemälust pärinevaid tõlkeid kuvatakse koos selle vastavusprotsendiga, mis on rohelisel või kollasel taustal. Masintõlke ettepanek kuvatakse tähisega **MT**. **Soovitud tõlkemälu vaste või masintõlke ettepaneku valimiseks ja sisestamiseks sihtsegmenti on kaks võimalust**:
-* kasuta otseteed „Ctrl+[1/2/3]“, sõltuvalt milline kolmest sobib; või
-* tee topeltklõps sobival ettepanekul.
+Kõik tehtud analüüsid jäävad alammenüüsse „Analüüsid“. Iga analüüsi kohta saab vaadata ka selle loomise aega, analüüsitud failide arvu, analüüsi staatust, analüüsitud sõnade koguarvu ja uute sõnade arvu (0–49% vasted). Analüüsi saab vaadata nupust „Vaata“ ja kustutada prügikastiikoonist.
 
-[BREAK]
+**Märkus.** Analüüsi saab teha mitu korda. Nii saab enne hinnapakkumise tegemist võrrelda, milline tõlkemälude kombinatsioon annab kõige rohkem tõlkevasteid. Analüüsi võib teha igal ajal, ka pärast alamtellimuse teostajatele jagamist või isegi siis, kui töö on poolik või juba valmis.
 
-### Vormingu siltidega seotud probleemide lahendamine
+### Eeltõlkimine tõlkemäludest
 
-Tõlkevärava tõlketööriist kasutab vormingu silte kahel põhjusel.
-* Vormingu silt säilitab tõlgitava faili andmestruktuuri ja aitab vältida failiformaadi konverteerimise probleeme.
-* Vormingu silt tagab selle, et tõlgitud failis oleks teksti paigutus ja küljendus samasugune nagu lähtefailis.
+Eeltõlge täidab segmendid tõlkemälu vastetega enne, kui tõlkija tööd alustab. Eeltõlke käivitamiseks märgi alammenüü „Failid“ all eeltõlgitavad fail(id) ja klõpsa nupule „Eeltõlgi“.
 
-[BREAK]
+Eeltõlge täidab kakskeelses failis kõik segmendid, millel on tõlkemälus 101% vaste (sama lause ja sama ümbritsev kontekst) ja 100% vaste. 101% vasted eeltõlkimine ka lukustab. See tähendab, et tõlkija ei pea nendega töötama ja nende eest tasu ei pea maksma. Ülejäänud segmendid jäävad tõlkijale tõlkimiseks ja kinnitamiseks.
 
-**Vormingu sildi vigadest lähemalt**
+Eeltõlge kirjutab üle ka juba kinnitatud segmendid ja seda saab käivitada ka pärast alamtellimuse teostajatele jagamist. Soovitame eeltõlke teha alati enne tõlketööga alustamist. Eeltõlkefunktsioon on vajalik tööriist tõlkekorraldajale, kes saab alamtellimuse tõlkimiseks ette valmistada ja selle abil töö eelarvet kontrollida.
 
-Tõlketööriist hoiatab kolme tüüpi probleemidest.
-1. Vormingu sildi mittevastavus
-2. Vormingu sildi järjekorra mittevastavus
-3. Vormingu sildi tüübi mittevastavus
+### Töötamine tõlketööriista tekstiredaktoris
 
-[BREAK]
+Vahekaardil „CAT-tööriist“ klõpsa alammenüü „Failid“ all „Ava redaktoris“. Tõlketööriista tekstiredaktor avaneb uuel vahelehel.
 
-**1. Vormingu sildi mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui mõni vormingu silt on sihtkeele segmendist puudu. Puuduvast vormingu sildist annab süsteem märku veateatega. 
- 
-Lähtekeele vormingu silt „XY“ puudub sihtsegmendist.
-**Seda tüüpi viga tuleks parandada. Vastasel juhul võib tõlgitud faili jääda tõlkimata sisu.**
+Redaktori päises kuvatakse alamtellimuse ID ja faili nimi. Selle all on tööriistariba vormingu, otsingu, sortimise ja filtreerimise jaoks. Vasakul on segmentideks jaotatud lähtetekst ja selle kõrval sihtteksti väljad. Paremal on tööpaneel, kus kuvatakse tõlkevasted, konkordantsotsing, terminiotsing ja QA-kontroll. Lehe jaluses kuvatakse faili segmentide, sõnade ja tähemärkide arv. Lisaks kuvatakse ka aktiivse segmendi lähte- ja sihtteksti tähemärkide arv.
 
-**2. Vormingu sildi järjekorra mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui lähtesegmendis ei ole vormingu sildid paigutatud sihtsegmendiga samasse kohta. Segmendi all kuvatakse selle kohta veateade.
- 
-Vormingu silt ... on sihtsegmendis paigutatud teistsugusesse kohta kui lähtesegmendis.
+Klõpsa sihtsegmendile, et avada see tõlkimiseks. Paremal tööpaneelil kuvatakse aktiivse segmendi tõlkevasted. Kõikide tõlkesegmentide sirvimiseks saad lehel üles- ja allapoole kerida.
 
-**Vormingu siltide järjekorra mittevastavus ei takista üldjuhul tõlkefaili allalaadimist ega tekita tõlgitud failis vorminguprobleeme.** 
-Sellegipoolest soovitame seda laadi vead tõlketööriistas ära parandada.
+**Igal segmendil on järgmised olekuikoonid:**
+* **ring** – tühi ring näitab, et segment ei ole kinnitatud; roheline linnuke näitab, et segment on kinnitatud ja tõlkemällu salvestatud; kaks rohelist linnukest näitab, et segment on kinnitatud ka toimetaja poolt;
+* **vasteprotsent** – sinine „101“ tähistab 101% mäluvastet, roheline „100“ 100% mäluvaste jne;
+* **korduse ikoon** – kuvatakse korduvatel segmentidel (vt „Kordused“);
+* **lukk** – lukk näitab, et segment on lukustatud, ja hall lukk, et segment on lukustamata.
 
-Märkus. Mõnel juhul peab tõlkimisel vormingu siltide järjekorda muutma, sest sihtkeele grammatika nõuab seda. Sellisel juhul võib veateateid vormingu sildi järjekorra mittevastavuse kohta ignoreerida.
+### Segmendi kinnitamine
 
+Kui oled sisestanud oma tõlke, redigeerinud mälust lisatud tõlkevastet või muutnud eelnevalt tõlgitud segmenti, **peab segmendi kinnitama**. Segmendi kinnitamiseks klõpsa segmendi real tühjale ringile või kasuta kiirklahvi. Ring muutub roheliseks linnukeseks ja tõlge salvestatakse kirjuta-mällu. Pane tähele, et tõlkemällu kirjutatakse ainult kinnitatud tõlge. Kui muudad juba kinnitatud segmenti, kinnita see uuesti.
 
-**3. Vormingu sildi tüübi mittevastavus**
-Tõlketööriist hoiatab kasutajat, kui lähtekeelse segmendi vormingu sildi tüüp ei vasta sihtkeelse segmendi sildi omale.
+### Lukustatud segmendid
 
-Veateade: „Vormingu sildi tüübi mittevastavus: vormingu siltide tüübid ei klapi.“
-See on vormingu sildi viga. Kui seda viga ignoreerida, siis võib tõlgitud faili jääda tõlkimata sisu.
+101% vastega eeltõlgitud segmendid on lukustatud ja need on tähistatud lukuikooniga, et neid kogemata ei muudetaks. Lukustatud segmendi muutmiseks klõpsa lukuikoonile ja ava lukk. Segmendi saab ka ise lukustada, klõpsates lukuikoonile.
 
-**Kuidas vormingu siltide probleeme lahendada?**
-Vormingu sildiga seotud probleemide lahendamiseks on neli viisi.
-1. Klõpsa kursor tekstis sinna, kus vormingu silt puudub ja sisesta seejärel sümbol „<“ või kasuta klahvikombinatsiooni „Alt+t“.
-Seejärel avaneb aken. Klõpsa vormingu sildile, mida soovid tõlkesse valikust lisada.
-2. Klõpsa lähtesegmendis oleval vormingu sildil ja lohista see sihtsegmenti.
-3. Klõpsa ikoonile: 
-![image](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/204e9511-3649-485b-8bb1-7b1f1a6cf09a)
-Seejärel saad kopeerida vormingu sildid lähtesegmendist sihtsegmenti (vormingu sildid lisatakse sihtsegmendi teksti lõppu ja need ilmuvad samas järjekorras nagu lähtesegmendis). 
-4. Kopeeri ja kleebi vormingu silt lähtesegmendist sihtsegmenti, paiguta see õigesse kohta ja kustuta vales kohas olev vormingu silt.
+### Kiirklahvide otseteed
 
-[BREAK]
+Tõlketööriistas on kasutusel järgmised kiirklahvid. Kiirklahvide loetelu saab avada ka otse tööriistas, kui klõpsata menüünupul ☰ (kolm kriipsu).
 
-### Vormingu siltidest lähemalt
+| Funktsionaalsus | Kiirklahv |
+|---|---|
+| **Segment** | |
+| Kinnita tõlge ja liigu järgmise kinnitamata segmendi juurde | Ctrl+Enter |
+| Tühista kinnitatud tõlge | Ctrl+Shift+Enter |
+| Lukusta / ava lukustatud segment | Ctrl+L |
+| Kopeeri lähtesegment sihtsegmenti | Ctrl+Shift+U / Ctrl+Insert |
+| Kõikide segmentide valimine | Ctrl+Shift+A |
+| **Liikumine** | |
+| Liigu järgmisele segmendile (teksti lõpus) | ↓ |
+| Liigu eelmisele segmendile (teksti alguses) | ↑ |
+| Liigu esimesele segmendile | Ctrl+Home |
+| Liigu viimasele segmendile | Ctrl+End |
+| Liigu segmendile | Ctrl+G |
+| **Tõlkevasted ja otsing** | |
+| Mäludest ja sõnastikest otsing valitud tekstiosale | Ctrl+K |
+| Eelmine tõlkevaste | Ctrl+↑ |
+| Järgmine tõlkevaste | Ctrl+↓ |
+| Kopeeri valitud tõlkevaste sihtkeelde | Ctrl+Space |
+| Kopeeri 1.–9. tõlkevaste sihtkeelde | Ctrl+1…9 |
+| **Muutmine** | |
+| Tegevuse tagasivõtmine | Ctrl+Z |
+| Tagasivõetud tegevuse tagasipööramine | Ctrl+Shift+Z |
+| Lisa silt | F8 |
+| Mõttekriips (–) | Alt+Num - |
+| Pikk mõttekriips (—) | Ctrl+Alt+Num - |
+| **Vormindus** | |
+| Paks | Ctrl+B |
+| Kursiiv | Ctrl+I |
+| Allakriipsutatud | Ctrl+U |
+| Alaindeks | Ctrl+- |
+| Ülaindeks | Ctrl+Shift+- |
+| **Tööriistad** | |
+| Järgmine külgpaneel | Ctrl+Alt+→ |
+| Eelmine külgpaneel | Ctrl+Alt+← |
+| Käivita QA-kontroll | F9 |
 
-Vormingu sildid on märgised, mis tähistavad XLIFF-failis seda, kuidas teatud tekstiga seotud teavet tuleks töödelda. Tõlketööriistades kasutatakse üldiselt **vormingu silte** (nimetatakse ka tägideks), et tähistada teksti osi, millel on tavatekstist erinev vorming, st erinevad kirjatüübid, erinevad kirjasuurused või erinevad värvid. Mõnikord on need vaid väikesed (või isegi nähtamatud) muutused.
+### Kordused
+
+Kui ühes failis on identsed ja korduvad segmendid, tähistab tõlketööriist need korduse ikooniga. Esimese esinemise korduse ikoon on oranž ja järgmistel hall. Korduva segmendi tõlge kantakse üle kõigile järgmistele kordustele. Kui mõni kordus vajab teistsugust tõlget, siis tuleks see märkida erandiks, klõpsates korduse ikoonile.
+
+### Segmentide filtreerimine
+
+Mõnel juhul võib olla tõlkimise ajal vajalik töötada vaid teatud tüüpi segmentidega. Redaktori tööriistariba vasakus servas on **filtri ikoon**, mis avab kolm valikute plokki: segmendi olek, eeltõlke allikas ja sortimine.
+
+**Segmendi olek**
+* **Tühi**: segmendid, millel ei ole tõlget.
+* **Mitte tühi**: segmendid, millel on tõlge.
+* **Esimene kordus**: korduvate segmentide esimesed esinemised.
+* **Lukustatud**: lukustatud segmendid.
+* **Lukustamata**: lukustamata segmendid.
+
+**Eeltõlgitud allikast**
+* **101%**: segmendid, kus on kontekstiga täpne vaste tõlkemälust.
+* **100%**: segmendid, kus on täpne vaste tõlkemälust.
+* **99%**: segmendid, kus on 99% vaste tõlkemälust.
+* **Osaline vaste**: segmendid, kus tõlkemälu vaste on osaliselt kattuv.
+* **Vaste puudub**: segmendid, millel tõlkemälust vastet ei ole.
+
+**Sortimine**  
+Segmente saab sortida järgmiselt: lähtetekst A kuni Z, lähtetekst Z kuni A, lühimad segmendid enne, pikimad segmendid enne, suurima tõlkemälu vastega enne ja väikseima tõlkemälu vastega enne.
+
+Teksti järgi saab segmente filtreerida väljadel „Filtreeri lähtetekstist“ ja „Filtreeri sihttekstist“. Kõik filtrid saab eemaldada nupust „Tühjenda filter“.
+
+### Otsi ja asenda
+
+Tööriistariba valiku „Filtreeri sihttekstist“ paremas servas on ikoon, mis avab asendusrea. Kirjuta otsitav tekst väljale „Filtreeri sihttekstist“ ja asendustekst asendusväljale. Seejärel saab kasutada nuppe:
+* **„Asenda“** – asendab ühe esinemise;
+* **„Asenda kõik“** – asendab kõik esinemised failis;
+* **‹ ja ›** – saab liikuda leitud esinemiste vahel.
+
+Asendamine kinnitatud segmendis muudab segmendi kinnitamata olekusse ja see segment tuleb uuesti kinnitada.
+
+### Tõlkemäluvasted
+
+Kui klõpsata segmendile selle tõlkimiseks, siis kuvatakse paremal paneelil vahekaardil „CAT“ tõlkevasted kõikidest alamtellimusele lisatud loe- ja kirjuta-märkega tõlkemäludest. Iga vaste juures on lähtetekst, tõlkemälu vaste kattuvuse protsent ja tõlge. Kattuvuse protsent on 101% vaste puhul sinisel, 100% puhul rohelisel taustal, 99%–50% puhul oranžil taustal ja alla 50% puhul punasel taustal.
+
+Klõpsa tõlkevastel üks kord, et näha vaste andmeid:
+* **Tõlkevaste pakkuja** (nt TM – tõlkemälu, MT – masintõlge vms);
+* **Nimi** – tõlkemälu nimetus;
+* **Eelnev lähtekontekst ja järgnev lähtekontekst** – lähtesegmendile tõlkemälus eelnenud ja järgnenud tõlkesegment;
+* **Loodud ja uuendatud** – selle kirje loomise ja viimase muutmise aeg.
+
+Nende andmete abil saab hinnata, kui usaldusväärne ja ajakohane tõlkevaste on.
+
+Tõlkevaste sisestamiseks sihtsegmenti tee sobival tõlkevastel topeltklõps. Seejärel saab tõlget muuta ja segmendi kinnitada.
+
+### Konkordantsotsing
+
+Konkordantsotsingu vahekaardi kaudu saab teha käsitsi otsingut tõlkemäludest. See võimaldab otsida konkreetset sõna, lauset, terminit, väljendit või fraasi alamtellimusele lisatud tõlkemälu(de)st.  
+1) Klõpsa paremal paneelil vahekaardil teisele ikoonile, et avada „Konkordantsotsing“.  
+2) Kirjuta väljale „Otsi…“ otsitav tekst ja vajuta klahvi „Enter“.  
+3) Tulemustes kuvatakse lähtetekst, kattuvuse protsent ja tõlge. Klõpsa tulemusele, et näha tõlkemälu nimetust, erinevust otsitud tekstist (esile tõstetud), konteksti ning loomise ja uuendamise aega.
+
+**Pane tähele**, et konkordantsotsing võrdleb otsitavat teksti kogu tõlkemälu segmendiga. Seetõttu ei pruugi üksik sõna pikas lauses tulemustesse jõuda. Soovitame otsida pigem mitmesõnalist fraasi. Kui vasteid ei kuvata, ei tähenda see tingimata, et otsitavat sõna tõlkemälus ei ole.
+
+### Vormindus ja sildid
+
+Vormingu sildid on märgised, mis tähistavad XLIFF-failis seda, kuidas teatud tekstiga seotud teavet tuleks töödelda. Tõlketööriistades kasutatakse üldiselt **vormingu silte** (nimetatakse ka tägideks), et tähistada teksti osi, millel on tavatekstist erinev vorming, st erinevad kirjatüübid, erinevad kirjasuurused või erinevad värvid. Mõnikord on need vaid väikesed (või isegi nähtamatud) muutused.  
 Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja sihtteksti paigutuse ja vormingu vastavus.
 
+Lähteteksti vorming (nt paks kiri, kursiiv, värviline tekst, värvilisel taustal tekst, lingid ja väljad) kuvatakse segmendis siltidega. Sildid näitavad, kus vorming algab ja lõpeb või kus asub mõni objekt. Et vorming jõuaks tõlgitud failis õigesse kohta, tuleb paigutada sildid sihttekstis samade sõnade ümber või samasse kohta, kus need on lähtetekstis.
+
+Kui vorming kehtib kogu segmendile või mitmele segmendile tervikuna, siis silte kasutajale ei kuvata. Seda selleks, et tõlkija vaadet siltide rohkusega mitte koormata. Vorming on failis alles ja jõuab tõlkesse automaatselt.
+
+**Siltide liigid**
+* **Paarissilt**: avav ja sulgev silt ümbritsevad vormindatud teksti (nt allajoonitud tekst);
+* **Üksiksilt**: üks silt tähistab objekti või kohta tekstis (nt pilt, väli, peidetud tekst).
+
+Üks silt võib sisaldada mitut vormingut korraga (nt paks, punane ja allajoonitud tekst).
+
+**Siltide värvid**
+* **Lilla silt** (`{1}`, `{2}` …) on lähtefailist tuvastatud vorming.
+* **Sinine silt** (`{b}`, `{i}` …) on vorming, mille tõlkija lisas ise vormingunuppudega.
+
+**Siltide lisamine**  
+Sildid saab tõlkesse lisada nupuga „Lisa silt“ (F8). Soovitame neid mitte asendada vormingunuppudega B, I, U, S, x₂, x². Nii säilib algfaili vorming.
+* Paarissildi lisamiseks märkida sihttekst, mille ümber silt tuleb ja klõpsata nupule „Lisa silt“.
+* Üksiksildi lisamiseks viia kursor kohta, kuhu silt tuleb ja klõpsata nupule „Lisa silt“.
+
+Sildid on nummerdatud: 1, 2, 3 jne. Kui lähtesegmendis on rohkem silte, siis saab need lisada järjest: kõigepealt esimene, teine jne.
+
+**Vormingunupud**  
+Nuppudega saab lisada vormingut, mida lähtetekstis ei ole. Märgi sihttekstis soovitud tekst, millele soovid vormingut lisada ja klõpsa vormingunupule.
+* **B** – paks kiri;
+* **I** – kursiiv;
+* **U** – allajoonitud tekst;
+* **S̶** – läbikriipsutatud tekst;
+* **x₂** – alaindeks;
+* **x²** – ülaindeks.
 
 ### Tõlke allalaadimine tõlketööriistast
 
-Tõlketeksti saab alla laadida alamtellimuse vaates kolme täpiga ikoonist avanevast allalaadimise nupust **„Laadi alla valmis tõlge“**. 
+Faile saab alla laadida alamtellimuse vahekaardi „CAT-tööriist“ alammenüüst „Failid“. Märgi linnukes(t)ega soovitud fail(id) ja klõpsa nupule „Laadi alla“. Avanevast menüüst saab teha kolm valikut:
+* **Originaal** – lähtefail allalaadimiseks;
+* **XLIFF** – kakskeelse tööfaili allalaadimiseks; see fail sisaldab nii lähteteksti kui ka sihtteksti ja seda faili saab avada ka teistes tõlketööriistades;
+* **Tõlgitud** – tõlgitud fail samas vormingus nagu lähtefail (nt kui tõlkimisse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne).
 
-![Tõlke allalaadimine_tellimuse vaates](https://github.com/keeleinstituut/tv-tolkevarav/assets/119607967/bca5faa0-1a98-4007-955d-ac857495ca9c)
+**Enne valmis tõlke allalaadimist veendu, et kõik segmendid on tõlgitud ja kinnitatud.**
 
-Enne valmis tõlke alla laadimist veendu, et kõik segmendid on tõlgitud (edenemise riba on jõudnud 100%-ni) ja lahendatud on kõik QA probleemid.
-Kui tõlkimisesse saadeti DOCX-fail, siis laaditakse alla tõlgitud DOCX-fail jne. Kui lähtefaile oli rohkem kui üks, siis laaditakse need kõik alla pakitud zip-kaustana. St ülesandest ei ole võimalik üksikuid faile eraldi alla laadida. Saab alla laadida kõik failid korraga.
+### Kvaliteedikontrollid
 
-Lisaks saab ka tõlketööriista vaates noole ikooniga nupule klõpsates alla laadida järgmised failid:
-* originaal (lähtefail);
-* ekspordi XLIFF, mis sisaldab nii lähteteksti kui ka sihtteksti;
-* ekspordi TMX, mis sisaldab tellimuse tõlkemälu.
+Tõlkele saab teha automaatseid kontrolle, et veenduda tõlgete kvaliteedis.
+
+Catto QA-kontrollidel on määratletud reeglid, mis kontrollivad tõlkesegmente. Kontroll annab hoiatused, mis kuvatakse kasutajale QA-paneelis. QA-kontrolli tegemiseks tuleks valida „Käivita kõik kontrollid“. Süsteem automaatselt seda ei tee. QA-kontrolli saab käivitada mitu korda ja iga kord eri reeglite valikuga. Enne QA-kontrollide tegemist saab valida, milliseid reegleid soovitakse kontrollida. Kontrollitavate reeglite valiku teeb kasutaja, kes selles sammus faili avab ja sellega töötab.
+
+**QA-kontrollidega töötamine**  
+QA-paneeli kaudu saab QA-kontrollnimekirja seadistada (mida kontrollida/kontrollimata jätta), QA-d käivitada, märkida QA-hoiatusi ignoreerituks, hoiatusi vaadata ja nendele klõpsata.
+
+Üksiku hoiatuse saab märkida eiratuks (sest see on valepositiivne). Hoiatuse ignoreerimisel saab valida „Eira kõiki seda tüüpi hoiatusi“, et ei peaks sama korduvat viga kogu faili ulatuses ükshaaval eiratuks märkima. Ignoreeritud leidude kuvamise saab sisse/välja lülitada (et vaadata vaid avatud või ignoreeritud hoiatusi).
+
+**QA-kontrollide nimekiri**
+
+| Kontroll | Mida see tuvastab |
+|---|---|
+| „Lõpukirjavahemärgid ei ühti“ | Tuvastab segmendid, kus sihtsegmendi lõpukirjavahemärk ei ühti lähtesegmendi omaga |
+| „Topelttühikud“ | Tuvastab sihtsegmendis kaks või enam järjestikust tühikut |
+| „Algus- või lõputühikud“ | Tuvastab segmendid, mille sihtsegmendis on algus- või lõputühikud, mida lähtesegmendis ei ole |
+| „Numbrid erinevad“ | Tuvastab segmendid, mille sihtsegmendis on numbrid puudu, lisandunud või vales järjekorras või valel kujul võrreldes lähtesegmendiga |
+| „Tühi segment“ | Tuvastab segmendid, mis on tühjad |
+| „Kinnitamata segment“ | Tuvastab segmendid, mis pole kinnitatud |
+| „Sihttekst on lähtetekstiga sama“ | Tuvastab segmendid, milles sihtsegment = lähtesegment |
+| „Puuduvad, üleliigsed või korduvad sildid“ | Tuvastab segmendid, milles lähtesegmendis sisalduv vorming või silt ei ole sihtsegmendis säilinud |
+| „Tühjad sildid“ | Tuvastab segmendid, milles avava ja sulgeva sildi vahele ei ole jäänud teksti/sümbolit, mis teeb vormingu üleliigseks või vigaseks |
+| „Siltide järjekord“ | Tuvastab segmendid, mille sihtsegmendis on sildid vales järjekorras, teineteise sisse pandud või sulgemata võrreldes lähtesegmendiga |
+| „Vorming, mida fail ei säilita“ | Tuvastab segmendid, milles sihtsegmendis oleva sildi sisu või atribuut erineb lähtesegmendi omast |
+| „Sama lähtetekst, erinev tõlge“ | Tuvastab segmendid, kus identsed lähtesegmendid on erinevalt tõlgitud |
+| „Erinev lähtetekst, sama tõlge“ | Tuvastab segmendid, kus erinevad lähtesegmendid on tõlgitud identselt |
+| „Õigekiri“ | Tuvastab kirja- ja trükivead, võrreldes sõnu aktiivse sõnastikuga |
+
+[BREAK]
+
+
 
 [END]
+
 [START]
 
 ## Tellimuste aruande eksport
