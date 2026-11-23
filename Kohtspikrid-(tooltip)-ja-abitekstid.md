@@ -801,12 +801,17 @@ Konkordantsotsingu vahekaardi kaudu saab teha käsitsi otsingut tõlkemäludest.
 
 ### Vormindus ja sildid
 
-Vormingu sildid on märgised, mis tähistavad XLIFF-failis seda, kuidas teatud tekstiga seotud teavet tuleks töödelda. Tõlketööriistades kasutatakse üldiselt **vormingu silte** (nimetatakse ka tägideks), et tähistada teksti osi, millel on tavatekstist erinev vorming, st erinevad kirjatüübid, erinevad kirjasuurused või erinevad värvid. Mõnikord on need vaid väikesed (või isegi nähtamatud) muutused.  
-Tõlkevärava tõlketööriist kasutab vormingu silte, et tagada lähteteksti ja sihtteksti paigutuse ja vormingu vastavus.
+Sildid (ka tägid) on märgised, mis näitavad XLIFF-failis, kus tekstis on vorming või mõni objekt. Tõlketööriistades tähistatakse nendega teksti osi, mis erinevad ülejäänud tekstist, näiteks kirjatüübi, kirja suuruse või värvi poolest. Tõlkevärava tõlketööriist kasutab silte selleks, et tõlgitud faili paigutus ja vorming oleksid samad mis lähtefailil.
 
-Lähteteksti vorming (nt paks kiri, kursiiv, värviline tekst, värvilisel taustal tekst, lingid ja väljad) kuvatakse segmendis siltidega. Sildid näitavad, kus vorming algab ja lõpeb või kus asub mõni objekt. Et vorming jõuaks tõlgitud failis õigesse kohta, tuleb paigutada sildid sihttekstis samade sõnade ümber või samasse kohta, kus need on lähtetekstis.
+**Mida sildid näitavad**  
+Segmendis tähistatakse siltidega näiteks: paksu kirja ja kursiivi, värvilist teksti ja värvilist tausta, linke, välju jms. Sildid näitavad, kus vorming algab ja lõpeb või kus asub mõni objekt.
 
-Kui vorming kehtib kogu segmendile või mitmele segmendile tervikuna, siis silte kasutajale ei kuvata. Seda selleks, et tõlkija vaadet siltide rohkusega mitte koormata. Vorming on failis alles ja jõuab tõlkesse automaatselt.
+**Mida tõlkija siltidega teeb**  
+Paigutab sildid sihttekstis samade sõnade ümber või samasse kohta, kus need on lähtetekstis.
+
+**Millal silte ei kuvata**  
+Kui vorming kehtib tervele segmendile või mitmele segmendile korraga, silte ei kuvata. Vorming on failis alles ja jõuab tõlkesse automaatselt.
+
 
 **Siltide liigid**
 * **Paarissilt**: avav ja sulgev silt ümbritsevad vormindatud teksti (nt allajoonitud tekst);
